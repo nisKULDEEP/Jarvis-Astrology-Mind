@@ -1,0 +1,70 @@
+{
+  "id": "bphs_house_08_ayushya",
+  "house": 8,
+  "name_sanskrit": "अष्टम भाव / आयुष्य भाव",
+  "name_english": "8th House — Longevity, Sudden Events, Transformation, Mysticism",
+
+  "type": "house_result",
+
+  "sanskrit": "अष्टमे आयुर्धनं मृत्योरभावोऽपकर्षणम्।\nगूढविद्या, दुःखं, रोगा दुर्योगा: पातकानि च॥",
+  "iast": "aṣṭame āyur-dhanaṃ mṛtyor-abhāvo'pakarṣaṇam.\ngūḍha-vidyā duḥkhaṃ rogā dur-yogāḥ pātakāni ca.",
+
+  "english": "The 8th house signifies longevity, accidents, transformations, mystic sciences, inheritance, chronic diseases, sudden events, and hidden matters. It governs deep psychological change, obstacles, karmic debts, and spiritual rebirth.",
+  "hindi": "अष्टम भाव आयु, दुर्घटनाएँ, गुप्त विद्या, विरासत, लंबी बीमारी, अचानक घटनाएँ और गहरे परिवर्तन का कारक है। यह कर्मिक ऋण, बाधाएँ और आध्यात्मिक पुनर्जन्म से संबंधित है।",
+
+  "core_significations": {
+    "life_and_death": ["longevity", "death-like experiences", "rebirth", "accidents"],
+    "hidden_and_occult": ["research", "occult sciences", "mysticism", "spiritual depth", "tantra"],
+    "loss_and_obstacles": ["obstacles", "fear", "suffering", "debts", "sudden difficulties"],
+    "inheritance": ["ancestral property", "joint assets", "insurance", "hidden wealth"]
+  },
+
+  "positive_results": [
+    "Strong longevity and resistance to disease",
+    "Deep intuition and mastery over occult or hidden knowledge",
+    "Inheritance gains or insurance benefits",
+    "Ability to handle crises and transformation",
+    "Spiritual depth and detachment from material illusions",
+    "Success in research, psychology, tantra, or hidden sciences"
+  ],
+
+  "negative_results": [
+    "Chronic diseases and long-lasting health issues",
+    "Accidents, sudden shocks, and unexpected losses",
+    "Fear, anxiety, mental turbulence, and inner conflicts",
+    "Loss through partnership or joint assets",
+    "Obstacles in life path or repeated setbacks",
+    "Exposure to scandals or hidden enemies"
+  ],
+
+  "influence_rules": {
+    "benefic_in_8th": "Gives long life, intuitive wisdom, gains through inheritance, and spiritual insight.",
+    "malefic_in_8th": "Causes accidents, chronic illnesses, sudden losses, and mental stress.",
+    "8th_lord_strong": "Indicates good longevity, hidden strengths, and transformational power.",
+    "8th_lord_weak": "Reduces longevity, causes instability, fears, and vulnerability to sudden events."
+  },
+
+  "source": {
+    "text": "Brihat Parashara Hora Shastra",
+    "chapter": "Bhava Phala Adhyaya",
+    "verse_reference": "BPHS House 8 classical synthesis"
+  },
+
+  "metadata": {
+    "tags": [
+      "ayushya",
+      "longevity",
+      "accident",
+      "obstacles",
+      "occult",
+      "tantra",
+      "research",
+      "house_8",
+      "inheritance",
+      "bphs",
+      "classical"
+    ],
+    "accuracy_classical": 100,
+    "language": ["sa", "iast", "en", "hi"]
+  }
+}

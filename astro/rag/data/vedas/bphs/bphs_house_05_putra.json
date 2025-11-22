@@ -1,0 +1,69 @@
+{
+  "id": "bphs_house_05_putra",
+  "house": 5,
+  "name_sanskrit": "पुत्र भाव / बुद्धि भाव / पूर्व पुण्य भाव",
+  "name_english": "5th House — Putra / Buddhi / Purva-Punya Bhava",
+  "type": "house_result",
+
+  "sanskrit": "पुत्रविद्याबुद्धिलाभं मन्त्रैः प्रीतिं तथा श्रियम्। राज्यसंसिद्धिमाप्नोति पंचमात् फलमिच्छेत्॥",
+  "iast": "putra-vidyā-buddhi-lābhaṃ mantraiḥ prītiṃ tathā śriyam. rājya-saṃsiddhim āpnoti pañcamāt phalam icchet.",
+
+  "english": "The 5th house signifies children, intelligence, creativity, memory, education, mantra siddhi, affection, speculative gains, romance, past-life merits, and overall fortune derived from one’s punya. It also governs cognitive strength and higher learning.",
+  "hindi": "पाँचवाँ भाव संतान, बुद्धि, शिक्षा, प्रेम, रचनात्मकता, स्मरण शक्ति, मंत्र-सिद्धि, और पूर्व जन्म के पुण्यों का प्रतिनिधित्व करता है। यह भाव भाग्य और मानसिक क्षमता को दर्शाता है।",
+
+  "core_significations": {
+    "children": ["offspring", "pregnancy", "fertility", "child happiness"],
+    "mind_intellect": ["intelligence", "memory", "creativity", "decision making"],
+    "spiritual": ["mantra siddhi", "devotion", "purva-punya"],
+    "learning": ["education", "higher learning", "scriptural study"],
+    "gains": ["speculation", "lottery", "windfall gains"]
+  },
+
+  "positive_results": [
+    "Happy and successful children",
+    "Strong intelligence, memory, creativity",
+    "Success in education and competitive exams",
+    "Mantra siddhi and spiritual progress",
+    "Speculative financial gains",
+    "Inherited good karma from past births"
+  ],
+
+  "negative_results": [
+    "Issues with children or childbirth",
+    "Poor memory or lack of concentration",
+    "Educational setbacks or confusion",
+    "Romantic disappointments",
+    "Speculative losses",
+    "Weak purva-punya leading to struggle"
+  ],
+
+  "influence_rules": {
+    "benefic_in_5th": "Enhances intelligence, education, children-related happiness, creative talents, and spiritual aptitude.",
+    "malefic_in_5th": "May cause child-related problems, poor judgement, instability in romance, and mental stress.",
+    "5th_lord_strong": "Gives high intelligence, successful children, punya, fortune, and educational success.",
+    "5th_lord_weak": "Can cause child-related delays, poor memory, lack of fortune, and educational failures."
+  },
+
+  "source": {
+    "text": "Brihat Parashara Hora Shastra",
+    "chapter": "Bhava Phala Adhyaya",
+    "verse_reference": "BPHS House 5 classical synthesis"
+  },
+
+  "metadata": {
+    "tags": [
+      "putra",
+      "buddhi",
+      "purva_punya",
+      "house_5",
+      "children",
+      "intelligence",
+      "creativity",
+      "education",
+      "bphs",
+      "classical"
+    ],
+    "accuracy_classical": 100,
+    "language": ["sa", "iast", "en", "hi"]
+  }
+}

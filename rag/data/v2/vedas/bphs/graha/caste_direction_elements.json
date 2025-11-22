@@ -1,0 +1,170 @@
+[
+  {
+    "id": "bphs_ch3_surya_caste_direction",
+    "source": "BPHS",
+    "chapter": "3",
+    "verse_start": 21,
+    "verse_end": 40,
+    "sanskrit": null,
+    "iast": "Sūrya",
+    "translation_en": "Sūrya is a royal Grah (Kshatriya caste). Strong in the South direction. Strong during daytime. The deity is Fire (Agni). Governs bones among bodily tissues (Sapta Dhatus). Abode is temple. Period is Ayana (solstice period). Taste is pungent. Related to strong trees with stout trunks.",
+    "translation_hi": null,
+    "commentary_en": "Sun belongs to royal/warrior (Kshatriya) caste indicating authority and power. Gains directional strength in the South. Most powerful during day hours. Fire deity Agni presides. Governs skeletal structure (bones). Associated with temples (sacred places), solstice periods, pungent taste, and strong sturdy trees.",
+    "effects": "Sun's royal caste indicates leadership, authority, government connections. South direction and daytime increase his power. Temple association shows spiritual authority. Bone signification relates to structural integrity of body.",
+    "do": [],
+    "avoid": [],
+    "tags": ["graha", "surya", "caste", "direction", "element", "taste", "abode"],
+    "keywords": ["kshatriya", "royal", "south", "daytime", "agni", "fire", "bones", "temple", "ayana", "pungent", "strong_trees"],
+    "notes": {
+      "need_source": false,
+      "warnings": ["Sanskrit verses not provided in source HTML"]
+    }
+  },
+  {
+    "id": "bphs_ch3_chandra_caste_direction",
+    "source": "BPHS",
+    "chapter": "3",
+    "verse_start": 21,
+    "verse_end": 40,
+    "sanskrit": null,
+    "iast": "Candra",
+    "translation_en": "Candra belongs to commercial community (Vaishya caste). Strong in the North direction. Strong during night. The deity is Water (Varuna). Governs blood among bodily tissues. Abode is watery place. Period is Muhurta (48 minutes). Taste is saline. Related to milky trees and rubber yielding plants.",
+    "translation_hi": null,
+    "commentary_en": "Moon belongs to merchant/commercial (Vaishya) caste indicating trade, commerce, and material resources. Gains directional strength in the North. Most powerful during night. Water deity Varuna presides. Governs blood/circulatory system. Associated with water bodies, short time periods (Muhurta), salty taste, and milk-producing plants.",
+    "effects": "Moon's Vaishya caste indicates commerce, trade, public relations. North direction and nighttime increase power. Water association shows emotional and fluid nature. Blood signification relates to circulation and life force.",
+    "do": [],
+    "avoid": [],
+    "tags": ["graha", "chandra", "caste", "direction", "element", "taste", "abode"],
+    "keywords": ["vaishya", "merchant", "north", "nighttime", "varuna", "water", "blood", "watery_place", "muhurta", "saline", "milky_trees"],
+    "notes": {
+      "need_source": false,
+      "warnings": ["Sanskrit verses not provided in source HTML"]
+    }
+  },
+  {
+    "id": "bphs_ch3_mangala_caste_direction",
+    "source": "BPHS",
+    "chapter": "3",
+    "verse_start": 20,
+    "verse_end": 40,
+    "sanskrit": null,
+    "iast": "Maṅgala",
+    "translation_en": "The deity is Subrahmanya. Strong in the South direction. Strong during night. Governs fire element (Agni Tattva). Governs marrow among bodily tissues. Abode is place of fire. Period is a day (day and night together). Taste is bitter. Related to bitter trees like lemon plants.",
+    "translation_hi": null,
+    "commentary_en": "Mars has Subrahmanya (Kartikeya/Skanda) as presiding deity indicating warrior nature. Gains directional strength in South. Most powerful during night despite fire nature. Governs fire element. Rules bone marrow. Associated with fire places (kitchens, furnaces), daily time period, bitter taste, and bitter plant species.",
+    "effects": "Mars' fire element and Subrahmanya deity show martial, aggressive energy. South direction and night strength create powerful combination. Marrow signification relates to inner strength and immunity.",
+    "do": [],
+    "avoid": [],
+    "tags": ["graha", "mangala", "direction", "element", "taste", "abode"],
+    "keywords": ["subrahmanya", "south", "nighttime", "fire_element", "agni_tattva", "marrow", "fire_place", "day_period", "bitter", "bitter_trees"],
+    "notes": {
+      "need_source": false,
+      "warnings": ["Sanskrit verses not provided in source HTML", "Caste not explicitly mentioned for Mars"]
+    }
+  },
+  {
+    "id": "bphs_ch3_budha_caste_direction",
+    "source": "BPHS",
+    "chapter": "3",
+    "verse_start": 20,
+    "verse_end": 40,
+    "sanskrit": null,
+    "iast": "Budha",
+    "translation_en": "Budha belongs to commercial community (Vaishya caste). Strong in the East direction. Strong during both day and night. The deity is Maha Vishnu. Governs earth element (Prithvi Tattva). Governs skin among bodily tissues. Abode is sport-ground/playground. Period is Ritu (season). Taste is mixed. Related to fruitless trees.",
+    "translation_hi": null,
+    "commentary_en": "Mercury belongs to merchant (Vaishya) caste indicating commerce and communication. Gains directional strength in East. Uniquely powerful both day and night. Lord Vishnu presides showing preservation and balance. Governs earth element and skin. Associated with playgrounds (indicating youthfulness), seasons, mixed taste (versatility), and non-fruit bearing trees.",
+    "effects": "Mercury's Vaishya nature shows trade, communication, versatility. East direction favors learning and new beginnings. Day-night strength shows adaptability. Skin signification relates to protection and sensitivity.",
+    "do": [],
+    "avoid": [],
+    "tags": ["graha", "budha", "caste", "direction", "element", "taste", "abode"],
+    "keywords": ["vaishya", "merchant", "east", "day_and_night", "vishnu", "earth_element", "prithvi", "skin", "playground", "ritu", "mixed_taste", "fruitless_trees"],
+    "notes": {
+      "need_source": false,
+      "warnings": ["Sanskrit verses not provided in source HTML"]
+    }
+  },
+  {
+    "id": "bphs_ch3_guru_caste_direction",
+    "source": "BPHS",
+    "chapter": "3",
+    "verse_start": 20,
+    "verse_end": 40,
+    "sanskrit": null,
+    "iast": "Guru",
+    "translation_en": "Guru is a Brahmin. Strong in the East direction. Strong during daytime. The deity is Indra. Governs space/ether element (Akasha Tattva). Governs fat among bodily tissues. Abode is treasure-house. Period is month. Taste is sweet. Related to fruitful trees.",
+    "translation_hi": null,
+    "commentary_en": "Jupiter belongs to priestly (Brahmin) caste indicating knowledge, teaching, and spiritual authority. Gains directional strength in East. Most powerful during day. King of Gods Indra presides showing rulership and prosperity. Governs space/ether element and body fat. Associated with treasure houses (wealth), monthly periods, sweet taste, and fruit-bearing trees.",
+    "effects": "Jupiter's Brahmin status indicates wisdom, teaching, spirituality. East direction favors expansion and knowledge. Treasure association shows wealth. Fat signification relates to prosperity and nourishment.",
+    "do": [],
+    "avoid": [],
+    "tags": ["graha", "guru", "caste", "direction", "element", "taste", "abode"],
+    "keywords": ["brahmin", "priest", "east", "daytime", "indra", "space_element", "akasha", "ether", "fat", "treasure_house", "month", "sweet", "fruitful_trees"],
+    "notes": {
+      "need_source": false,
+      "warnings": ["Sanskrit verses not provided in source HTML"]
+    }
+  },
+  {
+    "id": "bphs_ch3_shukra_caste_direction",
+    "source": "BPHS",
+    "chapter": "3",
+    "verse_start": 20,
+    "verse_end": 40,
+    "sanskrit": null,
+    "iast": "Śukra",
+    "translation_en": "Śukra is a Brahmin. Strong in the North direction. Strong during daytime (note: source says daytime for benefics generally). The deity is Shachi Devi (consort of Indra). Governs water element (Jala Tattva). Governs semen/reproductive fluid among bodily tissues. Abode is bed-room. Period is fortnight. Taste is acidulous (sour). Related to floral plants.",
+    "translation_hi": null,
+    "commentary_en": "Venus belongs to priestly (Brahmin) caste despite being a minister, indicating refined arts and knowledge. Gains directional strength in North. Powerful during day as a benefic. Shachi Devi presides showing beauty and prosperity. Governs water element and reproductive fluids. Associated with bedrooms (intimacy), fortnightly periods, sour taste, and flowering plants.",
+    "effects": "Venus' Brahmin status with bedroom association shows refined pleasures. North direction and water element indicate nurturing. Semen signification relates to creation and reproduction.",
+    "do": [],
+    "avoid": [],
+    "tags": ["graha", "shukra", "caste", "direction", "element", "taste", "abode"],
+    "keywords": ["brahmin", "priest", "north", "daytime", "shachi_devi", "water_element", "jala", "semen", "bedroom", "fortnight", "acidulous", "sour", "floral_plants"],
+    "notes": {
+      "need_source": false,
+      "warnings": ["Sanskrit verses not provided in source HTML", "Some ambiguity on day/night strength - source indicates nighttime strength but also states benefics are strong in daytime"]
+    }
+  },
+  {
+    "id": "bphs_ch3_shani_caste_direction",
+    "source": "BPHS",
+    "chapter": "3",
+    "verse_start": 20,
+    "verse_end": 40,
+    "sanskrit": null,
+    "iast": "Śani",
+    "translation_en": "Śani rules the Sudras (laborer/4th caste). Strong in the West direction. Strong during nighttime. The deity is Brahma. Governs air element (Vayu Tattva). Governs muscles among bodily tissues. Abode is filthy ground. Period is year. Taste is astringent. Related to useless trees.",
+    "translation_hi": null,
+    "commentary_en": "Saturn belongs to laborer/servant (Sudra) caste indicating hard work and service. Uniquely gains directional strength in West. Most powerful during night. Creator deity Brahma presides (notably different from typical association). Governs air element and musculature. Associated with filthy/dirty places, annual periods, astringent taste, and useless/barren trees.",
+    "effects": "Saturn's Sudra status indicates labor, service, obstacles. West direction shows endings and completion. Filthy place association shows degradation. Muscle signification relates to physical labor and endurance.",
+    "do": [],
+    "avoid": [],
+    "tags": ["graha", "shani", "caste", "direction", "element", "taste", "abode"],
+    "keywords": ["sudra", "laborer", "servant", "west", "nighttime", "brahma", "air_element", "vayu", "muscles", "filthy_ground", "year", "astringent", "useless_trees"],
+    "notes": {
+      "need_source": false,
+      "warnings": ["Sanskrit verses not provided in source HTML"]
+    }
+  },
+  {
+    "id": "bphs_ch3_rahu_ketu_outcaste",
+    "source": "BPHS",
+    "chapter": "3",
+    "verse_start": 41,
+    "verse_end": 44,
+    "sanskrit": null,
+    "iast": "Rāhu and Ketu",
+    "translation_en": "Rāhu rules the outcaste. Ketu is similar to Rāhu. Both are part of the planetary army.",
+    "translation_hi": null,
+    "commentary_en": "Rāhu and Ketu are outside the varna system, ruling outcastes and unconventional elements. They form the military forces in the planetary cabinet. Their nature is to disrupt established order and create sudden changes.",
+    "effects": "Shadow planets rule outcaste status, indicating unconventional paths, foreign elements, sudden disruptions, and matters outside societal norms. They create confusion but also spiritual breakthroughs.",
+    "do": [],
+    "avoid": [],
+    "tags": ["graha", "rahu", "ketu", "caste", "outcaste", "shadow_planets"],
+    "keywords": ["outcaste", "unconventional", "foreign", "army", "shadow", "disruption"],
+    "notes": {
+      "need_source": false,
+      "warnings": ["Sanskrit verses not provided in source HTML", "Very limited information on Rahu/Ketu elemental attributes"]
+    }
+  }
+]

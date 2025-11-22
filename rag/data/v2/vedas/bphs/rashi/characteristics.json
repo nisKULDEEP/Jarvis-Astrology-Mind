@@ -1,0 +1,65 @@
+[
+  {
+    "id": "bphs_ch4_rashi_classification",
+    "source": "BPHS",
+    "chapter": "4",
+    "verse_start": 1,
+    "verse_end": 10,
+    "sanskrit": null,
+    "iast": "Rāśi",
+    "translation_en": "The 12 Rashis (signs) are classified as: MOVABLE (Chara) - Aries, Cancer, Libra, Capricorn; FIXED (Sthira) - Taurus, Leo, Scorpio, Aquarius; DUAL (Ubhaya) - Gemini, Virgo, Sagittarius, Pisces. ELEMENTS: Fire - Aries, Leo, Sagittarius; Earth - Taurus, Virgo, Capricorn; Air - Gemini, Libra, Aquarius; Water - Cancer, Scorpio, Pisces. GENDER: Male/Odd - Aries, Gemini, Leo, Libra, Sagittarius, Aquarius; Female/Even - Taurus, Cancer, Virgo, Scorpio, Capricorn, Pisces.",
+    "translation_hi": null,
+    "commentary_en": "BPHS Chapter 4 provides foundational rashi classifications essential for chart analysis. Movable signs indicate change and activity, fixed signs show stability and persistence, dual signs represent adaptability. Elements determine temperament: fire=energetic, earth=practical, air=intellectual, water=emotional. Gender affects expression: male=outward/active, female=inward/receptive.",
+    "effects": "Movable rashi placement: quick changes, adaptability, restlessness. Fixed rashi: stability, stubbornness, sustained efforts. Dual rashi: versatility, indecision, communication skills. Element determines core temperament and life approach.",
+    "do": [],
+    "avoid": [],
+    "tags": ["rashi", "signs", "classification", "elements", "bphs"],
+    "keywords": ["rashi", "signs", "movable", "fixed", "dual", "chara", "sthira", "ubhaya", "fire", "earth", "air", "water"],
+    "notes": {
+      "need_source": false,
+      "warnings": ["Sanskrit verses not provided in HTML source"]
+    }
+  },
+  {
+    "id": "bphs_ch4_rashi_lordships",
+    "source": "BPHS",
+    "chapter": "4",
+    "verse_start": 3,
+    "verse_end": 6,
+    "sanskrit": null,
+    "iast": null,
+    "translation_en": "Rashi lordships: Sun lords Leo, Moon lords Cancer, Mars lords Aries and Scorpio, Mercury lords Gemini and Virgo, Jupiter lords Sagittarius and Pisces, Venus lords Taurus and Libra, Saturn lords Capricorn and Aquarius. Exaltation and debilitation signs: Sun exalts in Aries/debilitates in Libra, Moon in Taurus/Scorpio, Mars in Capricorn/Cancer, Mercury in Virgo/Pisces, Jupiter in Cancer/Capricorn, Venus in Pisces/Virgo, Saturn in Libra/Aries.",
+    "translation_hi": null,
+    "commentary_en": "Planetary lordships determine how each planet expresses through signs. Sun and Moon have single lordships (royal status), while other planets rule two signs each. Exaltation (uchcha) is the sign where planet is most powerful, debilitation (neecha) is weakest. These are 180° opposite. Moolatrikona portions within own signs represent intermediate strength.",
+    "effects": "Planet in own sign: comfortable expression, strength. Planet exalted: maximum benefic results, power, authority in that area. Planet debilitated: weakness, struggles, need for remedies. Lordship determines functional nature in chart.",
+    "do": [],
+    "avoid": [],
+    "tags": ["rashi", "lordship", "exaltation", "debilitation", "bphs"],
+    "keywords": ["lordship", "exaltation", "debilitation", "uchcha", "neecha", "own_sign", "moolatrikona"],
+    "notes": {
+      "need_source": false,
+      "warnings": ["Sanskrit verses not provided in HTML source"]
+    }
+  },
+  {
+    "id": "bphs_ch4_rashi_nature",
+    "source": "BPHS",
+    "chapter": "4",
+    "verse_start": 8,
+    "verse_end": 9,
+    "sanskrit": null,
+    "iast": null,
+    "translation_en": "Rashi types by body: BIPED/HUMAN - Gemini, Virgo, Libra (first half), Sagittarius (first half), Aquarius. QUADRUPED - Aries, Taurus, Leo, Sagittarius (second half). CENTIPEDE/INSECT - Scorpio, Capricorn (second half). WATERY - Cancer, Pisces, Capricorn (first half). Some signs rise with head (Shirshodaya): Gemini, Leo, Virgo, Libra, Scorpio, Aquarius. Others rise with back (Prishthodaya): Aries, Taurus, Cancer, Sagittarius, Capricorn, Pisces.",
+    "translation_hi": null,
+    "commentary_en": "These classifications affect physical appearance, occupation types, and life patterns. Human signs give human-like intelligence and social skills. Quadruped signs relate to animals, agriculture, and physical labor. Centipede/insect signs indicate complexity, secrets, or underground matters. Watery signs connect to liquids, emotions, and maritime. Rising pattern (head/back) affects birth circumstances and early life.",
+    "effects": "Ascendant in human sign: refined, intellectual, social occupations. Quadruped: physical work, animal husbandry. Watery: emotional, fluid professions (shipping, liquids). Rising pattern affects physical birth process and early childhood experiences.",
+    "do": [],
+    "avoid": [],
+    "tags": ["rashi", "classification", "physical_type", "rising", "bphs"],
+    "keywords": ["biped", "quadruped", "watery", "human_signs", "animal_signs", "shirshodaya", "prishthodaya"],
+    "notes": {
+      "need_source": false,
+      "warnings": ["Sanskrit verses not provided in HTML source"]
+    }
+  }
+]

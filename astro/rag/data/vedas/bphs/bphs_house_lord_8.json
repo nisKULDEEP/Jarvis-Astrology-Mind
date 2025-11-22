@@ -1,0 +1,90 @@
+{
+  "id": "bphs_house_lord_8",
+  "house": 8,
+  "house_name": "Ayush / Mrityu Bhava (Longevity, Mysteries, Sudden Events)",
+  "type": "house_lord_result",
+
+  "sanskrit": "अष्टमेशो यदि शुभभावस्थितो दीर्घायुरुत्तमः ।\nविनाशे वा पापदृष्टः पापयुक्तोऽल्पायुरुच्यते ॥\nअष्टमे भावगः पापैः पीड़ितो रोगपीडितः ।\nदुःखयुक्तो व्ययात्यन्तो दारिद्र्यं चापि विन्दति ॥",
+
+  "iast": "aṣṭameśo yadi śubha-bhāva-sthito dīrghāyur uttamaḥ,\nvināśe vā pāpa-dṛṣṭaḥ pāpa-yukto'lpāyur ucyate.\naṣṭame bhāvagaḥ pāpaiḥ pīḍito roga-pīḍitaḥ,\nduḥkha-yukto vyayātyanto dāridryaṃ cāpi vindati.",
+
+  "english": "If the lord of the 8th house occupies benefic houses or is associated with auspicious planets, the native enjoys long life, resilience, spiritual depth, and hidden support. When afflicted, placed in malefic houses, or joined by cruel planets, it causes short life, accidents, chronic diseases, losses, fear, disgrace, and sudden misfortunes. Its placement shows hidden matters, transformations, mysteries, and karmic debts.",
+
+  "hindi": "यदि अष्टमेश शुभ भावों में हो या शुभ ग्रहों से युक्त/दृष्ट हो तो दीर्घायु, रोगों से मुक्ति, गहन अध्यात्म, रहस्य-विद्या, और छुपा हुआ सहयोग मिलता है। यदि पापभाव में हो या पापग्रहों से पीड़ित हो तो अल्पायु, दुर्घटना, रोग, अचानक हानि, भय, मानसिक तनाव और अप्रत्याशित विपत्ति प्राप्त होती है। यह जन्मकर्म, परिवर्तन और गुप्त घटनाओं का सूचक है।",
+
+  "classical_principles": {
+    "strong_positions": [
+      "Own sign",
+      "Exaltation",
+      "Kendra (1,4,7,10) — mixed results, longevity improves",
+      "Trikona (5,9) — spiritual depth",
+      "Association with benefics (Jupiter, Venus, Mercury)",
+      "8th lord in 11th or 10th — gain through hidden sources"
+    ],
+    "weak_positions": [
+      "6th house — health issues but victories after suffering",
+      "8th lord in 8th — strong longevity but troubled early years",
+      "12th house — losses, hospitalization",
+      "Affliction by Saturn, Rahu, Ketu, Mars",
+      "Conjunction with 6th/12th lords"
+    ]
+  },
+
+  "positive_effects": [
+    "Long life (if well placed)",
+    "Mastery of occult, tantra, mysticism",
+    "Hidden wealth or unexpected gains",
+    "Deep intuition and research ability",
+    "Strong recovery from illness",
+    "Protection from hidden enemies",
+    "Success in insurance, mining, investigation fields"
+  ],
+
+  "negative_effects": [
+    "Accidents, injuries, surgeries",
+    "Chronic illness if afflicted",
+    "Sudden losses or shocks",
+    "Mental fear, anxiety, instability",
+    "Trouble from inheritance disputes",
+    "Secret enemies, scandals",
+    "Obstacles in relationships"
+  ],
+
+  "special_rules": [
+    "8th lord in Lagna → mysterious personality, transformation, sometimes health struggles.",
+    "8th lord in 2nd → family disturbances, loss of wealth, harsh speech.",
+    "8th lord in 7th → spouse health issues; secret affairs possible if afflicted.",
+    "8th lord in 10th → transformation in career, sudden rises/falls.",
+    "8th lord in 11th → unexpected gains; income from hidden sources.",
+    "With Moon afflicted → emotional instability; past-life karma activation.",
+    "With Jupiter → spiritual upliftment; protection from calamities."
+  ],
+
+  "recommended_remedies": [
+    "Worship Lord Mahāmrityunjaya (Shiva)",
+    "Chant Mahamrityunjaya Mantra daily",
+    "Donate black sesame, mustard oil, blankets",
+    "Avoid risky decisions on Tuesdays/Saturdays",
+    "Perform Rudrabhisheka for longevity"
+  ],
+
+  "source": {
+    "text": "Brihat Parashara Hora Shastra",
+    "chapter": "House Lord Effects — Ashtama Bhava",
+    "verse_reference": "BPHS: Eighth Lord Results"
+  },
+
+  "metadata": {
+    "tags": [
+      "bphs",
+      "house_lords",
+      "longevity",
+      "mysteries",
+      "accidents",
+      "transformation",
+      "karma",
+      "mrityu"
+    ],
+    "language": ["sa", "iast", "en", "hi"]
+  }
+}

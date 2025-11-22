@@ -1,0 +1,38 @@
+[
+  {
+    "id": "phaladeepika_yogas_overview",
+    "source": "Phaladeepika",
+    "chapter": "33+",
+    "verse_start": null,
+    "verse_end": null,
+    "sanskrit": null,
+    "iast": "Yoga",
+    "translation_en": "Phaladeepika Chapters 33 onwards describe various yogas (planetary combinations). These include Raja Yogas (power), Dhana Yogas (wealth), Arishta Yogas (afflictions), and other special combinations that modify life outcomes based on planetary relationships and placements.",
+    "translation_hi": null,
+    "commentary_en": "Mantreswara's yoga descriptions provide practical combination analysis. The text focuses on how planetary associations, exchanges, aspects, and house placements create specific life patterns. Yogas must be assessed alongside planetary strength and dasha timing for accurate prediction.",
+    "effects": "Yogas indicate special life patterns beyond basic planet-house analysis. Raja yogas bring power and status, dhana yogas create wealth, arishta yogas warn of challenges. Yoga strength depends on involved planets' dignity and aspects.",
+    "do": [],
+    "avoid": [],
+    "tags": [
+      "yogas",
+      "combinations",
+      "raja_yoga",
+      "dhana_yoga",
+      "phaladeepika"
+    ],
+    "keywords": [
+      "yogas",
+      "planetary_combinations",
+      "raja_yoga",
+      "dhana_yoga",
+      "arishta_yoga"
+    ],
+    "notes": {
+      "need_source": false,
+      "warnings": [
+        "This is overview - specific yoga definitions require full chapter extraction",
+        "Chapters 33+ available for detailed parsing"
+      ]
+    }
+  }
+]

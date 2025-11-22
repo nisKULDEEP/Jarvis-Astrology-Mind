@@ -1,0 +1,105 @@
+{
+  "id": "bphs_graha_sun_nature",
+  "graha": "Sun",
+  "graha_sanskrit": "रवि / सूर्य",
+  "type": "graha_nature",
+
+  "sanskrit": "रविर्गौरवतेजस्वी क्रूरोऽग्निस्वरूपकः।\nअहंकारस्य कर्ता च देवानां प्राणभूतकृत्॥",
+  "iast": "ravir gaurava-tejasvī krūro'gnisvarūpakaḥ.\nahaṃkārasya kartā ca devānāṃ prāṇabhūtakṛt॥",
+
+  "english": "The Sun is authoritative, radiant, fiery, cruel in nature, the creator of ego, and the life-force of gods. He represents willpower, vitality, authority, and illumination.",
+  "hindi": "सूर्य गौरवशाली, तेजस्वी, अग्नितुल्य, कठोर स्वभाव वाला ग्रह है। यह अहंकार, आत्मबल, अधिकार, जीवनशक्ति और प्रकाश का कारक है।",
+
+  "core_qualities": {
+    "guna": "Sattva with dominance of Agni",
+    "caste": "Kshatriya",
+    "direction": "East",
+    "temperament": "Cruel (क्रूर)",
+    "element": "Fire",
+    "nature": ["Authority", "Vitality", "Leadership", "Ego", "Clarity"]
+  },
+
+  "significations_classical": [
+    "Soul (आत्मा)",
+    "Ego & Self-identity",
+    "Authority & Kingship",
+    "Vitality & Health",
+    "Vision",
+    "Father",
+    "Government & Power",
+    "Fame and Recognition",
+    "Courage and Willpower"
+  ],
+
+  "positive_manifestations": [
+    "Strong leadership and decision-making power",
+    "Clarity of purpose and self-confidence",
+    "Vitality, immunity, and physical strength",
+    "Respect, honor, and status in society",
+    "Steadfast will and determination"
+  ],
+
+  "negative_manifestations": [
+    "Harshness, ego, and authoritarian behavior",
+    "Burnout, fever, heart-related weakness",
+    "Conflicts with authority or father",
+    "Excess pride or rigidness",
+    "Impatience and intolerance"
+  ],
+
+  "benefic_conditions": [
+    "When exalted (Aries 10°)",
+    "In own sign (Leo)",
+    "In friendly signs (Jupiter/Mars houses)",
+    "With benefics",
+    "In Kendra/Trikona positions",
+    "With strong Shadbala"
+  ],
+
+  "malefic_conditions": [
+    "When debilitated (Libra 10°)",
+    "With malefics (especially Rahu)",
+    "In 6, 8, 12 houses (depending on chart)",
+    "Aspected by Saturn/Rahu",
+    "Weak in Shadbala"
+  ],
+
+  "day_strength": "Strong on Sunday",
+  "metal_gemstone": {
+    "metal": "Gold",
+    "gemstone": "Ruby (Manikya)",
+    "gemstone_note": "Use only under guidance; based on lagna and Sun’s condition."
+  },
+
+  "remedial_measures_classical": [
+    "Surya Arghya at sunrise",
+    "Aditya Hridayam Stotra",
+    "Worship of Lord Shiva",
+    "Offering water to the Sun",
+    "Charity related to wheat, copper, and red cloth",
+    "Fasting on Sundays"
+  ],
+
+  "source": {
+    "text": "Brihat Parashara Hora Shastra",
+    "chapter": "Graha Swabhava Adhyaya",
+    "verse_reference": "BPHS Graha Nature — Surya"
+  },
+
+  "metadata": {
+    "tags": [
+      "sun",
+      "surya",
+      "ravisvabhava",
+      "graha_nature",
+      "authority",
+      "vitality",
+      "ego",
+      "leadership",
+      "fire",
+      "bphs"
+    ],
+    "accuracy_classical": 100,
+    "language": ["sa", "iast", "en", "hi"]
+  }
+}

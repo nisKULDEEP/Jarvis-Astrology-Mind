@@ -1,0 +1,866 @@
+[
+  {
+    "planet": "Sun",
+    "rashi": "Aries",
+    "sanskrit_name": "Mesha",
+    "result": "One, who has the Sun in Aries will comment on the meanings of Shastras, be famous in arts, fond of war, fierce, attached to his duty, fond of roaming, will have strong bones, be good in deeds, will do valorous acts, will be subjected to bilious and bloody disorders, be splendourous and strong. The native will also become a king.",
+    "keywords": ["famous in arts", "fierce", "valorous", "king"],
+    "needs_review": false
+  },
+  {
+    "planet": "Sun",
+    "rashi": "Taurus",
+    "sanskrit_name": "Vrishabha",
+    "result": "Indicates, that the native will have troubles from disease of face and eyes, will endure difficulties, will have an emaciated body, will not have many sons, will be beautiful (also means fortunate, nice, handsome etc.), will possess decorum, be wise, will hate barren (or confined) women, be endowed with eatables, garlands, robes and scents, will have knowledge of singing, playing musical instruments and dancing and will face risk from water.",
+    "keywords": ["disease of face", "beautiful", "wise", "musical"],
+    "needs_review": false
+  },
+  {
+    "planet": "Sun",
+    "rashi": "Gemini",
+    "sanskrit_name": "Mithuna",
+    "result": "Will be a scholar, be sweet in speech, affectionate (particularly to ones offspring), will have good conduct, be expert in profane knowledge and also in Sastras, be exceedingly affluent, liberal, skillful, be an astrologer, be mediocre in appearance, will have two mothers, be fortunate and modest.",
+    "keywords": ["scholar", "sweet speech", "affluent", "astrologer"],
+    "needs_review": false
+  },
+  {
+    "planet": "Sun",
+    "rashi": "Cancer",
+    "sanskrit_name": "Karka",
+    "result": "Indicates, that the native will not be steady in mind in respect of his undertakings, will be famous by virtue of his royal qualities, will hate his own men, be unfortunate in respect of wife (have an ugly wife), will be good-looking himself, be troubled due to imbalances of phlegm and bile, be distressed on account of labour (hard work), will like intoxicants, follow virtuous principles, be honourable, will be eloquent, will be a geographer and a scientist in the matter of atmosphere/space, will be very steady and will hate people from paternal side.",
+    "keywords": ["unsteady mind", "royal qualities", "honourable", "scientist"],
+    "needs_review": false
+  },
+  {
+    "planet": "Sun",
+    "rashi": "Leo",
+    "sanskrit_name": "Simha",
+    "result": "The native will destroy his enemies, be given to anger, will perform notable acts, will wander in forests, hills and fortresses, be enthusiastic, valorous, bright in appearance, will eat meat, flesh etc. and will be formidable. He will be restive, strong in a lasting measure, talkative, be a king, be plentiful in wealth and famous.",
+    "keywords": ["destroy enemies", "valorous", "formidable", "king"],
+    "needs_review": false
+  },
+  {
+    "planet": "Sun",
+    "rashi": "Virgo",
+    "sanskrit_name": "Kanya",
+    "result": "The person will possess a physique akin to that of a female, be a scholar, be weak, be an expert writer, be learned and will render service to Gods and elders. He will be expert in repairs of driven vehicles, will be skillful in Vedas, songs and playing instruments and will speak softly and kindly.",
+    "keywords": ["scholar", "writer", "skillful in Vedas", "soft speech"],
+    "needs_review": false
+  },
+  {
+    "planet": "Sun",
+    "rashi": "Libra",
+    "sanskrit_name": "Tula",
+    "result": "The native will face frustration, destruction and heavy expenditure, will be intent on living in foreign places (out of distress), be wicked, mean, be devoid of affection, will live by selling gold and other metals, be jealous, fond of doing others jobs, will co-habit with others wives, be dirty, will incur royal contempt and be shameless.",
+    "keywords": ["frustration", "heavy expenditure", "wicked", "shameless"],
+    "needs_review": false
+  },
+  {
+    "planet": "Sun",
+    "rashi": "Scorpio",
+    "sanskrit_name": "Vrischika",
+    "result": "The native with the Sun in Scorpio will have an incombatible lust for war, be away from Vedic (religious) path, be a liar, a dunce, will have a base, wicked wife (can also mean loss of wife), be cruel and be attached to mean women. He will be irascible, will follow bad course, be a miser, be fond of promoting quarrels, be troubled by weapons, fire and poison and be unfortunate in respect of parents.",
+    "keywords": ["lust for war", "cruel", "irascible", "miser"],
+    "needs_review": false
+  },
+  {
+    "planet": "Sun",
+    "rashi": "Sagittarius",
+    "sanskrit_name": "Dhanu",
+    "result": "One will be endowed with wealth, be dear to king, learned, will respect Gods and Brahmins, be skillful in rendering training in use of weapons and arrows and breeding of elephants, be fit to deal with, be honourable, be always peaceful, be rich, will possess a broad and beautiful physique, be helpful to relatives and be energetic.",
+    "keywords": ["wealthy", "learned", "honourable", "peaceful"],
+    "needs_review": false
+  },
+  {
+    "planet": "Sun",
+    "rashi": "Capricorn",
+    "sanskrit_name": "Makara",
+    "result": "One who has the Sun in Capricorn will be base, interested in bad women, be greedy, will advance with mean jobs, be endowed with various deeds, be timid, devoid of relatives, fickle-minded, fond of wandering, weak, will lose everything due to conflicts with his relatives and will be a voracious eater.",
+    "keywords": ["base", "greedy", "timid", "fickle-minded"],
+    "needs_review": false
+  },
+  {
+    "planet": "Sun",
+    "rashi": "Aquarius",
+    "sanskrit_name": "Kumbha",
+    "result": "One will suffer from heart diseases, will have enormous strength (courage), be very short-tempered, be fortunate through other housewives, be hated by the learned, be firm in his activities, be miserable, will have little wealth, be fraudulent, be not firm in friendship, will have dirty body and be a miser.",
+    "keywords": ["heart diseases", "courageous", "miserable", "fraudulent"],
+    "needs_review": false
+  },
+  {
+    "planet": "Sun",
+    "rashi": "Pisces",
+    "sanskrit_name": "Meena",
+    "result": "One will be friendly, will have tendency to amass, be fond of women and happy, be learned, will destroy many enemies and be wealthy and rich. He will be endowed with wife, good sons and servants, will have wealth on account of transactions via sea/river, be an eloquent speaker, but a liar, will suffer from diseases of the private parts and will have many a co-born.",
+    "keywords": ["friendly", "wealthy", "eloquent", "liar"],
+    "needs_review": false
+  },
+  {
+    "planet": "Moon",
+    "rashi": "Aries",
+    "sanskrit_name": "Mesha",
+    "result": "The native will have a golden coloured body, will be endowed with lasting wealth, be devoid of co-born, be valorous, self-respected, auspicious, prosperous, libidinous, will have weak legs, ugly nails and little hair, be fickle-minded, will consider honour, as wealth, will possess hands and legs, like the lotus, (i.e. these will be lotus-red), will have more sons, round eyes, be friendly, be afraid of getting into watery places, like river, well etc.), will have wounds on the head and be won over by females.",
+    "keywords": ["lasting wealth", "valorous", "self-respected", "fickle-minded"],
+    "needs_review": false
+  },
+  {
+    "planet": "Moon",
+    "rashi": "Taurus",
+    "sanskrit_name": "Vrishabha",
+    "result": "The native will be large-hearted, highly charitable, short-haired, libidinous, famous, brilliant, will have (more) daughters, will possess eyes resembling that of a bull, be in a position to differentiate between good and bad, be happy during middle and concluding parts of his life, will have strong waist, feet, shoulders, face etc., will have (some) identity on the side and back of the body, will walk beautifully and be endowed with forbearance.",
+    "keywords": ["large-hearted", "charitable", "famous", "brilliant"],
+    "needs_review": false
+  },
+  {
+    "planet": "Moon",
+    "rashi": "Gemini",
+    "sanskrit_name": "Mithuna",
+    "result": "One will have prominent nose and dark eyes, will be skillful in the art of love, poetry etc., will enjoy sexual pleasures, will have lines of fish in the palm, will be fond of worldly enjoyments, will be sinewy, be very intelligent, splendourous, be endowed with happiness, jocular disposition and eloquent speech, be won over by the females, will have a long body, will befriend neuters and will have two mothers.",
+    "keywords": ["skillful", "intelligent", "eloquent", "splendourous"],
+    "needs_review": false
+  },
+  {
+    "planet": "Moon",
+    "rashi": "Cancer",
+    "sanskrit_name": "Karka",
+    "result": "The native will be fortunate, valorous, be endowed with residence, friends, journeys and astrological knowledge, be sensuous, grateful, be a minister, be truthful, will live abroad, be passionate, hairy-bodied, fond of water and flowers, interested in construction of houses, wells etc. and will have a prominent neck.",
+    "keywords": ["fortunate", "valorous", "grateful", "passionate"],
+    "needs_review": false
+  },
+  {
+    "planet": "Moon",
+    "rashi": "Leo",
+    "sanskrit_name": "Simha",
+    "result": "One will have sturdy bones, sparse hair, wide face, small and yellowish eyes, will hate women, will suffer from hunger and thirst, will incur stomach disorders and tooth-decay, will eat flesh, be charitable, harsh, will have few sons, will seek sexual union in forests and hills, be respectfully disposed to his mother, will have broad chest, be valorous, dutiful and will have majestic looks.",
+    "keywords": ["charitable", "valorous", "dutiful", "majestic"],
+    "needs_review": false
+  },
+  {
+    "planet": "Moon",
+    "rashi": "Virgo",
+    "sanskrit_name": "Kanya",
+    "result": "One will be addicted to women, will have long hands, attractive body and face, beautiful teeth, eyes and ears, be learned, be a religious preceptor (teaching Vedas etc.), be an eloquent speaker, be truthful and pure, valorous, be kind to living beings, be interested in others affairs, be of forgiving disposition, be fortunate, will have more daughters, but not many sons.",
+    "keywords": ["learned", "eloquent", "truthful", "fortunate"],
+    "needs_review": false
+  },
+  {
+    "planet": "Moon",
+    "rashi": "Libra",
+    "sanskrit_name": "Tula",
+    "result": "The native will have elevated nose, broad eyes, will have weak (not prominent) face and emaciated body, will have many wives, many bulls (cattle) and abundant landed property, be valorous, will have testicles resembling that of an ox, be skillful in work, will honour Gods and the wise, be endowed with various kinds of wealth, will be conquered by females, will have an emaciated body (this is a repetition), will donate corns, will not be firm in disposition and will be helpful to his relatives.",
+    "keywords": ["valorous", "skillful", "wealthy", "helpful"],
+    "needs_review": false
+  },
+  {
+    "planet": "Moon",
+    "rashi": "Scorpio",
+    "sanskrit_name": "Vrischika",
+    "result": "One will be a miser, will have round (well grown) thighs, coarse physique and nose, will be cruel in acts, be a thief, be sick in childhood, will have spoiled chin and nails, but beautiful eyes, will be plentiful, industrious, skilful, fond of others housewives, devoid of relatives, insane (or infatuated with passion), valorous, will lose wealth due to royal wrath and will have a big abdomen and a big head.",
+    "keywords": ["miser", "cruel", "industrious", "valorous"],
+    "needs_review": false
+  },
+  {
+    "planet": "Moon",
+    "rashi": "Sagittarius",
+    "sanskrit_name": "Dhanu",
+    "result": "The native will be dwarfish, will have round eyes, big heart, waist and hands, be a good speaker, will have prominent shoulders and neck, will live near watery zone, will have knowledge of arts and secret affairs, be courageous, will possess strong bones, be very strong, will have strong neck and lips, be attached to his relatives, be grateful and distinguished. His legs will not be wider, when in position.",
+    "keywords": ["good speaker", "courageous", "grateful", "distinguished"],
+    "needs_review": false
+  },
+  {
+    "planet": "Moon",
+    "rashi": "Capricorn",
+    "sanskrit_name": "Makara",
+    "result": "The native will be a singer, will be averse to cold articles (or season), will have stout body, will be fond of truth and charity, be distinguished, famous, less irascible, be libidinous, unkind and shameless; will possess beautiful eyes and emaciated body, will violate teachers bed, be a poet, will have round thighs, be not very enthusiastic, be very miserly and will have long neck and ears.",
+    "keywords": ["singer", "charitable", "famous", "shameless"],
+    "needs_review": false
+  },
+  {
+    "planet": "Moon",
+    "rashi": "Aquarius",
+    "sanskrit_name": "Kumbha",
+    "result": "The person will have elevated nose, rough, or uneven body and stout hands and legs, will be addicted to intoxicants, will be averse to the virtuous, be not himself virtuous, will obtain illegal sons, will have stout head, ugly/diseased eyes, bright face and prominent waist, be an artisan, will have bad mentality, be miserable and will be very poor.",
+    "keywords": ["addicted", "not virtuous", "artisan", "miserable"],
+    "needs_review": false
+  },
+  {
+    "planet": "Moon",
+    "rashi": "Pisces",
+    "sanskrit_name": "Meena",
+    "result": "The native will be expert in fine arts, be capable of winning even unfavourable people, be learned in Shastras, beautiful bodied, proficient in music, very religious, will cohabit with many women, be a polite speaker, will serve the king, be somewhat irascible, will have a big head, be endowed with happiness and wealth, will be won over by the fair sex, be virtuous, be interested in sailing and be liberal.",
+    "keywords": ["expert in arts", "learned", "religious", "wealthy"],
+    "needs_review": false
+  },
+  {
+    "planet": "Mars",
+    "rashi": "Aries",
+    "sanskrit_name": "Mesha",
+    "result": "The native will be splendourous, truthful, valorous, be a king, be fond of war, interested in adventurous acts, be an Army chief, or head of a village, or a band; be delighted, charitable be endowed with a number of cows, goats etc. and grains, be fierce and will join many women.",
+    "keywords": ["splendourous", "truthful", "valorous", "charitable"],
+    "needs_review": false
+  },
+  {
+    "planet": "Mars",
+    "rashi": "Taurus",
+    "sanskrit_name": "Vrishabha",
+    "result": "The person will break the vows of chaste women, will eat voraciously, will have little wealth and few sons, be jealous, will maintain many people, will not trust others, will play violently, will speak very harshly, be fond of music, be sinful, be inimical to relatives and will bring infamy to his family.",
+    "keywords": ["voracious", "jealous", "harsh speech", "sinful"],
+    "needs_review": false
+  },
+  {
+    "planet": "Mars",
+    "rashi": "Gemini",
+    "sanskrit_name": "Mithuna",
+    "result": "The native will be splendourous, be capable of enduring miseries, be very learned, be well versed with poetical rules, skilful in various kinds of fine arts, fond of going to foreign countries, virtuously disposed, highly intelligent, favourably disposed to his sons and friends and will devote to various kinds of assignments.",
+    "keywords": ["splendourous", "learned", "skilful", "intelligent"],
+    "needs_review": false
+  },
+  {
+    "planet": "Mars",
+    "rashi": "Cancer",
+    "sanskrit_name": "Karka",
+    "result": "The subject will like living in others houses, be deformed, sick, will attain riches through agriculture, will enjoy royal food and robes during childhood, will eat food in others houses, will become wealthy through the source of water, be repeatedly anguished and be always distressed.",
+    "keywords": ["deformed", "sick", "wealthy", "distressed"],
+    "needs_review": false
+  },
+  {
+    "planet": "Mars",
+    "rashi": "Leo",
+    "sanskrit_name": "Simha",
+    "result": "The native will be impatient, be valorous, intent upon grabbing others money and children, will like to live in forests, be fond of eating cows flesh (or beef etc.), will lose his first wife, will kill snakes and animals, will be bereft of children, be devoid of charitable acts and be always active in his jobs.",
+    "keywords": ["impatient", "valorous", "active"],
+    "needs_review": false
+  },
+  {
+    "planet": "Mars",
+    "rashi": "Virgo",
+    "sanskrit_name": "Kanya",
+    "result": "The subject will be worthy of honour, be never rich, be very fond of sexual union and music, be soft and sweet spoken, will have various kinds of expenses, be not much valorous, be learned, will have ribs in their advanced position, will fear enemies very much, be skillful in Shastras and fine arts, be fond of bathing, make-up etc. and be splendourous.",
+    "keywords": ["honourable", "learned", "skillful", "splendourous"],
+    "needs_review": false
+  },
+  {
+    "planet": "Mars",
+    "rashi": "Libra",
+    "sanskrit_name": "Tula",
+    "result": "The person will be liable to wandering, will indulge in bad business, be an able speaker, be fortunate, deformed in respect of some limb, will have few relatives, be fond of wars, will lose his first wife, will deal in liquors and will earn through prostitutes to only lose.",
+    "keywords": ["wandering", "able speaker", "fortunate", "fond of wars"],
+    "needs_review": false
+  },
+  {
+    "planet": "Mars",
+    "rashi": "Scorpio",
+    "sanskrit_name": "Vrischika",
+    "result": "The native will be attached to trade, will be interested in Vedic knowledge, be leader of thieves, skilful in his duties, be interested in wars, be highly sinful, will do big crimes, will be perfidious towards his enemies, will betray, be disposed towards killing, be unhelpful, be a talebearer, will be endowed with lands, sons and wife and be troubled by poison, fire, weapons and wounds.",
+    "keywords": ["skilful", "sinful", "leader of thieves", "troubled"],
+    "needs_review": false
+  },
+  {
+    "planet": "Mars",
+    "rashi": "Sagittarius",
+    "sanskrit_name": "Dhanu",
+    "result": "The native will have many wounds, be emaciated, be harsh in speech, crafty, alienated, be a warrior endowed with chariots, elephants and Army men, will pass arrows on others Army from his chariot, be happy with hard work, will lose his happiness and money due to anger and will not honour elders.",
+    "keywords": ["wounds", "harsh speech", "warrior", "hard working"],
+    "needs_review": false
+  },
+  {
+    "planet": "Mars",
+    "rashi": "Capricorn",
+    "sanskrit_name": "Makara",
+    "result": "One will be wealthy (fortunate), be endowed with happiness and pleasures, be wealthy, will have an excellent disposition, be famous, be an Army chief, or a king, will possess a good wife, be successful in war, will live in his own country, be independent, be a protector, be virtuous and will be interested in various procedures.",
+    "keywords": ["wealthy", "famous", "successful", "virtuous"],
+    "needs_review": false
+  },
+  {
+    "planet": "Mars",
+    "rashi": "Aquarius",
+    "sanskrit_name": "Kumbha",
+    "result": "He will be devoid of both affection and purity, will look like an old person, will die a bad death, will have spite, jealousy, untruthful disposition, afflicted speech and lost wealth, will be ugly, will have (abundant) hair on the body, will lose money in gambling, will be unsightly, will have miserable profession, be fond of liquor and be unfortunate.",
+    "keywords": ["untruthful", "ugly", "unfortunate", "miserable"],
+    "needs_review": false
+  },
+  {
+    "planet": "Mars",
+    "rashi": "Pisces",
+    "sanskrit_name": "Meena",
+    "result": "The person will be troubled by diseases, will have indifferent children, will live in foreign countries, be insulted by his own relatives, will lose all his wealth by his cunning and cheating disposition, will be depressed in spirits, be very miserable, will disrespect elders and Brahmins, be unkind, will conceive (others) desires, be fond of praises and be famous.",
+    "keywords": ["diseased", "miserable", "unkind", "famous"],
+    "needs_review": false
+  },
+  {
+    "planet": "Mercury",
+    "rashi": "Aries",
+    "sanskrit_name": "Mesha",
+    "result": "The native will be fond of battles (be uncompromising), be very learned, wicked, emaciated, interested in music and dance, be untruthful, be attached to sexual pleasures, be a writer, will produce fictitious things, will eat much, will lose hard-earned money, will incur debts and imprisonment frequently and will be sometimes fickle minded and yet sometimes firm in disposition.",
+    "keywords": ["fond of battles", "learned", "untruthful", "fickle minded"],
+    "needs_review": false
+  },
+  {
+    "planet": "Mercury",
+    "rashi": "Taurus",
+    "sanskrit_name": "Vrishabha",
+    "result": "The native will be skilful, eminently liberal, be famous, will have knowledge of Vedas and Sastras, be fond of exercises, robes, ornaments and garlands, be firm in disposition, will have sincerely earned wealth, will possess a chaste wife, will be a soft and sweet speaker and be after sexual satisfaction.",
+    "keywords": ["skilful", "liberal", "famous", "wealthy"],
+    "needs_review": false
+  },
+  {
+    "planet": "Mercury",
+    "rashi": "Gemini",
+    "sanskrit_name": "Mithuna",
+    "result": "The subject will have an auspicious appearance, will speak sweetly, be very affluent, be an able speaker, be honourable, will give up his happiness, will cohabit less, will have two wives, be fond of arguments, will be learned in Vedas, Sastras etc., be a poet, be independent, dear, very munificent, proficient in work and will have many sons and friends.",
+    "keywords": ["auspicious", "affluent", "learned", "proficient"],
+    "needs_review": false
+  },
+  {
+    "planet": "Mercury",
+    "rashi": "Cancer",
+    "sanskrit_name": "Karka",
+    "result": "Will be learned, will be fond of living in other countries, be interested in cohabiting with women and also in music, be fickle-minded, prattling, inimical to his own relatives, will be fond of arguments, will lose wealth on account of enmity with women, be of bad disposition, be interested in many jobs, be a good poet and will be popular on account of the fame of his ancestors.",
+    "keywords": ["learned", "fickle-minded", "bad disposition", "poet"],
+    "needs_review": false
+  },
+  {
+    "planet": "Mercury",
+    "rashi": "Leo",
+    "sanskrit_name": "Simha",
+    "result": "The native will not possess even bit of wisdom, be famous in the world, be not truthful, will possess a weak memory, be wealthy, be not strong, will indulge in fratricide, be unfortunate in respect of wife, be independent, mean in conduct, be a servant, be devoid of children, be against his own race, but be favourable to others.",
+    "keywords": ["unwise", "famous", "wealthy", "independent"],
+    "needs_review": false
+  },
+  {
+    "planet": "Mercury",
+    "rashi": "Virgo",
+    "sanskrit_name": "Kanya",
+    "result": "The native will be quite virtuous, eloquent, skilful, will have knowledge of writing (be an exponent) and poetry, be learned in fine/mechanical arts, be sweet in disposition, be liked by women, be not much virile, be the eldest son of family, be honoured by virtuous, be disposed to serve others, modest, argumentative, famous, charitable and strong.",
+    "keywords": ["virtuous", "eloquent", "skilful", "learned"],
+    "needs_review": false
+  },
+  {
+    "planet": "Mercury",
+    "rashi": "Libra",
+    "sanskrit_name": "Tula",
+    "result": "The native will possess knowledge of arts, be intent upon arguments, be an able speaker, will spend money lavishly, will have business in various directions, will honour wise men, guests, Gods and preceptors (elders), be skilful in pretending to serve others, be amiable, devoted to Gods, fraudulent, fickle-minded and sometimes short-tempered and yet sometimes (notably) peaceful.",
+    "keywords": ["knowledgeable", "able speaker", "lavish", "amiable"],
+    "needs_review": false
+  },
+  {
+    "planet": "Mercury",
+    "rashi": "Scorpio",
+    "sanskrit_name": "Vrischika",
+    "result": "One will experience troubles, grief and evils, will hate the virtuous, will be devoid of truth, religion and shame, be a dunce, be not virtuous, be a miser, will cohabit with wicked women, be fond of giving cruel punishments, be not out spoken, be interested in blameworthy jobs, will incur debts, will join base men and will steel others properties.",
+    "keywords": ["troubles", "miser", "cruel", "debts"],
+    "needs_review": false
+  },
+  {
+    "planet": "Mercury",
+    "rashi": "Sagittarius",
+    "sanskrit_name": "Dhanu",
+    "result": "The native will be famous, liberal, will have knowledge of Vedas and Sastras, be valorous, will practice abstract meditation, be a minister, or family priest, be chief among his race-men, will be very rich, be interested in performing Yajas and teaching (Vedas etc.), be a skilful speaker, be charitable and be an expert in writing and fine arts.",
+    "keywords": ["famous", "liberal", "valorous", "expert"],
+    "needs_review": false
+  },
+  {
+    "planet": "Mercury",
+    "rashi": "Capricorn",
+    "sanskrit_name": "Makara",
+    "result": "The native will be mean, dull, impotent, will do others work, be devoid of virtues, be subjected to various kinds of miseries, will dream, wander etc., be a tale bearer, be untruthful, devoid of relatives, dirty and timid.",
+    "keywords": ["mean", "dull", "miserable", "untruthful"],
+    "needs_review": false
+  },
+  {
+    "planet": "Mercury",
+    "rashi": "Aquarius",
+    "sanskrit_name": "Kumbha",
+    "result": "The subject will be bereft of good disposition and good deeds, be attached to many religious acts, will give up doing worthy things, be insulted by others, be impure, be not virtuous, be very wicked, be inimical to wife, be devoid of carnal pleasures, be very unfortunate, very timid, impotent, dirty and modest.",
+    "keywords": ["wicked", "unfortunate", "timid", "impotent"],
+    "needs_review": false
+  },
+  {
+    "planet": "Mercury",
+    "rashi": "Pisces",
+    "sanskrit_name": "Meena",
+    "result": "One will be fond of good conduct and purity, will live in foreign countries, be issueless, poor, will have a chaste wife, be virtuous, fortunate, be devoid of religion, be skilful in stitching etc. and be devoid of profane knowledge, acquaintance with Sastras and fine arts, will be proficient in bagging others wealth and will be devoid of wealth.",
+    "keywords": ["virtuous", "fortunate", "skillful", "proficient"],
+    "needs_review": false
+  },
+  {
+    "planet": "Jupiter",
+    "rashi": "Aries",
+    "sanskrit_name": "Mesha",
+    "result": "One will be argumentative in disposition, will acquire precious stones and ornaments out of his efforts, will be endowed with strength, sons and wealth, will have eminent and famous profession, be splendourous, will have many enemies, much expenses and an injured body and will confer fierce and cruel punishments.",
+    "keywords": ["argumentative", "wealthy", "eminent", "splendourous"],
+    "needs_review": false
+  },
+  {
+    "planet": "Jupiter",
+    "rashi": "Taurus",
+    "sanskrit_name": "Vrishabha",
+    "result": "One will be endowed with a broad body, be corpulent, will honour Brahmins and Gods, be splendourous, fortunate, attached to his wife, be endowed with good appearance, profession, cows and abundant wealth; will possess good articles and ornaments, be distinguished in speech, intelligence and skill; will have political / judicial wisdom, be modest, be endowed with medical accomplishments and be skillful in experiments.",
+    "keywords": ["corpulent", "splendourous", "wealthy", "skillful"],
+    "needs_review": false
+  },
+  {
+    "planet": "Jupiter",
+    "rashi": "Gemini",
+    "sanskrit_name": "Mithuna",
+    "result": "The native will be affluent, scholarly, proficient, will possess attractive eyes, be eloquent, courteous, skilful, virtuous, will honour elders and relatives, will be able to utter bejeweled words (be literally rich in words), which are benevolent in nature, be devoted to his duties and be a good poet.",
+    "keywords": ["affluent", "scholarly", "virtuous", "poet"],
+    "needs_review": false
+  },
+  {
+    "planet": "Jupiter",
+    "rashi": "Cancer",
+    "sanskrit_name": "Karka",
+    "result": "The native will be a scholar, be beautiful, be highly learned, charitable, good-natured, be very strong, be famous, will possess abundant grains and riches, be endowed with truth and penance, will have long-living sons, be honoured by all, will be a king, will have a distinguished profession and will be attached to his friends.",
+    "keywords": ["scholar", "learned", "charitable", "famous"],
+    "needs_review": false
+  },
+  {
+    "planet": "Jupiter",
+    "rashi": "Leo",
+    "sanskrit_name": "Simha",
+    "result": "The native will be lastingly inimical, be strong, courageous, will show abundant friendship, be learned, rich, will have eminent relatives, be a king, will have heroism akin to that of a king, will be recognizable in an assembly, will destroy the entire band of his enemies, will possess a strong physique and will live in hills, fortresses, forests and temples.",
+    "keywords": ["inimical", "courageous", "learned", "rich"],
+    "needs_review": false
+  },
+  {
+    "planet": "Jupiter",
+    "rashi": "Virgo",
+    "sanskrit_name": "Kanya",
+    "result": "One will be a scholar, be virtuous, be skilful in his work, be fond of scents, robes and flowers, will firmly gain in undertakings, will have rich experience in Sastras and fine arts, be affluent, charitable, pure-hearted, skilful and wonderfully learned.",
+    "keywords": ["scholar", "virtuous", "skilful", "affluent"],
+    "needs_review": false
+  },
+  {
+    "planet": "Jupiter",
+    "rashi": "Libra",
+    "sanskrit_name": "Tula",
+    "result": "One will be a scholar, will have many sons, be endowed with foreign assignments, will be very affluent, interested in ornaments, modest, will earn money through dance and drama, be pleasing in appearance, be splendourous, learned in Sastras, be superior among his colleague-businessmen, will honour Gods and guests and be very learned.",
+    "keywords": ["scholar", "affluent", "splendourous", "learned"],
+    "needs_review": false
+  },
+  {
+    "planet": "Jupiter",
+    "rashi": "Scorpio",
+    "sanskrit_name": "Vrischika",
+    "result": "He will be expert in Sastras, be a king, will be a commentator of many Bhasyas (a commentary, which explains Sutras word by word with comments of its own, for example, on Vedas), be skillful, will construct temples and towns, will have many wives, but few sons, be troubled by diseases, will undergo many difficulties, be very fierce, be ostentatious in his performance, be virtuous and will indulge in contemptuous acts.",
+    "keywords": ["expert", "skillful", "fierce", "virtuous"],
+    "needs_review": false
+  },
+  {
+    "planet": "Jupiter",
+    "rashi": "Sagittarius",
+    "sanskrit_name": "Dhanu",
+    "result": "One will be a preceptor, will conduct religious vows, initiations, sacrifices etc., will have lasting wealth, be charitable, be friendly to his own men, be fond of helping others, interested in Shastras, be the head of a zone, or a minister, will live in many countries, will prefer loneliness and be interested in visiting shrines.",
+    "keywords": ["preceptor", "wealthy", "charitable", "friendly"],
+    "needs_review": false
+  },
+  {
+    "planet": "Jupiter",
+    "rashi": "Capricorn",
+    "sanskrit_name": "Makara",
+    "result": "The native will be less virile, will experience much grief and difficulties, will be mean in conduct, be a dunce, will meet a bad end, will suffer from penury, will serve others, will be bereft of auspiciousness, mercy, purity, affection to his relatives and of religion, will have an emaciated body, be timid, interested in living in other countries and be depressed of spirits.",
+    "keywords": ["less virile", "grief", "mean", "penury"],
+    "needs_review": false
+  },
+  {
+    "planet": "Jupiter",
+    "rashi": "Aquarius",
+    "sanskrit_name": "Kumbha",
+    "result": "One will be a tale-bearer, be ill disposed, interested in evil jobs, be chief among his racemen, be always attached to base men, be malicious, miserly, will suffer from diseases, will lose wealth on account his own utterances, be devoid of intelligence and virtues and will violate elders beds.",
+    "keywords": ["ill disposed", "malicious", "miserly", "diseased"],
+    "needs_review": false
+  },
+  {
+    "planet": "Jupiter",
+    "rashi": "Pisces",
+    "sanskrit_name": "Meena",
+    "result": "One will be expert in knowing the meanings of Vedas and other Shastras, will be honoured by friends and virtuous people, will be a headsman in the kings employ, be praiseworthy, unconquerable, rich, devoid of fear, be proud, firm in undertakings, be a king, be skillful in policies, training, behavior and war tactics, be famous and will be calm in his doings.",
+    "keywords": ["expert", "praiseworthy", "rich", "skillful"],
+    "needs_review": false
+  },
+  {
+    "planet": "Venus",
+    "rashi": "Aries",
+    "sanskrit_name": "Mesha",
+    "result": "One will be night-blind, will have many blemishes, be inimical, will join other housewives, will visit whores, will move in forests and hills, will be imprisoned on account of women, be base, hard in disposition, be an Army chief, or chief of men, be not reliable and be eminent.",
+    "keywords": ["night-blind", "inimical", "base", "eminent"],
+    "needs_review": false
+  },
+  {
+    "planet": "Venus",
+    "rashi": "Taurus",
+    "sanskrit_name": "Vrishabha",
+    "result": "One will be endowed with many wives and gems, be an agriculturist, will possess scents, garlands and robes, will live on account of cows, be charitable, will maintain his relatives, will have good appearance, will be learned in many branches, will give away many things, will help the living beings and be a principal person.",
+    "keywords": ["agriculturist", "charitable", "learned", "principal person"],
+    "needs_review": false
+  },
+  {
+    "planet": "Venus",
+    "rashi": "Gemini",
+    "sanskrit_name": "Mithuna",
+    "result": "One will be famous in sciences and Sastras, be beautiful, libidinous, be skilful in writing and in poetry, be dear to good people, will derive wealth through music and dances, will have many friends, will honour Gods and Brahmins and be firm in friendship.",
+    "keywords": ["famous", "beautiful", "libidinous", "wealthy"],
+    "needs_review": false
+  },
+  {
+    "planet": "Venus",
+    "rashi": "Cancer",
+    "sanskrit_name": "Karka",
+    "result": "He will be wise, virtuous, learned, strong, soft, chief among men, will have desired happiness and wealth, be good-looking, just, very much troubled on account of women and wine and will be miserable with family troubles.",
+    "keywords": ["wise", "virtuous", "wealthy", "good-looking"],
+    "needs_review": false
+  },
+  {
+    "planet": "Venus",
+    "rashi": "Leo",
+    "sanskrit_name": "Simha",
+    "result": "The native will respect women, will enjoy wealth and happiness, will have less virility, be dear to relatives, be miserable in spite of his happiness, will help others, will respect Brahmins, elders and preceptors and will be devoid of much discrimination.",
+    "keywords": ["wealthy", "happy", "miserable", "helpful"],
+    "needs_review": false
+  },
+  {
+    "planet": "Venus",
+    "rashi": "Virgo",
+    "sanskrit_name": "Kanya",
+    "result": "The native will not be quite discriminative, be soft in disposition, be skilful, will be helpful to others, will speak sweetly, will earn money through several sources, will cohabit with bad women, be mean, be devoid of happiness and pleasures, will beget more daughters and less sons, will visit shrines and be a scholar in an assembly.",
+    "keywords": ["skilful", "helpful", "soft disposition", "scholar"],
+    "needs_review": false
+  },
+  {
+    "planet": "Venus",
+    "rashi": "Libra",
+    "sanskrit_name": "Tula",
+    "result": "The native will acquire hard-earned money, be valorous, endowed with superior robes etc., interested in living in foreign countries, will protect his own people, be skilful in his duties, rich, meritorious, famous by honouring Gods and Brahmins, be a scholar and be fortunate.",
+    "keywords": ["valorous", "rich", "meritorious", "fortunate"],
+    "needs_review": false
+  },
+  {
+    "planet": "Venus",
+    "rashi": "Scorpio",
+    "sanskrit_name": "Vrischika",
+    "result": "The subject will be jealous, be very malicious, be not religious, be argumentative, be crafty, be not attached to brothers, be not fortunate, will be troubled by enemies, be distressed, will be inimical to unchaste women, be skilful in killing, will incur heavy debts, will suffer penury, be proud and will contract venereal diseases.",
+    "keywords": ["jealous", "malicious", "crafty", "distressed"],
+    "needs_review": false
+  },
+  {
+    "planet": "Venus",
+    "rashi": "Sagittarius",
+    "sanskrit_name": "Dhanu",
+    "result": "Will be endowed with good results accruing out of virtues, dutifulness and wealth, be dear to all people, be splendourous, be an excellent personage, will shine like the Sun before his family members, be a scholar, will be endowed with cows, be fond of decoration, will enjoy wealth, wife and fortunes, be a kings minister, be skilful, will have a stout and long physique and be respected by all.",
+    "keywords": ["virtuous", "splendourous", "wealthy", "respected"],
+    "needs_review": false
+  },
+  {
+    "planet": "Venus",
+    "rashi": "Capricorn",
+    "sanskrit_name": "Makara",
+    "result": "One will be miserable due to heavy expenses, will have an emaciated body, will be fond of aged women, will suffer from heart diseases, be miserly in the matter of money, be a liar, be skilful in cheating, be a eunuch, be devoid of (good) acts, interested in others work, very distressed, be a dunce and will, however, endure misery.",
+    "keywords": ["miserable", "miserly", "liar", "distressed"],
+    "needs_review": false
+  },
+  {
+    "planet": "Venus",
+    "rashi": "Aquarius",
+    "sanskrit_name": "Kumbha",
+    "result": "One will suffer from fear and excitement, be not successful in undertakings, will go to other women, be not virtuous, be inimical to elders and to his children, be bereft of ablutions, like bathing and will not be endowed with (good) robes, ornaments etc. and be dirty.",
+    "keywords": ["fearful", "unsuccessful", "not virtuous", "dirty"],
+    "needs_review": false
+  },
+  {
+    "planet": "Venus",
+    "rashi": "Pisces",
+    "sanskrit_name": "Meena",
+    "result": "One will be courteous, liberal, virtuous, very wealthy, will destroy enemies, be famous in the world, excellent, distinguished, dear to king, be endowed with good speech and wisdom, be liberal, will derive wealth and respect from the virtuous, will keep up his promise, will maintain his family members and be endowed with knowledge.",
+    "keywords": ["courteous", "wealthy", "excellent", "famous"],
+    "needs_review": false
+  },
+  {
+    "planet": "Saturn",
+    "rashi": "Aries",
+    "sanskrit_name": "Mesha",
+    "result": "One will be miserable due to his vices and hard labor, be deceitful will hate his relatives, be blameworthy, garrulous, reprobated, poor, bad in appearance, ill-tempered, inimical to his people, will do base acts, be jealous and sinful.",
+    "keywords": ["miserable", "deceitful", "poor", "ill-tempered"],
+    "needs_review": false
+  },
+  {
+    "planet": "Saturn",
+    "rashi": "Taurus",
+    "sanskrit_name": "Vrishabha",
+    "result": "He will be bereft of wealth, be a servant, will speak undesirable words, be untruthful, will win the hearts of old women, will have bad friends, will be addicted to women, will serve other women, be not outspoken, will have strong sight, be related to numerous assignments and be a fool.",
+    "keywords": ["bereft of wealth", "servant", "untruthful", "fool"],
+    "needs_review": false
+  },
+  {
+    "planet": "Saturn",
+    "rashi": "Gemini",
+    "sanskrit_name": "Mithuna",
+    "result": "One will contract debts and imprisonments, will toil, will have vanity in disposition will consecrate by hymns and prayers, be bereft of virtues, be always in hide-out, be libidinous, cunning, wicked and fond of wandering and of sports.",
+    "keywords": ["debts", "toil", "vanity", "cunning"],
+    "needs_review": false
+  },
+  {
+    "planet": "Saturn",
+    "rashi": "Cancer",
+    "sanskrit_name": "Karka",
+    "result": "One will possess a beloved wife, be devoid of wealth in boyhood, will suffer many diseases, be learned, motherless, soft-spoken, distinguished in acts, will always contract diseases, will trouble others, be inimical to relatives, crooked, be kingly in his mid-life and will enjoy growing pleasures.",
+    "keywords": ["learned", "diseased", "crooked", "kingly"],
+    "needs_review": false
+  },
+  {
+    "planet": "Saturn",
+    "rashi": "Leo",
+    "sanskrit_name": "Simha",
+    "result": "One will be interested in writing and reading, be skilful, be disdained, devoid of virtues and wife, will live by servitude, be devoid of his own men and happiness, be interested in doing base acts, ill-tempered, be mad with (undue) desires, will carry loads, will toil hard and will have a wrinkled body.",
+    "keywords": ["skilful", "servitude", "ill-tempered", "miserable"],
+    "needs_review": false
+  },
+  {
+    "planet": "Saturn",
+    "rashi": "Virgo",
+    "sanskrit_name": "Kanya",
+    "result": "The subject will resemble a eunuch, be very crafty, will depend on others for food, be addicted to prostitutes, will have a few friends, be unacquainted with arts, be desirous of indulging in ugly acts, will possess sons and wealth, be indolent, helpful to others, will intent upon spoiling virgins and be cautious in his actions.",
+    "keywords": ["crafty", "dependent", "indolent", "helpful"],
+    "needs_review": false
+  },
+  {
+    "planet": "Saturn",
+    "rashi": "Libra",
+    "sanskrit_name": "Tula",
+    "result": "The subject will be rich, soft-spoken, will earn money and honours from foreign countries, be a king, or a scholar, will have his wealth protected by his relatives, be senior in the circle, will attain a high status owing to his gracious speech in an assemblage, be good and will join corrupt female dancers and prostitutes.",
+    "keywords": ["rich", "soft-spoken", "honoured", "good"],
+    "needs_review": false
+  },
+  {
+    "planet": "Saturn",
+    "rashi": "Scorpio",
+    "sanskrit_name": "Vrischika",
+    "result": "The native will be hostile, be crooked, affected by poison and weapons, very ill-tempered, miserly, egoistic, rich, capable of stealing others money, averse to instruments played on festive occasions, malicious, very miserable and will face destruction, misery and diseases.",
+    "keywords": ["hostile", "ill-tempered", "miserable", "malicious"],
+    "needs_review": false
+  },
+  {
+    "planet": "Saturn",
+    "rashi": "Sagittarius",
+    "sanskrit_name": "Dhanu",
+    "result": "One will be skilful in behaviour, teaching, Vedic meanings, learning and denotation, (i.e. he will be best placed in these respects), be famous due to virtuous children, family profession and his own virtues, will enjoy excellent affluence in his old age, will speak less, will have many names and be soft in disposition.",
+    "keywords": ["skilful", "famous", "affluent", "soft disposition"],
+    "needs_review": false
+  },
+  {
+    "planet": "Saturn",
+    "rashi": "Capricorn",
+    "sanskrit_name": "Makara",
+    "result": "The native will lord over the lands of others females, will be endowed with Vedic knowledge, virtues and knowledge of many branches of fine arts, be excellent among his caste-men, be honourable, will respect others, be famous, be interested in bathing and decoration, will be skilful in performance, will live in foreign places, be courageous and be polite in behaviour.",
+    "keywords": ["honourable", "famous", "skilful", "courageous"],
+    "needs_review": false
+  },
+  {
+    "planet": "Saturn",
+    "rashi": "Aquarius",
+    "sanskrit_name": "Kumbha",
+    "result": "The native will be a great liar, be eminent, be addicted to women and wine, be wicked, crafty, will fall prey to evil friendship, be very ill-tempered, be averse to knowledge, conversation and traditional law, be addicted to other women, be harsh in speech and will attempt at many undertakings.",
+    "keywords": ["liar", "eminent", "wicked", "ill-tempered"],
+    "needs_review": false
+  },
+  {
+    "planet": "Saturn",
+    "rashi": "Pisces",
+    "sanskrit_name": "Meena",
+    "result": "One will be fond of Sacrifices and arts, be chief among his relatives and friends, be calm, will have increasing wealth, be skilful in policy-making, be capable of diamond testing, be virtuous, modest and will later on acquire an authoritative position.",
+    "keywords": ["calm", "wealthy", "skilful", "virtuous"],
+    "needs_review": false
+  },
+  {
+    "planet": "Rahu",
+    "rashi": "Aries",
+    "sanskrit_name": "Mesha",
+    "result": "Data unavailable in source text.",
+    "keywords": [],
+    "needs_review": true
+  },
+  {
+    "planet": "Rahu",
+    "rashi": "Taurus",
+    "sanskrit_name": "Vrishabha",
+    "result": "Data unavailable in source text.",
+    "keywords": [],
+    "needs_review": true
+  },
+  {
+    "planet": "Rahu",
+    "rashi": "Gemini",
+    "sanskrit_name": "Mithuna",
+    "result": "Data unavailable in source text.",
+    "keywords": [],
+    "needs_review": true
+  },
+  {
+    "planet": "Rahu",
+    "rashi": "Cancer",
+    "sanskrit_name": "Karka",
+    "result": "Data unavailable in source text.",
+    "keywords": [],
+    "needs_review": true
+  },
+  {
+    "planet": "Rahu",
+    "rashi": "Leo",
+    "sanskrit_name": "Simha",
+    "result": "Data unavailable in source text.",
+    "keywords": [],
+    "needs_review": true
+  },
+  {
+    "planet": "Rahu",
+    "rashi": "Virgo",
+    "sanskrit_name": "Kanya",
+    "result": "Data unavailable in source text.",
+    "keywords": [],
+    "needs_review": true
+  },
+  {
+    "planet": "Rahu",
+    "rashi": "Libra",
+    "sanskrit_name": "Tula",
+    "result": "Data unavailable in source text.",
+    "keywords": [],
+    "needs_review": true
+  },
+  {
+    "planet": "Rahu",
+    "rashi": "Scorpio",
+    "sanskrit_name": "Vrischika",
+    "result": "Data unavailable in source text.",
+    "keywords": [],
+    "needs_review": true
+  },
+  {
+    "planet": "Rahu",
+    "rashi": "Sagittarius",
+    "sanskrit_name": "Dhanu",
+    "result": "Data unavailable in source text.",
+    "keywords": [],
+    "needs_review": true
+  },
+  {
+    "planet": "Rahu",
+    "rashi": "Capricorn",
+    "sanskrit_name": "Makara",
+    "result": "Data unavailable in source text.",
+    "keywords": [],
+    "needs_review": true
+  },
+  {
+    "planet": "Rahu",
+    "rashi": "Aquarius",
+    "sanskrit_name": "Kumbha",
+    "result": "Data unavailable in source text.",
+    "keywords": [],
+    "needs_review": true
+  },
+  {
+    "planet": "Rahu",
+    "rashi": "Pisces",
+    "sanskrit_name": "Meena",
+    "result": "Data unavailable in source text.",
+    "keywords": [],
+    "needs_review": true
+  },
+  {
+    "planet": "Ketu",
+    "rashi": "Aries",
+    "sanskrit_name": "Mesha",
+    "result": "Data unavailable in source text.",
+    "keywords": [],
+    "needs_review": true
+  },
+  {
+    "planet": "Ketu",
+    "rashi": "Taurus",
+    "sanskrit_name": "Vrishabha",
+    "result": "Data unavailable in source text.",
+    "keywords": [],
+    "needs_review": true
+  },
+  {
+    "planet": "Ketu",
+    "rashi": "Gemini",
+    "sanskrit_name": "Mithuna",
+    "result": "Data unavailable in source text.",
+    "keywords": [],
+    "needs_review": true
+  },
+  {
+    "planet": "Ketu",
+    "rashi": "Cancer",
+    "sanskrit_name": "Karka",
+    "result": "Data unavailable in source text.",
+    "keywords": [],
+    "needs_review": true
+  },
+  {
+    "planet": "Ketu",
+    "rashi": "Leo",
+    "sanskrit_name": "Simha",
+    "result": "Data unavailable in source text.",
+    "keywords": [],
+    "needs_review": true
+  },
+  {
+    "planet": "Ketu",
+    "rashi": "Virgo",
+    "sanskrit_name": "Kanya",
+    "result": "Data unavailable in source text.",
+    "keywords": [],
+    "needs_review": true
+  },
+  {
+    "planet": "Ketu",
+    "rashi": "Libra",
+    "sanskrit_name": "Tula",
+    "result": "Data unavailable in source text.",
+    "keywords": [],
+    "needs_review": true
+  },
+  {
+    "planet": "Ketu",
+    "rashi": "Scorpio",
+    "sanskrit_name": "Vrischika",
+    "result": "Data unavailable in source text.",
+    "keywords": [],
+    "needs_review": true
+  },
+  {
+    "planet": "Ketu",
+    "rashi": "Sagittarius",
+    "sanskrit_name": "Dhanu",
+    "result": "Data unavailable in source text.",
+    "keywords": [],
+    "needs_review": true
+  },
+  {
+    "planet": "Ketu",
+    "rashi": "Capricorn",
+    "sanskrit_name": "Makara",
+    "result": "Data unavailable in source text.",
+    "keywords": [],
+    "needs_review": true
+  },
+  {
+    "planet": "Ketu",
+    "rashi": "Aquarius",
+    "sanskrit_name": "Kumbha",
+    "result": "Data unavailable in source text.",
+    "keywords": [],
+    "needs_review": true
+  },
+  {
+    "planet": "Ketu",
+    "rashi": "Pisces",
+    "sanskrit_name": "Meena",
+    "result": "Data unavailable in source text.",
+    "keywords": [],
+    "needs_review": true
+  }
+]

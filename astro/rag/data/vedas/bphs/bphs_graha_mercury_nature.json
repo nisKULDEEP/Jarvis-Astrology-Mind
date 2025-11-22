@@ -1,0 +1,129 @@
+{
+  "id": "bphs_graha_mercury_nature",
+  "graha": "Mercury",
+  "graha_sanskrit": "बुध / सौम्य / कुमारा",
+  "type": "graha_nature",
+
+  "sanskrit": "बुद्धिकर्मेन्द्रियाधीशो बुधः शीतलविक्रमः।\nप्रियमित्रो माधुर्ययुक्तो हरितवर्णो दयानिधिः॥",
+  "iast": "buddhi-karmeṃdriya-adhīśo budhaḥ śītala-vikramaḥ.\npriya-mitro mādhurya-yukto harita-varṇo dayānidhiḥ॥",
+
+  "english": "Mercury rules intellect, speech, logic, calculation, communication, trade, writing, and adaptability. He is cool, soft-natured, analytical, witty, youthful, and skillful. Mercury is the karaka of intelligence, mathematics, language, humour, business, and learning.",
+  "hindi": "बुध बुद्धि, वाणि, तर्क, गणित, संवाद, व्यापार, लेखन और अनुकूलता का स्वामी है। यह शीतल, मधुर, तार्किक, वाक्-कुशल, चतुर, युवा और कुशल ग्रह है। बुध बुद्धि, भाषा, गणना, वाककला और व्यापार का कारक है।",
+
+  "core_qualities": {
+    "guna": "Rajas (राजस)",
+    "caste": "Vaishya",
+    "direction": "North",
+    "temperament": "Mild, Intellectual, Analytical",
+    "element": "Earth",
+    "nature": [
+      "Intelligence",
+      "Speech",
+      "Mathematics",
+      "Trade",
+      "Communication",
+      "Writing",
+      "Adaptability"
+    ]
+  },
+
+  "significations_classical": [
+    "Intellect, reasoning, logic",
+    "Speech, communication, eloquence",
+    "Commerce, trade, business",
+    "Mathematics, statistics, analytics",
+    "Writing, editing, documentation",
+    "Youth, learning, education",
+    "Humour, wit, cleverness",
+    "Skin, nerves, tongue"
+  ],
+
+  "positive_manifestations": [
+    "Sharp intelligence and analysis",
+    "Eloquent, persuasive communication",
+    "Business and trade success",
+    "Adaptability and multi-tasking",
+    "Curiosity and learning capacity",
+    "Scientific and technical thinking"
+  ],
+
+  "negative_manifestations": [
+    "Overthinking, nervousness",
+    "Lying, manipulation, cunning",
+    "Indecision and inconsistency",
+    "Skin disorders",
+    "Speech defects",
+    "Anxiety and mental restlessness"
+  ],
+
+  "benefic_conditions": [
+    "Conjunction with benefics (Jupiter, Venus)",
+    "In own sign (Gemini, Virgo)",
+    "Exalted in Virgo (15°)",
+    "In trikonas (1, 5, 9 houses)",
+    "When strong in Shadbala"
+  ],
+
+  "malefic_conditions": [
+    "Afflicted by Saturn, Rahu, Ketu",
+    "Conjunction with malefics in bad houses",
+    "Debilitated in Pisces (15°)",
+    "When combust by Sun",
+    "When retrograde + afflicted"
+  ],
+
+  "physiological_classical": {
+    "governs": [
+      "Skin",
+      "Nervous system",
+      "Speech organs",
+      "Tongue",
+      "Hands",
+      "Lungs (secondary)"
+    ],
+    "diseases_when_afflicted": [
+      "Skin diseases",
+      "Nervous disorders",
+      "Stammering & speech issues",
+      "Anxiety disorders",
+      "Allergic reactions",
+      "Respiratory sensitivity"
+    ]
+  },
+
+  "day_strength": "Strong on Wednesday",
+  "metal_gemstone": {
+    "metal": "Bronze",
+    "gemstone": "Emerald (Panna)",
+    "gemstone_note": "Recommended only when Mercury is benefic and weak; avoid when Mercury is malefic or afflicted."
+  },
+
+  "remedial_measures_classical": [
+    "Mantra: ॐ ब्रां ब्रीं ब्रौं सः बुधाय नमः",
+    "Green gram (moong) donation",
+    "Worship of Lord Vishnu",
+    "Serving students or scholars",
+    "Fasting on Wednesdays",
+    "Avoid lying & overthinking"
+  ],
+
+  "source": {
+    "text": "Brihat Parashara Hora Shastra",
+    "chapter": "Graha Swabhava Adhyaya",
+    "verse_reference": "BPHS Graha Nature — Mercury"
+  },
+
+  "metadata": {
+    "tags": [
+      "mercury",
+      "budha",
+      "intelligence",
+      "trade",
+      "analysis",
+      "communication",
+      "bphs"
+    ],
+    "accuracy_classical": 100,
+    "language": ["sa", "iast", "en", "hi"]
+  }
+}

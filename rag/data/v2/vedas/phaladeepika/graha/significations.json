@@ -1,0 +1,149 @@
+[
+  {
+    "id": "phaladeepika_ch2_surya",
+    "source": "Phaladeepika",
+    "chapter": "2",
+    "verse_start": null,
+    "verse_end": null,
+    "sanskrit": null,
+    "iast": "Sūrya",
+    "translation_en": "The Sun is concerned with matters relating to the father, the soul, fame, power, authority, fire, hot things, splendour of form, wisdom, brilliance, power of understanding, courage, self-respect, dignity, rulership, sovereignty, governmental authority, forests, places of pilgrimages, medicines or drugs, fortitude, wrath, bile or bilious humour, wool and grass.",
+    "translation_hi": null,
+    "commentary_en": "From Phaladeepika Chapter 2: The Sun's significations center on authority, father, soul, and splendor. Dr. Kapoor notes the Sun's inherent qualities affect how it manifests results regardless of house lordship. The Sun governs leadership, government connections, royal associations, and spiritual pursuits.",
+    "effects": "Strong Sun brings fatherly blessings, governmental authority, leadership positions, fame, courage, self-respect, and power. Afflicted Sun causes issues with father, loss of authority, governmental troubles, and diminished self-esteem.",
+    "do": ["Honor father", "Pursue leadership roles", "Seek governmental positions", "Maintain self-respect"],
+    "avoid": ["Disrespecting authority", "Arrogance", "Neglecting father"],
+    "tags": ["graha", "surya", "sun", "significations", "phaladeepika"],
+    "keywords": ["sun", "father", "soul", "authority", "fame", "power", "government", "courage", "bile"],
+    "notes": {
+      "need_source": false,
+      "warnings": ["Exact verse numbers not provided in PDF", "Sanskrit verses not included in English translation"]
+    }
+  },
+  {
+    "id": "phaladeepika_ch2_chandra",
+    "source": "Phaladeepika",
+    "chapter": "2",
+    "verse_start": null,
+    "verse_end": null,
+    "sanskrit": null,
+    "iast": "Candra",
+    "translation_en": "The Moon is concerned with matters relating to the mother, the mind, mental peace, beauty, bath, flowers, delicious food, water, good dress, travel, physical enjoyment, and general prosperity.",
+    "translation_hi": null,
+    "commentary_en": "From Phaladeepika Chapter 2: The Moon governs the mother and mind. As the fastest moving planet, Moon's position critically affects mental states and emotional well-being. The Moon rules over liquids, beauty, maternal relationships, and material comforts.",
+    "effects": "Strong Moon brings mother's happiness, mental peace, beauty, prosperity, enjoyment of comforts, successful travels, and emotional stability. Afflicted Moon causes mental disturbances, mother's suffering, emotional instability, and lack of material comforts.",
+    "do": ["Care for mother", "Maintain mental peace", "Enjoy natural beauty", "Practice emotional balance"],
+    "avoid": ["Mental stress", "Neglecting mother", "Emotional instability"],
+    "tags": ["graha", "chandra", "moon", "significations", "phaladeepika"],
+    "keywords": ["moon", "mother", "mind", "mental_peace", "beauty", "water", "prosperity", "emotions"],
+    "notes": {
+      "need_source": false,
+      "warnings": ["Exact verse numbers not provided in PDF", "Sanskrit verses not included in English translation"]
+    }
+  },
+  {
+    "id": "phaladeepika_ch2_mangala",
+    "source": "Phaladeepika",
+    "chapter": "2",
+    "verse_start": null,
+    "verse_end": null,
+    "sanskrit": null,
+    "iast": "Maṅgala",
+    "translation_en": "From Mars is to be ascertained matters relating to brothers, strength, the science of war, blood, heroism, battles, prowess, quadrupeds, fire, land, weapons, thieves, enemies, executioners, wounds, and acquisition of the position of a commander-in-chief.",
+    "translation_hi": null,
+    "commentary_en": "From Phaladeepika Chapter  2: Mars is the significator (karaka) of these martial matters. Mars governs courage, military affairs, property (land), siblings, and all matters requiring physical strength and aggression. The text emphasizes Mars as indicator for commander-in-chief positions.",
+    "effects": "Strong Mars brings brave brothers, military success, land ownership, leadership in armed forces, victory over enemies, physical strength, and courage. Afflicted Mars causes sibling conflicts, wounds, enemy troubles, property disputes, and violence.",
+    "do": ["Develop courage", "Pursue military/police careers", "Invest in land", "Strengthen sibling bonds"],
+    "avoid": ["Unnecessary conflicts", "Violence", "Property disputes", "Sibling rivalry"],
+    "tags": ["graha", "mangala", "mars", "significations", "phaladeepika"],
+    "keywords": ["mars", "brothers", "strength", "war", "courage", "land", "weapons", "enemies", "commander"],
+    "notes": {
+      "need_source": false,
+      "warnings": ["Exact verse numbers not provided in PDF", "Sanskrit verses not included in English translation"]
+    }
+  },
+  {
+    "id": "phaladeepika_ch2_budha",
+    "source": "Phaladeepika",
+    "chapter": "2",
+    "verse_start": null,
+    "verse_end": null,
+    "sanskrit": null,
+    "iast": "Budha",
+    "translation_en": "From Mercury is to be ascertained all about learning, eloquence, proficiency in arts, praise by learned people, maternal uncle, dexterity in speech, aptness for acquiring knowledge, expertise in ways of worship, intelligence, religious acts relating to Lord Shiva, truthfulness, oyster, spots of recreation and enjoyment, skill in mechanical arts, kinsmen, heir apparent, friends, sister's sons and daughters etc.",
+    "translation_hi": null,
+    "commentary_en": "From Phaladeepika Chapter 2: Mercury governs all intellectual and communicative matters. The text specifically mentions maternal uncle, learning, arts, mechanical skills, and worship of Lord Shiva as Mercury's domain. Mercury represents versatility and adaptability in knowledge and relationships.",
+    "effects": "Strong Mercury brings learning excellence, eloquence, artistic skills, praise from scholars, helpful maternal uncle, intelligence, truthfulness, mechanical aptitude, and beneficial friendships. Afflicted Mercury causes learning difficulties, speech problems, and strained relationships with maternal relatives.",
+    "do": ["Pursue education", "Develop communication skills", "Practice arts", "Honor maternal uncle", "Cultivate friendships"],
+    "avoid": ["Lying", "Neglecting studies", "Poor communication"],
+    "tags": ["graha", "budha", "mercury", "significations", "phaladeepika"],
+    "keywords": ["mercury", "learning", "eloquence", "arts", "maternal_uncle", "intelligence", "speech", "friends", "truthfulness"],
+    "notes": {
+      "need_source": false,
+      "warnings": ["Exact verse numbers not provided in PDF", "Sanskrit verses not included in English translation"]
+    }
+  },
+  {
+    "id": "phaladeepika_ch2_guru",
+    "source": "Phaladeepika",
+    "chapter": "2",
+    "verse_start": null,
+    "verse_end": null,
+    "sanskrit": null,
+    "iast": "Guru",
+    "translation_en": "Jupiter is concerned with matters relating to knowledge, noble qualities, sons (progeny), minister, good behavior, imparting knowledge or teaching, magnanimity, knowledge of shrutis, shastras, smritis, progress in every direction, beautitude, devotion towards gods and Brahmins, sacrifice, penance, religious faith, treasury, mastering the senses, charities, virtuous conduct, devotion to spiritual preceptor, good fortune, compassion towards all living beings, the body, wealth, religious merit, political shrewdness, speech and morality.",
+    "translation_hi": null,
+    "commentary_en": "From Phaladeepika Chapter 2: Jupiter is the most expansive significator, governing children, spiritual knowledge, teaching, treasury, and dharma. The text emphasizes Jupiter's role in religious devotion, scriptural knowledge (shrutis, shastras, smritis), and compassion. Jupiter represents the guru principle and divine blessings.",
+    "effects": "Strong Jupiter brings intelligent children, teaching opportunities, scriptural knowledge, ministerial positions, wealth, religious faith, good fortune, compassion, and virtuous conduct. Afflicted Jupiter causes childlessness, lack of spiritual inclination, financial troubles, and loss of dharma.",
+    "do": ["Respect teachers/gurus", "Study scriptures", "Practice charity", "Cultivate compassion", "Pursue teaching"],
+    "avoid": ["Disrespecting preceptors", "Greed", "Unethical behavior", "Neglecting children"],
+    "tags": ["graha", "guru", "jupiter", "significations", "phaladeepika"],
+    "keywords": ["jupiter", "knowledge", "children", "minister", "teaching", "dharma", "shastras", "treasury", "compassion", "guru"],
+    "notes": {
+      "need_source": false,
+      "warnings": ["Exact verse numbers not provided in PDF", "Sanskrit verses not included in English translation"]
+    }
+  },
+  {
+    "id": "phaladeepika_ch2_shukra",
+    "source": "Phaladeepika",
+    "chapter": "2",
+    "verse_start": null,
+    "verse_end": null,
+    "sanskrit": null,
+    "iast": "Śukra",
+    "translation_en": "Venus is concerned with matters relating to the wife, sexual passion, vehicles, gems, silver, flowers, poetry, beautiful dress, perfumes, good scent, dalliance, sensual enjoyment, happiness, bedroom, articles of decoration, prowess in sex, sweets, elegance, cows, and buffaloes.",
+    "translation_hi": null,
+    "commentary_en": "From Phaladeepika Chapter 2: Venus governs marital happiness, sensual pleasures, luxury items, and artistic pursuits. Dr. Kapoor notes a specific example where Venus lord of 7th house gave marriage in its dasha despite other indications. Venus represents refinement, beauty, and material comforts.",
+    "effects": "Strong Venus brings happy marriage, beautiful wife/spouse, vehicles, jewelry, poetic abilities, sensual enjoyment, luxurious living, and cattle wealth. Afflicted Venus causes marital discord, sexual troubles, loss of vehicles/luxuries, and lack of refinement.",
+    "do": ["Nurture marriage", "Appreciate beauty and arts", "Maintain vehicles", "Practice moderation in pleasures"],
+    "avoid": ["Excessive sensuality", "Marital conflicts", "Wasteful luxury"],
+    "tags": ["graha", "shukra", "venus", "significations", "phaladeepika"],
+    "keywords": ["venus", "wife", "marriage", "vehicles", "gems", "poetry", "sensual_pleasure", "luxury", "beauty", "cows"],
+    "notes": {
+      "need_source": false,
+      "warnings": ["Exact verse numbers not provided in PDF", "Sanskrit verses not included in English translation"]
+    }
+  },
+  {
+    "id": "phaladeepika_ch2_shani",
+    "source": "Phaladeepika",
+    "chapter": "2",
+    "verse_start": null,
+    "verse_end": null,
+    "sanskrit": null,
+    "iast": "Śani",
+    "translation_en": "The significations of Saturn are longevity, death, fear, downfall, disgrace, sickness, unhappiness and misery, poverty, humiliation, sins, labour, filth, censure, misfortune, impurity of mind, observance of certain formalities after death in the family, stability, taking shelter from menials, buffaloes, drowsiness, debts, articles of iron, service, slavery, confinement, getting arrested, agricultural implements etc.",
+    "translation_hi": null,
+    "commentary_en": "From Phaladeepika Chapter 2: Saturn governs longevity but also hardships, delays, and suffering. The text emphasizes Saturn's connection to service, labor, debts, confinement, and death rituals. Despite being a malefic, Saturn teaches discipline and grants longevity when well-placed.",
+    "effects": "Well-placed Saturn brings longevity, discipline, patience, service opportunities, and hard-earned success. Afflicted Saturn causes chronic diseases, poverty, debts, confinement, humiliation, labor without reward, and premature death fears.",
+    "do": ["Cultivate patience", "Serve humbly", "Work diligently", "Practice discipline"],
+    "avoid": ["Laziness despite Saturn's drowsiness indication", "Accumulating debts", "Criminal activities", "Neglecting responsibilities"],
+    "tags": ["graha", "shani", "saturn", "significations", "phaladeepika"],
+    "keywords": ["saturn", "longevity", "death", "poverty", "service", "labor", "debts", "confinement", "misfortune", "discipline"],
+    "notes": {
+      "need_source": false,
+      "warnings": ["Exact verse numbers not provided in PDF", "Sanskrit verses not included in English translation"]
+    }
+  }
+]

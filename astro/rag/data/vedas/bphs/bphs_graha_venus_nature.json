@@ -1,0 +1,132 @@
+{
+  "id": "bphs_graha_venus_nature",
+  "graha": "Venus",
+  "graha_sanskrit": "शुक्र / दैत्याचार्य",
+  "type": "graha_nature",
+
+  "sanskrit": "शुक्रो दैत्यगुरुर्लावण्यश्चित्रसुखप्रदः।\nश्वेतवर्णो मृदुस्वभावो भोगकारक उच्यते॥",
+  "iast": "śukro daitya-gurur lāvaṇyaś citra-sukha-pradaḥ.\nśveta-varṇo mṛdu-svabhāvo bhoga-kāraka ucyate॥",
+
+  "english": "Venus (Shukra) is the preceptor of Asuras, representing beauty, love, pleasure, refinement, luxuries, comfort, fertility, sensuality, art, music, relationships, marriage, and material enjoyment. He signifies abundance, charm, creativity, romance, diplomacy, and harmonious living.",
+  "hindi": "शुक्र (दैत्याचार्य) सौंदर्य, प्रेम, विलास, आनंद, कला, संगीत, संबंध, विवाह और सांसारिक सुखों के कारक हैं। यह भोग, आकर्षण, रचनात्मकता, समृद्धि, कूटनीति और सौहार्दपूर्ण जीवन का प्रतीक है। शुक्र जीवन में सुख, आराम, विलासिता और आकर्षण प्रदान करता है।",
+
+  "core_qualities": {
+    "guna": "Rajas (रजस्)",
+    "caste": "Brahmin",
+    "direction": "Southeast (आग्नेय)",
+    "temperament": "Pleasant, Artistic, Soft, Charismatic",
+    "element": "Water (अप)",
+    "nature": [
+      "Beauty and charm",
+      "Attraction and sexuality",
+      "Material enjoyment",
+      "Comfort and luxury",
+      "Creative arts",
+      "Romance and relationships",
+      "Marriage harmony"
+    ]
+  },
+
+  "significations_classical": [
+    "Beauty, aesthetics, luxury",
+    "Love, romance, sensual pleasure",
+    "Marriage, spouse, harmony",
+    "Vehicles, ornaments, perfumes",
+    "Music, dance, poetry, arts",
+    "Material comforts, wealth through luxury",
+    "Diplomacy, charm, social magnetism",
+    "Fertility and reproductive health"
+  ],
+
+  "positive_manifestations": [
+    "Strong romantic harmony",
+    "Excellent artistic and creative talents",
+    "Financial prosperity through arts/luxury fields",
+    "Good marital happiness",
+    "Beautiful appearance and charm",
+    "Diplomatic and peaceful personality",
+    "Strong reproductive vitality"
+  ],
+
+  "negative_manifestations": [
+    "Overindulgence in pleasure",
+    "Vanity, lust, addictions",
+    "Extravagance and wasteful spending",
+    "Relationship complications",
+    "Hormonal imbalance",
+    "Lack of discipline when afflicted",
+    "Obsession with sensual gratification"
+  ],
+
+  "benefic_conditions": [
+    "In own signs Taurus or Libra",
+    "Exalted in Pisces (27°)",
+    "In Kendra or Trikona",
+    "Conjunction with benefics",
+    "Aspected by Jupiter or Mercury",
+    "Strong Shadbala"
+  ],
+
+  "malefic_conditions": [
+    "Afflicted by Mars, Saturn, Rahu or Ketu",
+    "Debilitated in Virgo (27°)",
+    "Situated in 6th, 8th or 12th with malefic aspects",
+    "Retrograde + afflicted",
+    "Connected to maraka houses in detrimental ways"
+  ],
+
+  "physiological_classical": {
+    "governs": [
+      "Reproductive system",
+      "Kidneys and urinary tract",
+      "Seminal fluids & hormones",
+      "Facial beauty and skin",
+      "Throat and voice"
+    ],
+    "diseases_when_afflicted": [
+      "Infertility",
+      "Hormonal imbalance",
+      "Urinary infections",
+      "Skin ailments",
+      "Venereal diseases",
+      "Addictions"
+    ]
+  },
+
+  "day_strength": "Strong on Friday",
+  "metal_gemstone": {
+    "metal": "Silver",
+    "gemstone": "Diamond (Heera)",
+    "gemstone_note": "Wear only if Venus is benefic and weak. Avoid if Venus is malefic or causing relationship/maraka issues."
+  },
+
+  "remedial_measures_classical": [
+    "Mantra: ॐ द्रां द्रीं द्रौं सः शुक्राय नमः",
+    "Fasting on Fridays",
+    "Worship of Goddess Lakshmi or Maha Tripura Sundari",
+    "Donating white clothes, rice, or silver",
+    "Offering fragrances and flowers",
+    "Maintaining purity and harmony in relationships"
+  ],
+
+  "source": {
+    "text": "Brihat Parashara Hora Shastra",
+    "chapter": "Graha Swabhava Adhyaya",
+    "verse_reference": "BPHS Graha Nature — Venus"
+  },
+
+  "metadata": {
+    "tags": [
+      "venus",
+      "shukra",
+      "beauty",
+      "luxury",
+      "marriage",
+      "relationships",
+      "arts",
+      "bphs"
+    ],
+    "accuracy_classical": 100,
+    "language": ["sa", "iast", "en", "hi"]
+  }
+}

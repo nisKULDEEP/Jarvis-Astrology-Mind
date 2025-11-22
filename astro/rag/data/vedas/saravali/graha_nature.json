@@ -1,0 +1,195 @@
+[
+  {
+    "planet": "Sun",
+    "qualities": [
+      "bilious",
+      "sturdy bones",
+      "fiery rays",
+      "square body"
+    ],
+    "temperament": "courageous, steady",
+    "beneficence": "Natural malefic",
+    "description": "The Sun is the soul of the Zodiac personified. The Sun has curly hair, sharp mind, prominent appearance, majestic voice and is not very tall. His eyes are honey-coloured. He is courageous, steady and of a complexion, which has a mix of red and green. His feet are not conspicuous (small in size). He is bilious and has sturdy bones. He is great and majestic. He has fiery rays and square body and wears saffron-coloured apparels. The Sun and Mars preside over the royal lot. The Sun is a male planet.",
+    "keywords": [
+      "soul",
+      "king",
+      "royal",
+      "acrid taste",
+      "copper-red",
+      "fire deity",
+      "temples"
+    ],
+    "needs_review": false
+  },
+  {
+    "planet": "Moon",
+    "qualities": [
+      "phlegmatic",
+      "emaciated body",
+      "pure (excellent) blood",
+      "youthful"
+    ],
+    "temperament": "Sattvik, soft, fickle-minded, learned, amicable, kind",
+    "beneficence": "King (Royal). Natural benefic (waning Moon is considered malefic).",
+    "description": "The Moon represents the mind. She has an auspicious appearance. Her eyes are beautiful. She has mellifluous voice. She is fair in complexion, has an emaciated body, is youthful, tall, curly and short hair, is learned, soft, of Sattvik disposition, beautiful, phlegmatic, amicable to friends, has pure (excellent) blood, is kind, fond of old ladies, fickle-minded, very fortunate and wears clean apparels. The Moon is a female planet and rules Vaisyas.",
+    "keywords": [
+      "mind",
+      "queen",
+      "saline taste",
+      "white",
+      "water deity",
+      "water resorts"
+    ],
+    "needs_review": false
+  },
+  {
+    "planet": "Mars",
+    "qualities": [
+      "bilious",
+      "strong body",
+      "marrow in bones and flesh",
+      "blood-red appearance"
+    ],
+    "temperament": "Tamasic, adventurous, wrathful, unsteady, courageous",
+    "beneficence": "Army chief. Natural malefic.",
+    "description": "Mars represents strength. The planet Mars is short, his eyes are reddish-brown in colour. He has a strong body. He is as bright, as burning fire. He is not steady in disposition. He has marrow in bones and flesh. He wears red-coloured apparels. He is more intelligent and is courageous. He is an accomplished speaker. He causes injury. He has short and shining hair. He is bilious in disposition and is Tamasic. He is adventurous and wrathful and is skilful in hurting. He is blood-red in appearance. Mars presides over the royal lot and is a male planet.",
+    "keywords": [
+      "strength",
+      "army chief",
+      "bitter taste",
+      "blood-red",
+      "Kartikeya deity",
+      "fire houses"
+    ],
+    "needs_review": false
+  },
+  {
+    "planet": "Mercury",
+    "qualities": [
+      "mixture of three humours (phlegm, bile and wind)",
+      "strong skin",
+      "green grass complexion"
+    ],
+    "temperament": "Extremely Rajasic, delighted, skilful, pure",
+    "beneficence": "Prince. Natural benefic (malefic in the company of malefics).",
+    "description": "Mercury represents speech (voice). Mercurys eyes are reddish and broad. He speaks sweetly. His complexion is of green grass. He has strong skin. He is an extremely Rajasic planet. He is clear in his speech and is pure. He has a mixture of the three humours, i.e. phlegm, bile and wind. He remains delighted and has moderate beauty. He is skilful and sinewy. He is agreeable to all in dressing and speech and wears green robes. Mercury rules neutrals and presides over Sudras.",
+    "keywords": [
+      "speech",
+      "prince",
+      "mixed taste",
+      "green",
+      "Vishnu deity",
+      "sports ground"
+    ],
+    "needs_review": false
+  },
+  {
+    "planet": "Jupiter",
+    "qualities": [
+      "phlegmatic",
+      "fat",
+      "pure yellow metal complexion",
+      "broad/prominent chest"
+    ],
+    "temperament": "Prominently Sattvik, firm, modest, forgiving, fond of virtues",
+    "beneficence": "Minister. Natural benefic.",
+    "description": "Jupiter represents intelligence. The eyes of Jupiter are somewhat reddish-brown. He is learned in Vedas. His voice resembles that of a lion. He is firm and prominently Sattvik. His physical complexion is akin to pure yellow metal. He has broad and prominent chest. He is always fond of virtues and is modest. He has firm and large eyes and is of forgiving disposition. He wears yellow apparels, is phlegmatic, fat and pre-eminent. Jupiter is a male planet and rules Brahmins.",
+    "keywords": [
+      "intelligence",
+      "minister",
+      "sweet taste",
+      "yellow",
+      "Indra deity",
+      "treasury"
+    ],
+    "needs_review": false
+  },
+  {
+    "planet": "Venus",
+    "qualities": [
+      "windy and phlegmatic",
+      "very seminal",
+      "broad chest and face",
+      "complexion mix of yellow and green"
+    ],
+    "temperament": "Rajasic, sensuous, sportive, intelligent, very fortunate",
+    "beneficence": "Minister. Natural benefic.",
+    "description": "Venus represents comforts. The planet Venus is beautiful, has long hands, broad chest and face, is very seminal, splendourous, has dark, short and extended hair, is of complexion, which is a mix of yellow and green, is sensuous, windy and phlegmatic, very fortunate, wears multi-coloured apparels, is of Rajasic disposition, sportive, intelligent, broad-eyed and has prominent shoulders. Venus is a female planet and rules Brahmins.",
+    "keywords": [
+      "comforts",
+      "minister",
+      "sour (acidulous) taste",
+      "variegated",
+      "Sachi Devi deity",
+      "bed-room"
+    ],
+    "needs_review": false
+  },
+  {
+    "planet": "Saturn",
+    "qualities": [
+      "windy",
+      "emaciated body",
+      "prominent veins",
+      "black-bodied",
+      "large nails and teeth"
+    ],
+    "temperament": "Tamasic, indolent, unkind, foolish, impure, fierce, short-tempered",
+    "beneficence": "Servant. Natural malefic.",
+    "description": "Saturn represents grief. Saturn has red and depressed eyes, emaciated body, prominent veins, is indolent, black-bodied and windy in temperament. He is a talebearer. He is muscular, unkind, foolish, has large nails and teeth, is very dirty, impure, Tamasic in disposition, fierce, short-tempered and old (worn out). He adores black apparels. Saturn rules neutrals and those of mixed breed.",
+    "keywords": [
+      "grief",
+      "servant",
+      "astringent taste",
+      "black",
+      "Brahma deity",
+      "dirty places"
+    ],
+    "needs_review": false
+  },
+  {
+  "planet": "Rahu",
+  "qualities": [
+    "windy (vata-dominant)",
+    "smoky complexion",
+    "airy constitution",
+    "ever-hungry",
+    "shadowy"
+  ],
+  "temperament": "Tamasic, deceitful, unpredictable, harsh, obsessive",
+  "beneficence": "Natural malefic",
+  "description": "Rahu is smoky in complexion, airy in constitution, deceitful in nature, fierce, unsteady and ever-hungry. He is associated with foreigners, outcastes, serpents, poisons, shadows, illusions and fear. He causes obsession, confusion and amplification of desires. Rahu gives rise to sudden elevation, unconventional activities, and foreign influences. He signifies worldly cravings, intoxication, deceit, and materialistic ambitions.",
+  "keywords": [
+    "smoke",
+    "illusion",
+    "foreign",
+    "obsession",
+    "shadow",
+    "fear"
+  ],
+  "needs_review": false
+},
+{
+  "planet": "Ketu",
+  "qualities": [
+    "fiery",
+    "dry",
+    "piercing",
+    "sharp",
+    "ascetic"
+  ],
+  "temperament": "Highly spiritual, sharp, severe, mystical, introverted",
+  "beneficence": "Natural malefic (but spiritually benefic)",
+  "description": "Ketu is fiery, sharp, dry, severe and ascetic in temperament. He signifies enlightenment, moksha, intuition, renunciation, past karmas, serpents, and supernatural forces. He is harsh, acute and fierce like Mars but inwardly oriented. Ketu creates separation, detachment, austerity and sudden spiritual awakening. He destroys material attachments but grants divine insight, psychic perception, and liberation.",
+  "keywords": [
+    "moksha",
+    "spirituality",
+    "detachment",
+    "ascetic",
+    "fire",
+    "intuition"
+  ],
+  "needs_review": false
+}
+
+]

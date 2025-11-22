@@ -1,0 +1,335 @@
+[
+  {
+    "id": "graha_nature_sun",
+    "sanskrit": "रवि: क्रूरः, अग्नि-तत्त्वकः, राजस-प्रधानः, आत्मा-कारकः।",
+    "iast": "raviḥ krūraḥ, agni-tattvakāḥ, rājasa-pradhānaḥ, ātmā-kārakaḥ.",
+    "english": "Sun is a mild malefic, fire-element, rajasic, and karaka of soul, authority and vitality.",
+    "hindi": "सूर्य स्वभाव से क्रूर (उच्च कोटि), अग्नि-तत्त्व, राजस प्रधान, आत्मा और अधिकार का कारक है।",
+    "nature": "Mild Malefic",
+    "temperament": {
+      "guna": "Rajasic",
+      "tattva": "Fire",
+      "gender": "Male"
+    },
+    "karaka": [
+      "soul",
+      "authority",
+      "father",
+      "government",
+      "vitality",
+      "bones"
+    ],
+    "effects": [
+      "Gives authority, leadership, vitality and public fame.",
+      "Affliction leads to ego issues, conflicts with authority, and health depletion.",
+      "Strong Sun supports government roles and leadership positions."
+    ],
+    "source": {
+      "text": "Brihat Parashara Hora Shastra (BPHS)",
+      "chapter": null,
+      "verse": null
+    },
+    "metadata": {
+      "category": "graha",
+      "subtype": "nature",
+      "tags": ["sun", "ravi", "authority", "soul", "fire"],
+      "accuracy_classical": 95
+    }
+  },
+  {
+    "id": "graha_nature_moon",
+    "sanskrit": "चन्द्रः सौम्यः, जल-तत्त्वकः, सात्त्विकः, मनः-कारकः।",
+    "iast": "candraḥ saumyaḥ, jala-tattvakāḥ, sāttvikaḥ, manaḥ-kārakaḥ.",
+    "english": "Moon is benefic, water-element, sattvic, and karaka of mind, emotions, and nourishment.",
+    "hindi": "चन्द्र सौम्य, जल-तत्त्व, सात्त्विक और मन तथा पोषण का कारक है।",
+    "nature": "Benefic",
+    "temperament": {
+      "guna": "Sattvic",
+      "tattva": "Water",
+      "gender": "Female"
+    },
+    "karaka": [
+      "mind",
+      "mother",
+      "emotions",
+      "nourishment",
+      "fluids",
+      "public mood"
+    ],
+    "effects": [
+      "Strong Moon gives emotional balance, intuition and public appeal.",
+      "Afflicted Moon causes anxiety, mood swings, instability and sleep issues.",
+      "Moon governs day-to-day mental state and domestic comfort."
+    ],
+    "source": {
+      "text": "Brihat Parashara Hora Shastra (BPHS)",
+      "chapter": null,
+      "verse": null
+    },
+    "metadata": {
+      "category": "graha",
+      "subtype": "nature",
+      "tags": ["moon", "candra", "mind", "emotion", "water"],
+      "accuracy_classical": 95
+    }
+  },
+  {
+    "id": "graha_nature_mars",
+    "sanskrit": "मंगलः पापः, अग्नि-तत्त्वकः, तामस-प्रधानः, पराक्रम-कारकः।",
+    "iast": "maṅgalaḥ pāpaḥ, agni-tattvakāḥ, tāmasa-pradhānaḥ, parākrama-kārakaḥ.",
+    "english": "Mars is a strong malefic, fire-element, tamasic and karaka of courage, action and warfare.",
+    "hindi": "मंगल प्रबल पापग्रह, अग्नि-तत्त्व, तामस प्रधान और साहस व क्रिया का कारक है।",
+    "nature": "Malefic",
+    "temperament": {
+      "guna": "Tamasic",
+      "tattva": "Fire",
+      "gender": "Male"
+    },
+    "karaka": [
+      "courage",
+      "brothers",
+      "land",
+      "violence",
+      "surgery",
+      "competition"
+    ],
+    "effects": [
+      "Strong Mars gives bravery, competitiveness and decisive action.",
+      "Afflicted Mars leads to conflicts, injuries, anger, and impulsiveness.",
+      "Mars rules physical vitality for effort and sports."
+    ],
+    "source": {
+      "text": "Brihat Parashara Hora Shastra (BPHS)",
+      "chapter": null,
+      "verse": null
+    },
+    "metadata": {
+      "category": "graha",
+      "subtype": "nature",
+      "tags": ["mars", "mangala", "courage", "fire", "malefic"],
+      "accuracy_classical": 95
+    }
+  },
+  {
+    "id": "graha_nature_mercury",
+    "sanskrit": "बुधः सौम्यः, पृथ्वी-तत्त्वकः, त्रिगुणात्मकः, वाक्-बुद्धि-कारकः।",
+    "iast": "budhaḥ saumyaḥ, pṛthvī-tattvakāḥ, trigunātmakaḥ, vāk-buddhi-kārakaḥ.",
+    "english": "Mercury is benefic unless afflicted; earth-element; mixed-guna; karaka of speech and intellect.",
+    "hindi": "बुध सौम्य (परंतु पापग्रहों से पीड़ित हो तो पापी), पृथ्वी-तत्त्व और वाणी व बुद्धि का कारक।",
+    "nature": "Mixed (Benefic when alone; Malefic when with malefics)",
+    "temperament": {
+      "guna": "Mixed",
+      "tattva": "Earth",
+      "gender": "Neutral"
+    },
+    "karaka": [
+      "intellect",
+      "communication",
+      "business",
+      "writing",
+      "accounts",
+      "analysis"
+    ],
+    "effects": [
+      "Strong Mercury provides clarity, learning ability, business skill and communication strength.",
+      "Afflicted Mercury produces nervousness, lying, calculation errors and mental restlessness.",
+      "Mercury excels in commercial and academic environments."
+    ],
+    "source": {
+      "text": "Brihat Parashara Hora Shastra (BPHS)",
+      "chapter": null,
+      "verse": null
+    },
+    "metadata": {
+      "category": "graha",
+      "subtype": "nature",
+      "tags": ["mercury", "budha", "intellect", "earth", "commerce"],
+      "accuracy_classical": 95
+    }
+  },
+  {
+    "id": "graha_nature_jupiter",
+    "sanskrit": "बृहस्पतिः शुभः, आकाश-तत्त्वकः, सात्त्विकः, ज्ञान-धर्म-कारकः।",
+    "iast": "bṛhaspatiḥ śubhaḥ, ākāśa-tattvakāḥ, sāttvikaḥ, jñāna-dharma-kārakaḥ.",
+    "english": "Jupiter is a great benefic, ether-element, sattvic, and karaka of knowledge, dharma and blessings.",
+    "hindi": "बृहस्पति महाशुभ, आकाश-तत्त्व, सात्त्विक और ज्ञान व धर्म का मुख्य कारक।",
+    "nature": "Great Benefic",
+    "temperament": {
+      "guna": "Sattvic",
+      "tattva": "Ether",
+      "gender": "Male"
+    },
+    "karaka": [
+      "children",
+      "wisdom",
+      "wealth",
+      "teachers",
+      "religion",
+      "auspiciousness"
+    ],
+    "effects": [
+      "Strong Jupiter brings flourishing, learning, spiritual growth and prosperity.",
+      "Affliction causes over-optimism, legal issues or poor judgment.",
+      "Jupiter uplifts other planets it conjuncts or aspects."
+    ],
+    "source": {
+      "text": "Brihat Parashara Hora Shastra (BPHS)",
+      "chapter": null,
+      "verse": null
+    },
+    "metadata": {
+      "category": "graha",
+      "subtype": "nature",
+      "tags": ["jupiter", "guru", "wisdom", "ether", "benefic"],
+      "accuracy_classical": 95
+    }
+  },
+  {
+    "id": "graha_nature_venus",
+    "sanskrit": "शुक्रः शुभः, जल-तत्त्वकः, राजसः, सौख्य-कलाकारकः।",
+    "iast": "śukraḥ śubhaḥ, jala-tattvakāḥ, rājasaḥ, saukhya-kalākārakaḥ.",
+    "english": "Venus is benefic, water-element, rajasic; karaka of pleasures, beauty and relationship harmony.",
+    "hindi": "शुक्र शुभ, जल-तत्त्व, राजस प्रधान; सुख, कला और प्रेम का कारक।",
+    "nature": "Benefic",
+    "temperament": {
+      "guna": "Rajasic",
+      "tattva": "Water",
+      "gender": "Female"
+    },
+    "karaka": [
+      "relationships",
+      "marriage",
+      "arts",
+      "beauty",
+      "luxury",
+      "vehicles"
+    ],
+    "effects": [
+      "Strengthed Venus gives charm, comfort, creativity and harmony.",
+      "Affliction causes indulgence, addictions, breakups or aesthetic imbalance.",
+      "Important for evaluating marriage and partnerships."
+    ],
+    "source": {
+      "text": "Brihat Parashara Hora Shastra (BPHS)",
+      "chapter": null,
+      "verse": null
+    },
+    "metadata": {
+      "category": "graha",
+      "subtype": "nature",
+      "tags": ["venus", "śukra", "water", "beauty", "love"],
+      "accuracy_classical": 95
+    }
+  },
+  {
+    "id": "graha_nature_saturn",
+    "sanskrit": "शनैश्चरः क्रूरः, वायु-तत्त्वकः, तामसः, आयुष्य-कर्मफल-दाता।",
+    "iast": "śanaiścaraḥ krūraḥ, vāyu-tattvakāḥ, tāmasaḥ, āyuṣya-karma-phala-dātā.",
+    "english": "Saturn is a strong malefic, air-element, tamasic; karaka of longevity, karma and discipline.",
+    "hindi": "शनि प्रबल पापग्रह, वायु-तत्त्व, तामस; आयुष्य और कर्मफल का मुख्य कारक।",
+    "nature": "Malefic",
+    "temperament": {
+      "guna": "Tamasic",
+      "tattva": "Air",
+      "gender": "Neutral"
+    },
+    "karaka": [
+      "longevity",
+      "servants",
+      "hard work",
+      "sorrow",
+      "discipline",
+      "difficulties"
+    ],
+    "effects": [
+      "Strong Saturn grants endurance and long-term success through discipline.",
+      "Afflicted Saturn causes delays, poverty, suffering and burdens.",
+      "Saturn’s transit (Sade-Sati) is crucial for timing life trials."
+    ],
+    "source": {
+      "text": "Brihat Parashara Hora Shastra (BPHS)",
+      "chapter": null,
+      "verse": null
+    },
+    "metadata": {
+      "category": "graha",
+      "subtype": "nature",
+      "tags": ["saturn", "śani", "discipline", "karma", "air"],
+      "accuracy_classical": 95
+    }
+  },
+  {
+    "id": "graha_nature_rahu",
+    "sanskrit": "राहुः तमोगुणी मायावी, छाया-स्वभावः, आकांक्षा-वृद्धिकरः।",
+    "iast": "rāhuḥ tamoguṇī māyāvī, chāyā-svabhāvaḥ, ākāṅkṣā-vṛddhikaraḥ.",
+    "english": "Rahu is shadowy, tamasic, illusion-producing; amplifier of desires and foreign influences.",
+    "hindi": "राहु मायावी, तमोगुणी; इच्छा, भ्रम और विदेशी अथवा अनोखे प्रभावों का संकेत।",
+    "nature": "Malefic (Shadow)",
+    "temperament": {
+      "guna": "Tamasic",
+      "tattva": "Air/Shadow",
+      "gender": "Neutral"
+    },
+    "karaka": [
+      "foreign elements",
+      "obsession",
+      "desire",
+      "innovation",
+      "smoke",
+      "breakthrough"
+    ],
+    "effects": [
+      "Strong Rahu gives innovation, unconventional rise and foreign contacts.",
+      "Afflicted Rahu yields confusion, scandals, addictions and instability.",
+      "Rahu magnifies the qualities of planets it conjoins."
+    ],
+    "source": {
+      "text": "BPHS + Classical Nodal Commentaries",
+      "chapter": null,
+      "verse": null
+    },
+    "metadata": {
+      "category": "graha",
+      "subtype": "nature",
+      "tags": ["rahu", "shadow", "illusion", "foreign", "desire"],
+      "accuracy_classical": 95
+    }
+  },
+  {
+    "id": "graha_nature_ketu",
+    "sanskrit": "केतुः वैराग्य-प्रधानः, अग्नि-स्वरूपः, मोक्ष-बोधकः।",
+    "iast": "ketuḥ vairāgya-pradhānaḥ, agni-svarūpaḥ, mokṣa-bodhakaḥ.",
+    "english": "Ketu is fiery, detaching, moksha-giving; associated with introspection and spiritual insight.",
+    "hindi": "केतु अग्नि-प्रधान, वैराग्य और मोक्ष का कारक; अंतर्दृष्टि और ज्ञान देता है।",
+    "nature": "Malefic (Shadow)",
+    "temperament": {
+      "guna": "Sattvic/Tamasic (mixed)",
+      "tattva": "Fire/Shadow",
+      "gender": "Neutral"
+    },
+    "karaka": [
+      "moksha",
+      "detachment",
+      "intuition",
+      "past life karma",
+      "research",
+      "isolation"
+    ],
+    "effects": [
+      "Strong Ketu gives enlightenment-like insight, deep intuition and detachment.",
+      "Afflicted Ketu causes aimlessness, sudden losses or separation.",
+      "Ketu cuts the material to reveal inner clarity."
+    ],
+    "source": {
+      "text": "BPHS + Classical Nodal Commentaries",
+      "chapter": null,
+      "verse": null
+    },
+    "metadata": {
+      "category": "graha",
+      "subtype": "nature",
+      "tags": ["ketu", "moksha", "insight", "detachment", "shadow"],
+      "accuracy_classical": 95
+    }
+  }
+]

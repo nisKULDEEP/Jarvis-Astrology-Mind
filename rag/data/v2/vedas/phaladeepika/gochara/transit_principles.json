@@ -1,0 +1,170 @@
+[
+  {
+    "id": "phaladeepika_ch26_gochara_principles",
+    "source": "Phaladeepika",
+    "chapter": "26",
+    "verse_start": 1,
+    "verse_end": 2,
+    "sanskrit": null,
+    "iast": "Gochara",
+    "translation_en": "Among all the Lagnas, the Moon's Lagna (Chandra Lagna or the sign in which the Moon is posited), is most important for assessing the effects of transits (Gocharaphalam). It is, therefore, imperative to make predictions about effects of the transits of planets through various signs from the sign occupied by the Moon.",
+    "translation_hi": null,
+    "commentary_en": "Phaladeepika Chapter 26 establishes Moon's sign as the primary reference point for transit analysis. Dr. Kapoor notes this differs from using only the natal ascendant. Transits are judged from the Moon's position (Chandra Lagna), making lunar placement critically important for timing predictions.",
+    "effects": "Transit predictions must be made from Moon's sign. The Moon's natal position becomes the reference Lagna for all gochara (transit) analysis, determining when planetary movements will activate specific life events.",
+    "do": ["Calculate transits from Moon's sign", "Use Chandra Lagna for timing", "Monitor Moon's natal house"],
+    "avoid": ["Ignoring Moon's position in transit analysis", "Using only ascendant for transits"],
+    "tags": ["gochara", "transits", "moon", "chandra_lagna", "timing"],
+    "keywords": ["gochara", "transits", "moon_lagna", "chandra_lagna", "timing", "prediction"],
+    "notes": {
+      "need_source": false,
+      "warnings": ["Sanskrit verses not provided in PDF"]
+    }
+  },
+  {
+    "id": "phaladeepika_ch26_surya_gochara",
+    "source": "Phaladeepika",
+    "chapter": "26",
+    "verse_start": 2,
+    "verse_end": 2,
+    "sanskrit": null,
+    "iast": "Sūrya Gochara",
+    "translation_en": "The Sun gives results while transiting the 3rd, 6th, 10th and 11th houses counted from the Moon.",
+    "translation_hi": null,
+    "commentary_en": "Sun's favorable transit positions from natal Moon: 3rd house (courage, siblings), 6th house (victory over enemies, service), 10th house (career, status), 11th house (gains, income). These positions activate beneficial results. Transits through other houses (1st, 2nd, 4th, 5th, 7th, 8th, 9th, 12th from Moon) may give less favorable or mixed results.",
+    "effects": "Sun transiting 3rd from Moon: courage, siblings success. 6th: enemy defeat, disease recovery. 10th: career advancement, recognition. 11th: financial gains, desire fulfillment.",
+    "do": ["Start important work during Sun's favorable transits", "Pursue career goals when Sun transits 10th from Moon"],
+    "avoid": ["Major initiatives when Sun in 8th or 12th from Moon"],
+    "tags": ["gochara", "surya", "sun", "transits", "timing"],
+    "keywords": ["sun_transit", "surya_gochara", "3rd_house", "6th_house", "10th_house", "11th_house"],
+    "notes": {
+      "need_source": false,
+      "warnings": ["Sanskrit verses not provided in PDF", "Effects of unfavorable transits not detailed in this verse"]
+    }
+  },
+  {
+    "id": "phaladeepika_ch26_chandra_gochara",
+    "source": "Phaladeepika",
+    "chapter": "26",
+    "verse_start": 2,
+    "verse_end": 2,
+    "sanskrit": null,
+    "iast": "Candra Gochara",
+    "translation_en": "The Moon gives results while transiting the 1st, 3rd, 6th, 7th, 10th and 11th houses counted from the Moon.",
+    "translation_hi": null,
+    "commentary_en": "Moon's favorable transit positions from natal Moon: 1st (self, health), 3rd (courage, siblings), 6th (enemies, service), 7th (partnerships, travel), 10th (career), 11th (gains). Moon moves fastest, completing zodiac in ~27 days, so these transits occur frequently. Moon's transit from its own position is especially significant for timing.",
+    "effects": "Moon transiting 1st from natal Moon: health boost, confidence. 3rd: courage, short travels. 6th: enemy troubles resolved. 7th: partnerships, journeys. 10th: professional success. 11th: income, gains.",
+    "do": ["Schedule important meetings when Moon transits favorable houses", "Start new ventures when Moon in 1st/11th from natal Moon"],
+    "avoid": ["Important decisions when Moon in 8th or 12th from natal Moon"],
+    "tags": ["gochara", "chandra", "moon", "transits", "timing"],
+    "keywords": ["moon_transit", "chandra_gochara", "1st_house", "3rd_house", "6th_house", "7th_house", "10th_house", "11th_house"],
+    "notes": {
+      "need_source": false,
+      "warnings": ["Sanskrit verses not provided in PDF"]
+    }
+  },
+  {
+    "id": "phaladeepika_ch26_mangala_gochara",
+    "source": "Phaladeepika",
+    "chapter": "26",
+    "verse_start": 2,
+    "verse_end": 2,
+    "sanskrit": null,
+    "iast": "Maṅgala Gochara",
+    "translation_en": "Mars gives results while transiting the 3rd, 6th and 11th houses counted from the Moon.",
+    "translation_hi": null,
+    "commentary_en": "Mars has only three favorable transit positions from natal Moon: 3rd (courage, siblings, efforts), 6th (enemies defeat, competition victory), 11th (gains, aspirations). Mars transits are important for timing competitive activities, land purchases, and sibling matters. Mars takes ~45 days per sign.",
+    "effects": "Mars transiting 3rd from Moon: increased courage, successful initiatives, sibling benefits. 6th: victory over enemies and competitors, disease recovery. 11th: financial gains, ambitions fulfilled, elder sibling support.",
+    "do": ["Engage in competition when Mars in 6th from Moon", "Purchase land/property when Mars in 3rd or 11th", "Start courageous ventures in 3rd transit"],
+    "avoid": ["Conflicts when Mars in 1st, 4th, 7th, 8th or 12th from Moon", "Surgery unless Mars well-placed"],
+    "tags": ["gochara", "mangala", "mars", "transits", "timing"],
+    "keywords": ["mars_transit", "mangala_gochara", "3rd_house", "6th_house", "11th_house", "courage", "enemies"],
+    "notes": {
+      "need_source": false,
+      "warnings": ["Sanskrit verses not provided in PDF"]
+    }
+  },
+  {
+    "id": "phaladeepika_ch26_budha_gochara",
+    "source": "Phaladeepika",
+    "chapter": "26",
+    "verse_start": 2,
+    "verse_end": 2,
+    "sanskrit": null,
+    "iast": "Budha Gochara",
+    "translation_en": "Mercury gives results while transiting the 2nd, 4th, 6th, 8th, 10th and 11th houses counted from the Moon.",
+    "translation_hi": null,
+    "commentary_en": "Mercury has six favorable transit positions from natal Moon: 2nd (wealth, speech), 4th (education, property), 6th (enemies, service), 8th (research, occult), 10th (career, business), 11th (income). Mercury's fast movement (~25 days per sign) creates frequent beneficial periods for intellectual and commercial activities.",
+    "effects": "Mercury transiting 2nd: wealth gains, eloquent speech. 4th: education success, property matters. 6th: analytical victory, service excellence. 8th: research breakthrough, inheritance. 10th: business success, communication excellence. 11th: income from intellect.",
+    "do": ["Start businesses when Mercury in 10th from Moon", "Study/exams when Mercury in 4th", "Sign contracts in favorable Mercury transits"],
+    "avoid": ["Important communications when Mercury retrograde or in 12th from Moon"],
+    "tags": ["gochara", "budha", "mercury", "transits", "timing"],
+    "keywords": ["mercury_transit", "budha_gochara", "2nd_house", "4th_house", "6th_house", "8th_house", "10th_house", "11th_house"],
+    "notes": {
+      "need_source": false,
+      "warnings": ["Sanskrit verses not provided in PDF"]
+    }
+  },
+  {
+    "id": "phaladeepika_ch26_guru_gochara",
+    "source": "Phaladeepika",
+    "chapter": "26",
+    "verse_start": 2,
+    "verse_end": 2,
+    "sanskrit": null,
+    "iast": "Guru Gochara",
+    "translation_en": "Jupiter gives results while transiting the 2nd, 5th, 7th, 9th and 11th houses counted from the Moon.",
+    "translation_hi": null,
+    "commentary_en": "Jupiter has five favorable transit positions from natal Moon: 2nd (family, wealth), 5th (children, intelligence), 7th (marriage, partnerships), 9th (fortune, dharma, father), 11th (gains, fulfillment). Jupiter spends ~1 year per sign, making its transits significant annual events. Jupiter's transit through 2nd, 5th, 7th, 9th, 11th are traditionally considered highly auspicious.",
+    "effects": "Jupiter transiting 2nd: family happiness, wealth accumulation. 5th: children's success, intellectual gains, speculation profits. 7th: marriage, beneficial partnerships. 9th: father's blessings, spiritual growth, foreign travel, fortune. 11th: major financial gains, wishes fulfilled.",
+    "do": ["Marriage when Jupiter in 7th from Moon", "Childbirth/conception when Jupiter in 5th", "Financial investments when Jupiter in 2nd or 11th", "Pilgrimage when Jupiter in 9th"],
+    "avoid": ["Major decisions when Jupiter in 8th or 12th from Moon"],
+    "tags": ["gochara", "guru", "jupiter", "transits", "timing"],
+    "keywords": ["jupiter_transit", "guru_gochara", "2nd_house", "5th_house", "7th_house", "9th_house", "11th_house"],
+    "notes": {
+      "need_source": false,
+      "warnings": ["Sanskrit verses not provided in PDF"] 
+    }
+  },
+  {
+    "id": "phaladeepika_ch26_shukra_gochara",
+    "source": "Phaladeepika",
+    "chapter": "26",
+    "verse_start": 2,
+    "verse_end": 2,
+    "sanskrit": null,
+    "iast": "Śukra Gochara",
+    "translation_en": "Venus gives results while transiting the 1st, 2nd, 3rd, 4th, 5th, 8th, 9th, 11th and 12th houses counted from the Moon.",
+    "translation_hi": null,
+    "commentary_en": "Venus has nine favorable transit positions from natal Moon - the most of any planet: 1st (self, beauty), 2nd (wealth, family), 3rd (courage, arts), 4th (vehicles, property), 5th (romance, children), 8th (occult, inheritance), 9th (fortune, luxury), 11th (gains), 12th (foreign, pleasures, expenses). Venus transits are crucial for marriage, luxuries, and pleasurable activities.",
+    "effects": "Venus transiting 1st: enhanced beauty, charm. 2nd: wealth, family joy. 3rd: artistic success. 4th: vehicles, property, comforts. 5th: romance, children, creativity. 8th: inheritance, secret pleasures. 9th: fortunate travels, dharmic pleasures. 11th: income, luxury purchases. 12th: foreign pleasures, bedenjoyments, charitable expenses.",
+    "do": ["Marriage when Venus in 1st, 4th, 5th or 7th", "Vehicle purchase when Venus in 4th", "Luxury purchases when Venus in 2nd or 11th"],
+    "avoid": ["Venus in 6th or 10th from Moon for marriage/pleasures"],
+    "tags": ["gochara", "shukra", "venus", "transits", "timing"],
+    "keywords": ["venus_transit", "shukra_gochara", "marriage", "luxury", "vehicles", "romance"],
+    "notes": {
+      "need_source": false,
+      "warnings": ["Sanskrit verses not provided in PDF", "Venus has most favorable positions - 9 out of 12 houses"]
+    }
+  },
+  {
+    "id": "phaladeepika_ch26_shani_gochara",
+    "source": "Phaladeepika",
+    "chapter": "26",
+    "verse_start": 2,
+    "verse_end": 2,
+    "sanskrit": null,
+    "iast": "Śani Gochara",
+    "translation_en": "Saturn gives results while transiting the 3rd, 6th and 11th houses counted from the Moon.",
+    "translation_hi": null,
+    "commentary_en": "Saturn has only three favorable transit positions from natal Moon - same as Mars: 3rd (efforts, service), 6th (enemies, diseases overcome), 11th (slow gains, ambitions). Saturn's slow movement (~2.5 years per sign) makes its transits major life periods. Saturn in 8th (Ashtama Shani), 12th, 1st (Sade Sati begins), 2nd, 4th are particularly challenging.",
+    "effects": "Saturn transiting 3rd: hard work pays off, service opportunities, younger siblings may face challenges. 6th: diseases cured through persistent treatment, enemies defeated through patience and discipline. 11th: slow but steady income gains, long-term ambitions fulfilled, elder siblings supported.",
+    "do": ["Focus on discipline and hard work in all Saturn transits", "Serve others when Saturn in 3rd or 6th", "Long-term investments when Saturn in 11th"],
+    "avoid": ["Major initiatives during Sade Sati (Saturn in 12th, 1st, 2nd from Moon)", "Impatience during Saturn transits"],
+    "tags": ["gochara", "shani", "saturn", "transits", "timing", "sade_sati"],
+    "keywords": ["saturn_transit", "shani_gochara", "3rd_house", "6th_house", "11th_house", "sade_sati", "discipline"],
+    "notes": {
+      "need_source": false,
+      "warnings": ["Sanskrit verses not provided in PDF", "Sade Sati reference added from traditional knowledge"]
+    }
+  }
+]

@@ -1,0 +1,135 @@
+{
+  "id": "bphs_graha_saturn_nature",
+  "graha": "Saturn",
+  "graha_sanskrit": "शनि",
+  "type": "graha_nature",
+
+  "sanskrit": "क्रूरो मन्दगतिश्चैव नीलवर्णो नितान्तपापः।\nदुःखदारिद्र्यकरो नित्यं शनिर्बलिभवो मतः॥",
+  "iast": "krūro manda-gatiś caiva nīla-varṇo nitānta-pāpaḥ.\nduḥkha-dāridrya-karo nityaṃ śanir bali-bhavo mataḥ॥",
+
+  "english": "Saturn (Shani) is slow-moving, dark, cold, strict, and deeply karmic. He signifies discipline, long-term effort, hardships, delays, responsibility, justice, suffering, endurance, longevity, poverty, humility, and spiritual detachment. When strong, he gives immense stability, wisdom, maturity, authority, analytical ability, and spiritual growth.",
+  "hindi": "शनि (मन्दगति) कठोर, धीमे, गम्भीर, न्यायप्रिय और कर्मफल देने वाले ग्रह हैं। यह अनुशासन, कर्तव्य, संयम, जिम्मेदारी, कठिन परिश्रम, विलम्ब, दुःख, गरीबी, दीर्घायु, विनम्रता और आध्यात्मिकता के कारक हैं। शुभ होने पर शनि धैर्य, स्थिरता, परिपक्वता, अधिकार, गहरी बुद्धि और आध्यात्मिक उन्नति प्रदान करते हैं।",
+
+  "core_qualities": {
+    "guna": "Tamas (तमस्)",
+    "caste": "Shudra (शूद्र)",
+    "direction": "West (पश्चिम)",
+    "temperament": "Cold, dry, strict, disciplined, karmic",
+    "element": "Air / Vayu",
+    "nature": [
+      "Slow, steady, disciplined",
+      "Justice and karmic balance",
+      "Detachment and renunciation",
+      "Longevity and endurance",
+      "Limits, boundaries, austerity"
+    ]
+  },
+
+  "significations_classical": [
+    "Longevity",
+    "Suffering, obstacles, delays",
+    "Servants, labor, hard work",
+    "Old age, decay, disease",
+    "Justice and karma",
+    "Land, minerals, iron",
+    "Detachment, renunciation",
+    "Spiritual austerity and tapas",
+    "Fear, sorrow, poverty",
+    "Famine, scarcity"
+  ],
+
+  "positive_manifestations": [
+    "Strong discipline and endurance",
+    "Wisdom gained through hardships",
+    "Leadership via maturity and experience",
+    "Stable, long-lasting growth",
+    "Spiritual strength from renunciation",
+    "Mastery over material desires",
+    "Strong analytical abilities"
+  ],
+
+  "negative_manifestations": [
+    "Delays, blockages, obstacles",
+    "Loneliness, isolation",
+    "Chronic diseases (bones, nerves)",
+    "Poverty or scarcity",
+    "Fear, anxiety, depression",
+    "Loss, separation",
+    "Rigidness or excessive seriousness"
+  ],
+
+  "benefic_conditions": [
+    "Own signs Capricorn or Aquarius",
+    "Exalted in Libra (20°)",
+    "In Kendra or Upachaya houses",
+    "Conjunction with Jupiter or Mercury",
+    "Aspected by benefics",
+    "Strong Shadbala"
+  ],
+
+  "malefic_conditions": [
+    "Debilitated in Aries (20°)",
+    "Afflicted by Mars, Rahu, Ketu",
+    "In 8th or 12th with malefic aspects",
+    "Retrograde + afflicted",
+    "In maraka sthanas causing distress"
+  ],
+
+  "physiological_classical": {
+    "governs": [
+      "Bones and skeletal system",
+      "Teeth",
+      "Nervous system",
+      "Legs and knees",
+      "Chronic or cold diseases",
+      "Old age deterioration"
+    ],
+    "diseases_when_afflicted": [
+      "Arthritis",
+      "Rheumatism",
+      "Nerve disorders",
+      "Paralysis",
+      "Fractures",
+      "Chronic pain",
+      "Depression and anxiety"
+    ]
+  },
+
+  "day_strength": "Saturday",
+  "metal_gemstone": {
+    "metal": "Iron",
+    "gemstone": "Blue Sapphire (Neelam)",
+    "gemstone_note": "To be worn ONLY when Saturn is benefic. When malefic, Neelam increases suffering."
+  },
+
+  "remedial_measures_classical": [
+    "Mantra: ॐ प्रां प्रीं प्रौं सः शनैश्चराय नमः",
+    "Lighting sesame oil (तिल का तेल) lamp on Saturdays",
+    "Fasting on Saturdays",
+    "Donating black sesame, iron, shoes, or blankets",
+    "Serving the poor, elderly, and laborers",
+    "Worship of Lord Shani or Lord Hanuman",
+    "Practicing humility and discipline"
+  ],
+
+  "source": {
+    "text": "Brihat Parashara Hora Shastra",
+    "chapter": "Graha Swabhava Adhyaya (Characteristics of Planets)",
+    "verse_reference": "BPHS — Shani Graha Swabhava"
+  },
+
+  "metadata": {
+    "tags": [
+      "saturn",
+      "shani",
+      "karma",
+      "discipline",
+      "suffering",
+      "longevity",
+      "austerity",
+      "bphs"
+    ],
+    "accuracy_classical": 100,
+    "language": ["sa", "iast", "en", "hi"]
+  }
+}

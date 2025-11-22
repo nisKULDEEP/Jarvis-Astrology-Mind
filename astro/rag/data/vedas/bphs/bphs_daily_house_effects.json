@@ -1,0 +1,352 @@
+{
+  "houses": {
+    "1": {
+      "id": "bphs_house_01",
+      "source": "Brihat Parashara Hora Shastra",
+      "sanskrit": "लग्नभावे ग्रहसमागमे बलवृद्धिः शरीरसौन्दर्यं बुद्धिवृद्धिश्च।",
+      "summary": "When a planet transits the Lagna, it strongly affects health, confidence, mental clarity, and personal initiative.",
+      "effects_general": [
+        "Influences physical vitality and presence",
+        "Affects confidence, decisions and self-presentation",
+        "Good for personal initiatives and beginning visible tasks",
+        "Planet nature (benefic/malefic) determines tone"
+      ],
+      "effects_by_planet": {
+        "Sun": ["Strong personality", "Leadership qualities", "Ego sensitivity", "Health fluctuations possible"],
+        "Moon": ["Emotional sensitivity", "Good intuition", "Moody temperament"],
+        "Mars": ["Strong will power", "Aggression possible", "Leadership energy"],
+        "Mercury": ["Sharp intellect", "Good communication", "Youthful personality"],
+        "Jupiter": ["Wisdom & fortune", "Spiritual inclination", "Good health"],
+        "Venus": ["Attractiveness", "Artistic nature", "Romantic tendencies"],
+        "Saturn": ["Delays, discipline", "Mature personality", "Responsibility increases"],
+        "Rahu": ["Magnetic persona", "Confusion phases", "Foreign influence"],
+        "Ketu": ["Detached personality", "Spiritual tendency", "Low ego"]
+      },
+      "exalt_debilitate": {
+        "note": "Exaltation strengthens dignity & public success; debilitation often calls for caution and internal work.",
+        "example": "Sun exalted in Aries strengthens leadership when transiting lagna; debilitated Sun requires rest and handling ego issues."
+      },
+      "retrograde": "Retrograde planets on lagna often produce introspection and delayed public actions; review rather than launch.",
+      "keywords": ["self", "health", "mind", "confidence"]
+    },
+
+    "2": {
+      "id": "bphs_house_02",
+      "source": "Brihat Parashara Hora Shastra",
+      "sanskrit": "धनभावगतः शुभः सुवाणीं सौम्यभावं धनवृद्धिं ददाति।",
+      "summary": "Second-house transit affects finance, speech, food habits and family harmony.",
+      "effects_general": [
+        "Affects income, savings and family resources",
+        "Colors speech and immediate family relations",
+        "Good for fiscal planning and practical communication"
+      ],
+      "effects_by_planet": {
+        "Sun": ["Harsh speech possible", "Financial discipline needed", "Wealth increases with effort"],
+        "Moon": ["Financial gains", "Sweet speech", "Family support strong"],
+        "Mars": ["Financial aggression", "Speech conflicts", "Need discipline in spending"],
+        "Mercury": ["Financial gains", "Soft speech", "Writing ability"],
+        "Jupiter": ["Wealth growth", "Family support", "Sweet speech"],
+        "Venus": ["Wealth growth", "Family harmony", "Good speech"],
+        "Saturn": ["Financial discipline", "Slow gains", "Need for long-term saving"],
+        "Rahu": ["Sudden wealth", "Speech issues", "Family imbalance"],
+        "Ketu": ["Speech detachment", "Financial instability", "Minimalist tendencies"]
+      },
+      "exalt_debilitate": {
+        "note": "Benefics in 2 bring material comfort; malefics may demand austerity.",
+        "example": "Jupiter transiting 2 generally supports wealth and generosity; Saturn may slow inflows but encourage discipline."
+      },
+      "retrograde": "Retrograde Mercury in 2 can cause revisions to contracts and delayed payments.",
+      "keywords": ["wealth", "speech", "family", "food"]
+    },
+
+    "3": {
+      "id": "bphs_house_03",
+      "source": "Brihat Parashara Hora Shastra",
+      "sanskrit": "तृतीये साहसं पराक्रमश्च भ्रातृसंबन्धो विषयस्तथा।",
+      "summary": "Third-house transit influences courage, communication, siblings and short journeys.",
+      "effects_general": [
+        "Boosts communication, local travel and initiative",
+        "Activates sibling relations and short-term projects",
+        "Good for writing, pitches and sales"
+      ],
+      "effects_by_planet": {
+        "Sun": ["Courage increases", "Support from siblings", "Writing/communication benefits"],
+        "Moon": ["Creative courage", "Writing ability", "Changeable efforts"],
+        "Mars": ["Courage high", "Victory over competition", "Sibling conflicts possible"],
+        "Mercury": ["Skilled communication", "Marketing & messaging", "Short travels"],
+        "Jupiter": ["Learning opportunities", "Support in study/travel", "Encouraging mentors"],
+        "Venus": ["Creative skills", "Artistic short trips", "Pleasant exchanges"],
+        "Saturn": ["Hard work on projects", "Delayed communication", "Persistent effort rewarded"],
+        "Rahu": ["Risk-taking", "Unexpected opportunities", "Ambitious outreach"],
+        "Ketu": ["Intentional detachment in communication", "Spiritual short travels"]
+      },
+      "exalt_debilitate": {
+        "note": "Mercury or Mars influence modifies communication style; benefic placements permit bold outreach.",
+        "example": "Mercury exalted brings eloquence in 3; debilitated Mercury needs careful phrasing."
+      },
+      "retrograde": "Retrograde Mars or Mercury suggests revisiting messages and redoing pitches rather than new launches.",
+      "keywords": ["effort", "communication", "siblings", "travel"]
+    },
+
+    "4": {
+      "id": "bphs_house_04",
+      "source": "Brihat Parashara Hora Shastra",
+      "sanskrit": "चतुर्थगे सुखशांत्योर्योगो मातृसौख्यं गृहवृद्धिश्च।",
+      "summary": "Fourth-house transit affects home, mother, mental peace and vehicles.",
+      "effects_general": [
+        "Highlights domestic life, mother and inner comfort",
+        "Good for property matters, nesting and emotional grounding",
+        "Be mindful of vehicle and home maintenance"
+      ],
+      "effects_by_planet": {
+        "Sun": ["Stress at home", "Mother's health requires care", "Real-estate gains through effort"],
+        "Moon": ["Peace at home", "Mother's blessings", "Emotional sensitivity"],
+        "Mars": ["Stress at home", "Vehicle caution", "Active property work"],
+        "Mercury": ["Intellectual home atmosphere", "Property paperwork ease", "Mother’s communication improved"],
+        "Jupiter": ["Peace at home", "Property benefits", "Spiritual domestic life"],
+        "Venus": ["Comforts, luxury at home", "Improve living space", "Pleasant family relations"],
+        "Saturn": ["Domestic stress", "Slow property gains", "Need for household discipline"],
+        "Rahu": ["Foreign property interest", "Domestic unrest possible", "Material surprises"],
+        "Ketu": ["Detached home focus", "Interest in solitude or spiritual retreat"]
+      },
+      "exalt_debilitate": {
+        "note": "Jupiter in 4 amplifies domestic blessings; malefics may bring chores and delays.",
+        "example": "Jupiter exalted brings property luck and domestic harmony; Saturn may test endurance."
+      },
+      "retrograde": "Retrograde Saturn in 4 may delay home projects but increases durability.",
+      "keywords": ["home", "mother", "peace", "property"]
+    },
+
+    "5": {
+      "id": "bphs_house_05",
+      "source": "Brihat Parashara Hora Shastra",
+      "sanskrit": "पञ्चमे बुद्धिवृद्धिर्भावनाशक्तिश्च पुत्रसंबन्धः।",
+      "summary": "Fifth-house transit affects intelligence, children, creativity, and speculative gains.",
+      "effects_general": [
+        "Boosts creativity, learning and speculative activity",
+        "Highlights matters related to children and romance",
+        "Good for artistic pursuits and study"
+      ],
+      "effects_by_planet": {
+        "Sun": ["Intelligence sharp", "Competitive success", "Romantic ego clashes possible"],
+        "Moon": ["Romance favorable", "Good imagination", "Children matters active"],
+        "Mars": ["Passionate romance", "Competitive success", "Children may be stubborn"],
+        "Mercury": ["Good for education", "Intellectual pursuits", "Bright children"],
+        "Jupiter": ["Excellent for education", "Children fortunate", "Long-term gains"],
+        "Venus": ["Romance favorable", "Creative intelligence", "Pleasure in arts"],
+        "Saturn": ["Slow learning but persistent", "Delays in romance or children matters"],
+        "Rahu": ["Unusual creativity", "Speculative risks", "Sudden gains/losses"],
+        "Ketu": ["Spiritual creativity", "Detached approach to romance"]
+      },
+      "exalt_debilitate": {
+        "note": "Jupiter supports 5 strongly; debilitated luminaries require prudent restraint.",
+        "example": "Jupiter transiting 5 supports study and children; Mars may make romance impulsive."
+      },
+      "retrograde": "Retrograde Jupiter or Mercury in 5 may cause re-evaluation of study or creative projects.",
+      "keywords": ["education", "children", "creativity", "romance"]
+    },
+
+    "6": {
+      "id": "bphs_house_06",
+      "source": "Brihat Parashara Hora Shastra",
+      "sanskrit": "षष्ठे पापग्रहसंयोगे रोगरिपुवृद्धिर्वादवृद्धिश्च।",
+      "summary": "Sixth-house transit influences disease, debt, competition and disputes.",
+      "effects_general": [
+        "Highlights health, service, and enemies",
+        "Good for overcoming obstacles and starting disciplined work",
+        "Be careful with conflicts, litigation and overwork"
+      ],
+      "effects_by_planet": {
+        "Sun": ["Enemies defeated", "Good for legal matters", "Health requires sunlight & discipline"],
+        "Moon": ["Fluctuating health", "Service-related work active", "Emotional discipline needed"],
+        "Mars": ["Victory over enemies", "Strong health if disciplined", "Good for legal matters"],
+        "Mercury": ["Excellent for work & service", "Analytical solutions", "Negotiation possible"],
+        "Jupiter": ["Health improvements", "Legal matters favored", "Service benefits"],
+        "Venus": ["Workplace harmony", "Need to avoid indulgence", "Health maintenance useful"],
+        "Saturn": ["Strong work ethic", "Persistent healing possible", "Long-term service"],
+        "Rahu": ["Unpredictable health themes", "Sudden challenges or hidden enemies"],
+        "Ketu": ["Sharp intuition about enemies", "Occult approaches to healing"]
+      },
+      "exalt_debilitate": {
+        "note": "Malefics in 6 often help defeat enemies but can stress health; benefics ease recovery.",
+        "example": "Mars well-placed in 6 helps conquer illness/enemies; debilitated Mars may bring accidents."
+      },
+      "retrograde": "Retrograde Mercury or Saturn in 6 suggests revisiting medical or legal matters.",
+      "keywords": ["health", "enemies", "litigation", "service"]
+    },
+
+    "7": {
+      "id": "bphs_house_07",
+      "source": "Brihat Parashara Hora Shastra",
+      "sanskrit": "सप्तमे ग्रहयोगे दारसौख्यं व्यवहारो मार्गयात्रा च।",
+      "summary": "Seventh-house transit affects marriage, partnerships, and public interactions.",
+      "effects_general": [
+        "Affects relationships, contracts, and public dealings",
+        "Good for negotiations, signings and social visibility",
+        "Planet nature colors partnership tone"
+      ],
+      "effects_by_planet": {
+        "Sun": ["Partnership issues", "Strong spouse personality", "Need for balanced ego"],
+        "Moon": ["Relationship focus", "Partnership harmony", "Emotional dependence high"],
+        "Mars": ["Aggression in relationships", "Need diplomacy", "Potential conflicts"],
+        "Mercury": ["Harmonious business partnerships", "Good communication in marriage"],
+        "Jupiter": ["Good spouse, harmonious marriage", "Business partnership success"],
+        "Venus": ["Love-marriage possibilities", "Strong romantic partnership"],
+        "Saturn": ["Delayed marriage", "Mature spouse", "Lessons through partnership"],
+        "Rahu": ["Unconventional relationships", "Foreign spouse possibilities"],
+        "Ketu": ["Karmic partnerships", "Detached relationship lessons"]
+      },
+      "exalt_debilitate": {
+        "note": "Benefic transits support partnerships; malefics require patience and mutual respect.",
+        "example": "Venus in 7 favors marriage and romance; Saturn may delay commitments but deepen stability later."
+      },
+      "retrograde": "Retrograde Venus or Saturn in 7 suggests re-evaluation of relationships and commitments.",
+      "keywords": ["marriage", "relationships", "contracts", "public"]
+    },
+
+    "8": {
+      "id": "bphs_house_08",
+      "source": "Brihat Parashara Hora Shastra",
+      "sanskrit": "अष्टमे पापग्रहसमागमे भयशोकवृद्धिरव्ययश्च।",
+      "summary": "Eighth-house transit brings secrecy, transformation, longevity issues and sudden events.",
+      "effects_general": [
+        "Highlights transformation, secrets, and sudden change",
+        "Good for deep research, transformation and healing rituals",
+        "Avoid risky actions and high-leverage gambles"
+      ],
+      "effects_by_planet": {
+        "Sun": ["Sudden transformations", "Health caution", "Interest in occult"],
+        "Moon": ["Sudden mood changes", "Emotional upheaval", "Need maturity"],
+        "Mars": ["Sudden events", "Injury-prone period", "Courage under pressure"],
+        "Mercury": ["Research ability", "Occult study", "Need for mental balance"],
+        "Jupiter": ["Long life indications", "Occult knowledge benefits", "Possible inheritances"],
+        "Venus": ["Secret relationships possible", "Occult interest", "Financial caution"],
+        "Saturn": ["Longevity themes", "Enduring transformations", "Health caution"],
+        "Rahu": ["Sudden events", "Occult mastery", "Hidden dangers"],
+        "Ketu": ["Occult insight", "Detachment, spiritual openings"]
+      },
+      "exalt_debilitate": {
+        "note": "Eighth house is intense—benefics often soften shocks; malefics deepen upheavals.",
+        "example": "Jupiter friendly in 8 may ease sudden losses; Mars can trigger crises if afflicted."
+      },
+      "retrograde": "Retrograde planets in 8 urge inner work and revisiting past issues.",
+      "keywords": ["secrecy", "transformation", "fear", "research"]
+    },
+
+    "9": {
+      "id": "bphs_house_09",
+      "source": "Brihat Parashara Hora Shastra",
+      "sanskrit": "नवमे शुभे गुरुकृपा धर्मवृद्धिर्भाग्यसंपत्तिश्च।",
+      "summary": "Ninth-house transit increases luck, dharma, father, mentors and long-distance travel.",
+      "effects_general": [
+        "Enhances luck, blessings and spiritual inclination",
+        "Good for long journeys, publishing and higher learning",
+        "Mentors and father-figures become active"
+      ],
+      "effects_by_planet": {
+        "Sun": ["Luck improves", "Spiritual standing", "Father-related matters active"],
+        "Moon": ["Luck through emotional wisdom", "Spiritual receptivity"],
+        "Mars": ["Spiritual effort", "Action-oriented luck", "Father-related stress possible"],
+        "Mercury": ["Luck through learning", "Study and communication opportunities"],
+        "Jupiter": ["Excellent luck", "Teacher’s guidance", "Spiritual growth"],
+        "Venus": ["Travel pleasure", "Cultural enjoyment", "Comfort in journeys"],
+        "Saturn": ["Tests in luck", "Spiritual discipline", "Slow but lasting gains"],
+        "Rahu": ["Foreign travel luck", "Unusual mentors", "Confusing guidance possible"],
+        "Ketu": ["Moksha inclination", "Detached spiritual teachers"]
+      },
+      "exalt_debilitate": {
+        "note": "Jupiter naturally strengthens the 9th; other planets modify the type of luck.",
+        "example": "Jupiter exalt or strong in 9 amplifies blessings and travel for higher knowledge."
+      },
+      "retrograde": "Retrograde Jupiter in 9 may lead to revisiting higher education or spiritual paths.",
+      "keywords": ["luck", "mentor", "father", "spirituality"]
+    },
+
+    "10": {
+      "id": "bphs_house_10",
+      "source": "Brihat Parashara Hora Shastra",
+      "sanskrit": "दशमे कीर्तिवृद्धिर्नृपसन्निधौ लाभः कर्मसिद्धिश्च।",
+      "summary": "Tenth-house transit affects career, authority, reputation and responsibilities.",
+      "effects_general": [
+        "Significant for career movement, recognition and public roles",
+        "Good for leadership, official tasks and reputation management",
+        "Professional decisions and visibility are prominent"
+      ],
+      "effects_by_planet": {
+        "Sun": ["Fame & recognition", "Career progress", "Authority increases"],
+        "Moon": ["Career visibility with emotional nuance", "Public recognition"],
+        "Mars": ["Career energy & leadership", "Competitive advantage"],
+        "Mercury": ["Communication success at work", "Business acumen"],
+        "Jupiter": ["Career growth", "Recognition & mentorship"],
+        "Venus": ["Creative career boosts", "Comfort in work environment"],
+        "Saturn": ["Slow but strong progress", "Authority after effort"],
+        "Rahu": ["Sudden career jumps", "Public attention & challenges"],
+        "Ketu": ["Detached professional focus", "Spiritualized career paths"]
+      },
+      "exalt_debilitate": {
+        "note": "Sun and Jupiter strongly influence career matters in 10; malefics may create tests.",
+        "example": "Sun exalted in 10 increases visibility; Saturn in 10 brings steady authority over time."
+      },
+      "retrograde": "Retrograde planets in 10 call for strategic re-evaluation rather than outward push.",
+      "keywords": ["career", "authority", "status", "work"]
+    },
+
+    "11": {
+      "id": "bphs_house_11",
+      "source": "Brihat Parashara Hora Shastra",
+      "sanskrit": "लाभस्थाने शुभे कार्यसिद्धिर्मित्रवृद्धिश्च लाभः।",
+      "summary": "Eleventh-house transit improves gains, fulfilment of desires, networks and success.",
+      "effects_general": [
+        "Favors income, networks and fulfilment of goals",
+        "Good for group work, fundraising and social expansion",
+        "Friends and networks provide support"
+      ],
+      "effects_by_planet": {
+        "Sun": ["Income improvement", "Visibility in networks", "Fulfillment through authority"],
+        "Moon": ["Income gains through social warmth", "Friends supportive"],
+        "Mars": ["Financial gains through action", "Competitive network activity"],
+        "Mercury": ["Income through skills & communication", "Network growth"],
+        "Jupiter": ["Income gains & elder support", "Fulfillment of hopes"],
+        "Venus": ["Gains through art/relationships", "Social pleasures"],
+        "Saturn": ["Long-term income reliability", "Gains after effort"],
+        "Rahu": ["Big sudden gains", "Large network expansion"],
+        "Ketu": ["Detached gains", "Spiritual networks"]
+      },
+      "exalt_debilitate": {
+        "note": "Benefics in 11 usually favor gains; Rahu may bring unexpected windfalls but with complexity.",
+        "example": "Jupiter in 11 is auspicious for earnings and help from seniors."
+      },
+      "retrograde": "Retrograde planets in 11 may cause revisiting contracts or delayed large gains.",
+      "keywords": ["gains", "income", "networks", "desires"]
+    },
+
+    "12": {
+      "id": "bphs_house_12",
+      "source": "Brihat Parashara Hora Shastra",
+      "sanskrit": "व्ययभावे च पापसंयोगे हानिव्ययभयश्च।",
+      "summary": "Twelfth-house transit affects expenses, sleep, isolation, and spirituality.",
+      "effects_general": [
+        "Increases spending, solitude and spiritual pursuits",
+        "Good for retreats, charity and closure work",
+        "Watch for hidden expenses and isolation tendencies"
+      ],
+      "effects_by_planet": {
+        "Sun": ["Expenses rise", "Spiritual inclinations increase", "Foreign connections activated"],
+        "Moon": ["Spiritual dreams", "Expenses on comforts", "Need solitude"],
+        "Mars": ["Expenses & fatigue", "Foreign travel", "Need spiritual balance"],
+        "Mercury": ["Expenses on education", "Foreign study chances", "Spiritual thinking"],
+        "Jupiter": ["Spiritual growth", "Charity and foreign settlement chance"],
+        "Venus": ["Romantic expenses", "Luxury spending", "Foreign travel pleasures"],
+        "Saturn": ["Isolation for growth", "Slow spiritual maturation", "Long-term retreat benefits"],
+        "Rahu": ["Secret expenses", "Obsession with foreign/cross-border matters"],
+        "Ketu": ["Moksha inclinations", "Meditation and detachment"]
+      },
+      "exalt_debilitate": {
+        "note": "12th can be productive spiritually with benefics; with malefics it may cost materially.",
+        "example": "Jupiter in 12 helps charity and spiritual retreats; Saturn in 12 favors disciplined solitude."
+      },
+      "retrograde": "Retrograde planets in 12 point to revisiting past karma, past-life themes and delayed closure.",
+      "keywords": ["loss", "expenses", "isolation", "moksha"]
+    }
+  }
+}

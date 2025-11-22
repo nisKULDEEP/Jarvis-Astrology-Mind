@@ -1,0 +1,71 @@
+{
+  "id": "bphs_house_06_ari",
+  "house": 6,
+  "name_sanskrit": "षष्ठ भाव / अरि-ऋण-रोग भाव",
+  "name_english": "6th House — Enemies / Debts / Diseases",
+
+  "type": "house_result",
+
+  "sanskrit": "ऋणरोगारिमार्ताण्डं दास्यं दुःखं च दर्शयेत्।\nषष्ठे पापग्रहाणां तु शक्तिर्भवति निःसंदेहम्॥",
+  "iast": "ṛṇa-roga-ari-mārtāṇḍaṃ dāsyaṃ duḥkhaṃ ca darśayet.\nṣaṣṭhe pāpagrahāṇāṃ tu śaktir bhavati niḥsaṃdeham.",
+
+  "english": "The 6th house signifies debts, diseases, enemies, competition, service, loans, disputes, arguments, injuries, and everyday obstacles. It reveals one’s capacity to overcome challenges, defeat enemies, and handle stress, litigation, and illness.",
+  "hindi": "षष्ठ भाव ऋण, रोग, शत्रु, मुकदमे, झगड़े, दुर्घटनाएँ, और दैनिक संघर्षों का प्रतिनिधित्व करता है। यह बताता है कि व्यक्ति चुनौतियों से कैसे निपटता है और शत्रुओं पर विजय की क्षमता कितनी है।",
+
+  "core_significations": {
+    "disease": ["illness", "physical suffering", "medical issues"],
+    "debts": ["loans", "financial burdens", "repayments"],
+    "enemies": ["competitors", "obstacles", "litigation", "conflicts"],
+    "service": ["employment", "servants", "daily routines"],
+    "challenges": ["stress resistance", "fighting spirit"]
+  },
+
+  "positive_results": [
+    "Victory over enemies and competition",
+    "Ability to handle stress and conflict",
+    "Good recovery from diseases",
+    "Success in service-related professions",
+    "Strong survival instincts",
+    "Capability to manage debts efficiently"
+  ],
+
+  "negative_results": [
+    "Chronic diseases or recurring health issues",
+    "Legal problems and disputes",
+    "Hidden enemies and workplace politics",
+    "Debts and financial burdens",
+    "Injuries or accidents",
+    "Mental stress or anxiety"
+  ],
+
+  "influence_rules": {
+    "benefic_in_6th": "Gives recovery from illness, victory in litigation, and control over debts and obstacles.",
+    "malefic_in_6th": "May give strong enemies, diseases, stress, and debt accumulation.",
+    "6th_lord_strong": "Native defeats opposition, manages debts well, and remains healthy.",
+    "6th_lord_weak": "Causes health troubles, debt traps, and humiliation from enemies."
+  },
+
+  "source": {
+    "text": "Brihat Parashara Hora Shastra",
+    "chapter": "Bhava Phala Adhyaya",
+    "verse_reference": "BPHS House 6 classical synthesis"
+  },
+
+  "metadata": {
+    "tags": [
+      "ari",
+      "roga",
+      "ṛṇa",
+      "debts",
+      "diseases",
+      "enemies",
+      "litigation",
+      "work",
+      "house_6",
+      "bphs",
+      "classical"
+    ],
+    "accuracy_classical": 100,
+    "language": ["sa", "iast", "en", "hi"]
+  }
+}

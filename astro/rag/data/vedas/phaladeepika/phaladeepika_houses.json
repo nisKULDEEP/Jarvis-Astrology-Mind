@@ -1,0 +1,123 @@
+[
+ {
+  "house_number": 1,
+  "sanskrit_name": "Lagna / Tanu",
+  "significations": [
+   "Appearance",
+   "Form"
+  ],
+  "summary": "From the sign occupied [treated as Lagna] one ought to determine the appearance. Verse 20 also refers to 'first form'.",
+  "needs_review": false
+ },
+ {
+  "house_number": 2,
+  "sanskrit_name": "Dhana / Kutumba",
+  "significations": [
+   "Financial position",
+   "Renown",
+   "Wealth"
+  ],
+  "summary": "The financial position and renown should be ascertained from the 2nd house. Verse 20 also refers to '2nd wealth'.",
+  "needs_review": false
+ },
+ {
+  "house_number": 3,
+  "sanskrit_name": "Sahaja",
+  "significations": [
+   "Character",
+   "Brothers"
+  ],
+  "summary": "Character, brothers etc., should be examined from the 3rd house.",
+  "needs_review": false
+ },
+ {
+  "house_number": 4,
+  "sanskrit_name": "Bandhu / Matru",
+  "significations": [
+   "Happiness",
+   "Mother"
+  ],
+  "summary": "The 4th house will give information about happiness and his mother.",
+  "needs_review": false
+ },
+ {
+  "house_number": 5,
+  "sanskrit_name": "Putra",
+  "significations": [
+   "Intelligence",
+   "Tranquility"
+  ],
+  "summary": "The intelligence and tranquility has to be determined from the 5th house.",
+  "needs_review": false
+ },
+ {
+  "house_number": 6,
+  "sanskrit_name": "Ari / Ripu",
+  "significations": [
+   "Differences",
+   "Enemies",
+   "Disease"
+  ],
+  "summary": "Differences, enemies and disease from the 6th house.",
+  "needs_review": false
+ },
+ {
+  "house_number": 7,
+  "sanskrit_name": "Kalatra",
+  "significations": [
+   "Love",
+   "Passion"
+  ],
+  "summary": "Love and passion from the 7th house.",
+  "needs_review": false
+ },
+ {
+  "house_number": 8,
+  "sanskrit_name": "Randhra / Ayur",
+  "significations": [
+   "Longevity",
+   "Death"
+  ],
+  "summary": "Longevity and death from the 8th house.",
+  "needs_review": false
+ },
+ {
+  "house_number": 9,
+  "sanskrit_name": "Dharma / Bhagya",
+  "significations": [
+   "Virtues",
+   "Wealth",
+   "Father's father"
+  ],
+  "summary": "Virtues, wealth, father's father from the 9th house.",
+  "needs_review": false
+ },
+ {
+  "house_number": 10,
+  "sanskrit_name": "Karma",
+  "significations": [
+   "Professional pursuits"
+  ],
+  "summary": "Professional pursuits from the 10th house.",
+  "needs_review": false
+ },
+ {
+  "house_number": 11,
+  "sanskrit_name": "Labha",
+  "significations": [
+   "Financial gains"
+  ],
+  "summary": "Financial gains from the 11th house.",
+  "needs_review": false
+ },
+ {
+  "house_number": 12,
+  "sanskrit_name": "Vyaya",
+  "significations": [
+   "Losses",
+   "Expenditure"
+  ],
+  "summary": "Losses and expenditure from the 12th house.",
+  "needs_review": false
+ }
+]

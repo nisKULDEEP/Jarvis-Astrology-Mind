@@ -1,0 +1,443 @@
+[
+  {
+    "id": "chandra_01",
+    "text": "सोमवार को चांद को कच्चे दूध और जल से अर्ध्य दें।",
+    "category": "graha",
+    "tags": ["moon", "mind"],
+    "origin": "BPHS"
+  },
+  {
+    "id": "chandra_02",
+    "text": "सोमवार का व्रत रखें और सफेद वस्त्र पहनें।",
+    "category": "graha",
+    "tags": ["moon"],
+    "origin": "Saravali"
+  },
+  {
+    "id": "chandra_03",
+    "text": "चंदन, दूध या चावल का दान करें।",
+    "category": "graha",
+    "tags": ["moon", "health"],
+    "origin": "Phaladeepika"
+  },
+
+  {
+    "id": "mangal_01",
+    "text": "हनुमान चालीसा का पाठ करें, विशेषकर मंगलवार को।",
+    "category": "dosha",
+    "tags": ["mars", "anger"],
+    "origin": "BPHS"
+  },
+  {
+    "id": "mangal_02",
+    "text": "मंगलवार को मसूर दाल का दान करें।",
+    "category": "dosha",
+    "tags": ["mars"],
+    "origin": "Saravali"
+  },
+  {
+    "id": "mangal_03",
+    "text": "गाय को गुड़ और चना खिलाएं।",
+    "category": "dosha",
+    "tags": ["mars", "relationships"],
+    "origin": "Pandit Tradition"
+  },
+
+  {
+    "id": "shani_01",
+    "text": "शनिवार को सरसों का तेल दान करें या पीपल वृक्ष पर दीपक जलाएं।",
+    "category": "graha",
+    "tags": ["saturn", "health"],
+    "origin": "BPHS"
+  },
+  {
+    "id": "shani_02",
+    "text": "काले तिल या उड़द दाल का दान करें।",
+    "category": "graha",
+    "tags": ["saturn"],
+    "origin": "Saravali"
+  },
+  {
+    "id": "shani_03",
+    "text": "शनि मंत्र 'ॐ शं शनैश्चराय नमः' 108 बार जपें।",
+    "category": "graha",
+    "tags": ["saturn"],
+    "origin": "Modern Pandit"
+  },
+
+  {
+    "id": "guru_01",
+    "text": "गुरुवार को हल्दी, चना दाल या पीला वस्त्र दान करें।",
+    "category": "graha",
+    "tags": ["jupiter"],
+    "origin": "BPHS"
+  },
+  {
+    "id": "guru_02",
+    "text": "ब्रह्मण को भोजन कराएं।",
+    "category": "graha",
+    "tags": ["jupiter"],
+    "origin": "Saravali"
+  },
+  {
+    "id": "guru_03",
+    "text": "गुरु मंत्र 'ॐ बृहस्पतये नमः' का जप करें।",
+    "category": "graha",
+    "tags": ["jupiter"],
+    "origin": "Modern Pandit"
+  },
+
+  {
+    "id": "rahu_01",
+    "text": "राहु के लिए नारियल को बहते जल में प्रवाहित करें।",
+    "category": "graha",
+    "tags": ["rahu"],
+    "origin": "Traditional Upay"
+  },
+  {
+    "id": "rahu_02",
+    "text": "नीले कपड़े का दान करें।",
+    "category": "graha",
+    "tags": ["rahu"],
+    "origin": "Saravali"
+  },
+  {
+    "id": "rahu_03",
+    "text": "राहु मंत्र 'ॐ राहवे नमः' जपें।",
+    "category": "graha",
+    "tags": ["rahu"],
+    "origin": "Modern Pandit"
+  },
+
+  {
+    "id": "ketu_01",
+    "text": "कुत्ते को रोटी खिलाएं।",
+    "category": "graha",
+    "tags": ["ketu"],
+    "origin": "BPHS"
+  },
+  {
+    "id": "ketu_02",
+    "text": "कंबल का दान करें।",
+    "category": "graha",
+    "tags": ["ketu"],
+    "origin": "Saravali"
+  },
+  {
+    "id": "ketu_03",
+    "text": "केतु मंत्र 'ॐ केतवे नमः' का जप करें।",
+    "category": "graha",
+    "tags": ["ketu"],
+    "origin": "Modern Pandit"
+  },
+
+  {
+    "id": "surya_01",
+    "text": "सूर्य को जल में लाल फूल डालकर अर्घ्य दें।",
+    "category": "graha",
+    "tags": ["sun"],
+    "origin": "BPHS"
+  },
+  {
+    "id": "surya_02",
+    "text": "सुबह सूर्य नमस्कार करें।",
+    "category": "graha",
+    "tags": ["sun"],
+    "origin": "Yoga Tradition"
+  },
+  {
+    "id": "surya_03",
+    "text": "गुड़ का दान करें।",
+    "category": "graha",
+    "tags": ["sun"],
+    "origin": "Saravali"
+  },
+
+  {
+    "id": "mercury_01",
+    "text": "बुधवार को हरे मूंग का दान करें।",
+    "category": "graha",
+    "tags": ["mercury"],
+    "origin": "Saravali"
+  },
+  {
+    "id": "mercury_02",
+    "text": "तुलसी के पौधे को जल दें।",
+    "category": "graha",
+    "tags": ["mercury"],
+    "origin": "Modern Pandit"
+  },
+  {
+    "id": "mercury_03",
+    "text": "बुध मंत्र 'ॐ बुधाय नमः' जपें।",
+    "category": "graha",
+    "tags": ["mercury"],
+    "origin": "BPHS"
+  },
+
+  {
+    "id": "venus_01",
+    "text": "शुक्रवार को चावल, दूध या इत्र का दान करें।",
+    "category": "graha",
+    "tags": ["venus"],
+    "origin": "Saravali"
+  },
+  {
+    "id": "venus_02",
+    "text": "गाय को हरी घास खिलाएं।",
+    "category": "graha",
+    "tags": ["venus"],
+    "origin": "Pandit Upay"
+  },
+  {
+    "id": "venus_03",
+    "text": "शुक्र मंत्र 'ॐ शुक्राय नमः' का जप करें।",
+    "category": "graha",
+    "tags": ["venus"],
+    "origin": "BPHS"
+  },
+
+  {
+    "id": "lagna_01",
+    "text": "प्रतिदिन सूर्योदय से पहले 5 मिनट ध्यान करें।",
+    "category": "daily",
+    "tags": ["mind"],
+    "origin": "Yoga Tradition"
+  },
+  {
+    "id": "mood_01",
+    "text": "चंदन का तिलक लगाएं मन स्थिर रखने के लिए।",
+    "category": "daily",
+    "tags": ["mood", "calm"],
+    "origin": "Modern"
+  },
+  {
+    "id": "mood_02",
+    "text": "रात को चंद्रमा देखने से मानसिक शांति मिलती है।",
+    "category": "daily",
+    "tags": ["moon", "emotions"],
+    "origin": "Saravali"
+  },
+
+  {
+    "id": "stress_01",
+    "text": "10 मिनट अनुलोम-विलोम करें।",
+    "category": "health",
+    "tags": ["breathing"],
+    "origin": "Yoga"
+  },
+  {
+    "id": "stress_02",
+    "text": "तुलसी की पत्ती पानी में उबाल कर पिएं।",
+    "category": "health",
+    "tags": ["stress"],
+    "origin": "Ayurveda"
+  },
+  {
+    "id": "stress_03",
+    "text": "हल्का सैर (10-15 मिनट)।",
+    "category": "health",
+    "tags": ["walk"],
+    "origin": "Ayurveda"
+  },
+
+  {
+    "id": "relationships_01",
+    "text": "संबंधों में मधुरता के लिए शुक्रवार को सफेद वस्त्र पहनें।",
+    "category": "relationships",
+    "tags": ["venus"],
+    "origin": "Pandit Upay"
+  },
+  {
+    "id": "relationships_02",
+    "text": "गृहस्थी में शांति के लिए कपूर जलाएं।",
+    "category": "relationships",
+    "tags": ["peace"],
+    "origin": "Traditional"
+  },
+  {
+    "id": "relationships_03",
+    "text": "सुबह जीवनसाथी का चेहरा देखकर दिन शुरू करें।",
+    "category": "relationships",
+    "tags": ["marriage"],
+    "origin": "Indian Tradition"
+  },
+
+  {
+    "id": "finance_01",
+    "text": "चावल और हल्दी को घर के पूर्व दिशा में रखें।",
+    "category": "finance",
+    "tags": ["jupiter", "money"],
+    "origin": "Vastu"
+  },
+  {
+    "id": "finance_02",
+    "text": "गुरुवार को पीली वस्तुएं दान करें।",
+    "category": "finance",
+    "tags": ["jupiter"],
+    "origin": "Saravali"
+  },
+  {
+    "id": "finance_03",
+    "text": "गाय को हरा चारा खिलाना धन स्थिरता देता है।",
+    "category": "finance",
+    "tags": ["venus"],
+    "origin": "Pandit Upay"
+  },
+
+  {
+    "id": "education_01",
+    "text": "बुधवार को गणेश जी को दूर्वा अर्पित करें।",
+    "category": "career",
+    "tags": ["mercury"],
+    "origin": "BPHS"
+  },
+  {
+    "id": "education_02",
+    "text": "सुबह 10 मिनट पाठ या अध्ययन।",
+    "category": "career",
+    "tags": ["study"],
+    "origin": "Modern"
+  },
+
+  {
+    "id": "health_01",
+    "text": "हल्दी दूध का सेवन करें।",
+    "category": "health",
+    "tags": ["immunity"],
+    "origin": "Ayurveda"
+  },
+  {
+    "id": "health_02",
+    "text": "गुनगुना पानी पिएं।",
+    "category": "health",
+    "tags": ["digestion"],
+    "origin": "Ayurveda"
+  },
+  {
+    "id": "health_03",
+    "text": "सूखे मेवे का सेवन सीमित मात्रा में।",
+    "category": "health",
+    "tags": ["energy"],
+    "origin": "Ayurveda"
+  },
+
+  {
+    "id": "spiritual_01",
+    "text": "सुबह गायत्री मंत्र जपें।",
+    "category": "spiritual",
+    "tags": ["sun"],
+    "origin": "Vedas"
+  },
+  {
+    "id": "spiritual_02",
+    "text": "शाम को दीपक जलाएं।",
+    "category": "spiritual",
+    "tags": ["peace"],
+    "origin": "Traditional"
+  },
+  {
+    "id": "spiritual_03",
+    "text": "तिलक धारण करने से ग्रह दोष कम होते हैं।",
+    "category": "spiritual",
+    "tags": ["mind"],
+    "origin": "Pandit Upay"
+  },
+
+  {
+    "id": "dosha_kaalsarp_01",
+    "text": "नाग देवता को दूध अर्पित करें।",
+    "category": "dosha",
+    "tags": ["ketu", "rahu"],
+    "origin": "Traditional"
+  },
+  {
+    "id": "dosha_kaalsarp_02",
+    "text": "राहु-केतु मंत्र जपें।",
+    "category": "dosha",
+    "tags": ["rahu", "ketu"],
+    "origin": "Modern Pandit"
+  },
+  {
+    "id": "dosha_pitru_01",
+    "text": "पितरों के लिए शनिवार या अमावस्या को तिल अर्पित करें।",
+    "category": "dosha",
+    "tags": ["ancestors"],
+    "origin": "Garuda Purana"
+  },
+
+  {
+    "id": "anxiety_01",
+    "text": "लैवेंडर की भाप लें।",
+    "category": "health",
+    "tags": ["calm"],
+    "origin": "Ayurveda"
+  },
+  {
+    "id": "anxiety_02",
+    "text": "शाम को 5 मिनट मौन रहें।",
+    "category": "health",
+    "tags": ["meditation"],
+    "origin": "Yoga"
+  },
+
+  {
+    "id": "anger_01",
+    "text": "मंगल मंत्र का जप और कच्चा दूध ग्रहण।",
+    "category": "health",
+    "tags": ["anger"],
+    "origin": "Saravali"
+  },
+  {
+    "id": "anger_02",
+    "text": "1 मिनट गहरी साँस (4-4-4-4) तकनीक।",
+    "category": "health",
+    "tags": ["breath"],
+    "origin": "Yoga"
+  },
+
+  {
+    "id": "sleep_01",
+    "text": "गुनगुना दूध रात को।",
+    "category": "health",
+    "tags": ["sleep"],
+    "origin": "Ayurveda"
+  },
+  {
+    "id": "sleep_02",
+    "text": "स्क्रीन टाइम कम करें।",
+    "category": "health",
+    "tags": ["sleep"],
+    "origin": "Modern"
+  },
+
+  {
+    "id": "luck_01",
+    "text": "घर के उत्तर-पूर्व (ईशान) कोण में दीपक जलाएं।",
+    "category": "spiritual",
+    "tags": ["luck"],
+    "origin": "Vastu"
+  },
+  {
+    "id": "luck_02",
+    "text": "गुरुवार को केले के पेड़ को जल दें।",
+    "category": "spiritual",
+    "tags": ["jupiter"],
+    "origin": "Pandit Upay"
+  },
+
+  {
+    "id": "mental_01",
+    "text": "5 मिनट ओम का उच्चारण।",
+    "category": "health",
+    "tags": ["mind"],
+    "origin": "Yoga"
+  },
+  {
+    "id": "mental_02",
+    "text": "हरी सब्जियां + कम मसाला भोजन।",
+    "category": "health",
+    "tags": ["calm"],
+    "origin": "Ayurveda"
+  }
+]

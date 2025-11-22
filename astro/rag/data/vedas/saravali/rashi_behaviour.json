@@ -1,0 +1,209 @@
+[
+ {
+  "rashi": "Aries",
+  "sanskrit_name": "Kriya",
+  "element": "Not specified in Chapter 3",
+  "gender": "Male",
+  "caste": "Not specified in Chapter 3",
+  "body_part": "Head",
+  "traits": [
+   "Movable",
+   "Malefic",
+   "Prishtodaya (rises with hind part)",
+   "Night Sign",
+   "Short ascension"
+  ],
+  "description": "Ruled by Mars. Represents the head of Kalapurusha. Indicates East direction. Its color is red. It is a malefic, male, and Movable Rasi. It is a Prishtodaya and Night Sign.",
+  "needs_review": false
+ },
+ {
+  "rashi": "Taurus",
+  "sanskrit_name": "Tavuru",
+  "element": "Not specified in Chapter 3",
+  "gender": "Female",
+  "caste": "Not specified in Chapter 3",
+  "body_part": "Face",
+  "traits": [
+   "Fixed",
+   "Benefic",
+   "Prishtodaya (rises with hind part)",
+   "Night Sign",
+   "Short ascension"
+  ],
+  "description": "Ruled by Venus. Represents the face of Kalapurusha. Indicates South direction. Its color is white. It is a benefic, female, and Fixed Rasi. It is a Prishtodaya and Night Sign.",
+  "needs_review": false
+ },
+ {
+  "rashi": "Gemini",
+  "sanskrit_name": "Jutuma",
+  "element": "Not specified in Chapter 3",
+  "gender": "Male",
+  "caste": "Not specified in Chapter 3",
+  "body_part": "Arms",
+  "traits": [
+   "Dual",
+   "Malefic",
+   "Sirshodaya (rising with head)",
+   "Night Sign",
+   "Medium ascension"
+  ],
+  "description": "Ruled by Mercury. Compared to a couple holding Veena and mace. Represents the arms of Kalapurusha. Indicates West direction. Its color is green. It is a malefic, male, and Dual Rasi. It is a Sirshodaya and Night Sign.",
+  "needs_review": false
+ },
+ {
+  "rashi": "Cancer",
+  "sanskrit_name": "Kulira",
+  "element": "Not specified in Chapter 3",
+  "gender": "Female",
+  "caste": "Not specified in Chapter 3",
+  "body_part": "Heart",
+  "traits": [
+   "Movable",
+   "Benefic",
+   "Prishtodaya (rises with hind part)",
+   "Night Sign",
+   "Medium ascension",
+   "Ending portion is Gandanta"
+  ],
+  "description": "Ruled by the Moon. Represents the heart of Kalapurusha. Indicates North direction. Its color is pink. It is a benefic, female, and Movable Rasi. It is a Prishtodaya and Night Sign. Its ending portion is called Gandanta.",
+  "needs_review": false
+ },
+ {
+  "rashi": "Leo",
+  "sanskrit_name": "Leya",
+  "element": "Not specified in Chapter 3",
+  "gender": "Male",
+  "caste": "Not specified in Chapter 3",
+  "body_part": "Stomach",
+  "traits": [
+   "Fixed",
+   "Malefic",
+   "Sirshodaya (rising with head)",
+   "Day Sign",
+   "Long ascension"
+  ],
+  "description": "Ruled by the Sun. Represents the stomach of Kalapurusha. Indicates East direction. Its color is brown. It is a malefic, male, and Fixed Rasi. It is a Sirshodaya and Day Sign.",
+  "needs_review": false
+ },
+ {
+  "rashi": "Virgo",
+  "sanskrit_name": "Pathona",
+  "element": "Not specified in Chapter 3",
+  "gender": "Female",
+  "caste": "Not specified in Chapter 3",
+  "body_part": "Hip",
+  "traits": [
+   "Dual",
+   "Benefic",
+   "Sirshodaya (rising with head)",
+   "Day Sign",
+   "Long ascension"
+  ],
+  "description": "Ruled by Mercury. Resembles a virgin sitting in a boat with a lamp in her hands. Represents the hip of Kalapurusha. Indicates South direction. Its color is gray. It is a benefic, female, and Dual Rasi. It is a Sirshodaya and Day Sign.",
+  "needs_review": false
+ },
+ {
+  "rashi": "Libra",
+  "sanskrit_name": "Jook",
+  "element": "Not specified in Chapter 3",
+  "gender": "Male",
+  "caste": "Not specified in Chapter 3",
+  "body_part": "Space below navel and private parts",
+  "traits": [
+   "Movable",
+   "Malefic",
+   "Sirshodaya (rising with head)",
+   "Day Sign",
+   "Long ascension"
+  ],
+  "description": "Ruled by Venus. Represents a male holding Scales in his hand. Represents the space below navel and private parts of Kalapurusha. Indicates West direction. Its color is variegated. It is a malefic, male, and Movable Rasi. It is a Sirshodaya and Day Sign.",
+  "needs_review": false
+ },
+ {
+  "rashi": "Scorpio",
+  "sanskrit_name": "Kaurpika",
+  "element": "Not specified in Chapter 3",
+  "gender": "Female",
+  "caste": "Not specified in Chapter 3",
+  "body_part": "Private parts",
+  "traits": [
+   "Fixed",
+   "Benefic",
+   "Sirshodaya (rising with head)",
+   "Day Sign",
+   "Long ascension",
+   "Ending portion is Gandanta"
+  ],
+  "description": "Ruled by Mars. Represents the private parts of Kalapurusha. Indicates North direction. Its color is black. It is a benefic, female, and Fixed Rasi. It is a Sirshodaya and Day Sign. Its ending portion is called Gandanta.",
+  "needs_review": false
+ },
+ {
+  "rashi": "Sagittarius",
+  "sanskrit_name": "Tauksha",
+  "element": "Not specified in Chapter 3",
+  "gender": "Male",
+  "caste": "Not specified in Chapter 3",
+  "body_part": "Thighs",
+  "traits": [
+   "Dual",
+   "Malefic",
+   "Prishtodaya (rises with hind part)",
+   "Night Sign",
+   "Medium ascension"
+  ],
+  "description": "Ruled by Jupiter. Compared to a man having a hip like that of a horse and holding an arch in his hands. Represents the thighs of Kalapurusha. Indicates East direction. Its color is golden. It is a malefic, male, and Dual Rasi. It is a Prishtodaya and Night Sign.",
+  "needs_review": false
+ },
+ {
+  "rashi": "Capricorn",
+  "sanskrit_name": "Akokera",
+  "element": "Not specified in Chapter 3",
+  "gender": "Female",
+  "caste": "Not specified in Chapter 3",
+  "body_part": "Knees",
+  "traits": [
+   "Movable",
+   "Benefic",
+   "Prishtodaya (rises with hind part)",
+   "Night Sign",
+   "Medium ascension"
+  ],
+  "description": "Ruled by Saturn. A Deer-faced Sign. Represents the knees of Kalapurusha. Indicates South direction. Its color is yellow. It is a benefic, female, and Movable Rasi. It is a Prishtodaya and Night Sign.",
+  "needs_review": false
+ },
+ {
+  "rashi": "Aquarius",
+  "sanskrit_name": "Hridaya Roga",
+  "element": "Not specified in Chapter 3",
+  "gender": "Male",
+  "caste": "Not specified in Chapter 3",
+  "body_part": "Ankles",
+  "traits": [
+   "Fixed",
+   "Malefic",
+   "Sirshodaya (rising with head)",
+   "Day Sign",
+   "Short ascension"
+  ],
+  "description": "Ruled by Saturn. Resembles a man holding a pot. Represents the ankles of Kalapurusha. Indicates West direction. Its color is deep-brown. It is a malefic, male, and Fixed Rasi. It is a Sirshodaya and Day Sign.",
+  "needs_review": false
+ },
+ {
+  "rashi": "Pisces",
+  "sanskrit_name": "Anthya",
+  "element": "Not specified in Chapter 3",
+  "gender": "Female",
+  "caste": "Not specified in Chapter 3",
+  "body_part": "Feet",
+  "traits": [
+   "Dual",
+   "Benefic",
+   "Ubhayodaya (rises with both head and hind part)",
+   "Day Sign",
+   "Short ascension",
+   "Ending portion is Gandanta"
+  ],
+  "description": "Ruled by Jupiter. A pair of fish is the imagination about Pisces. Represents the feet of Kalapurusha. Indicates North direction. Its color is white. It is a benefic, female, and Dual Rasi. It is an Ubhayodaya and Day Sign. Its ending portion is called Gandanta.",
+  "needs_review": false
+ }
+]

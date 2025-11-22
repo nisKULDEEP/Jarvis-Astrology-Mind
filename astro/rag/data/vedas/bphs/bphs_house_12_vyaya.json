@@ -1,0 +1,87 @@
+{
+  "id": "bphs_house_12_vyaya",
+  "house": 12,
+  "name_sanskrit": "व्यय भाव",
+  "name_english": "12th House — Loss, Expenses, Moksha, Foreign Lands, Isolation",
+
+  "type": "house_result",
+
+  "sanskrit": "व्यये दुःखं व्ययश्चैव शयनो विदेशगमनम्।\nमोक्षणिष्ठो भाव एष पराशर-मते प्रमाणम्॥",
+  "iast": "vyaye duḥkhaṃ vyayaścaiva śayano videśagamanam.\nmokṣaniṣṭho bhāva eṣa parāśara-mate pramāṇam॥",
+
+  "english": "The 12th house signifies loss, expenses, sleep, isolation, foreign lands, liberation, and the dissolution of material attachment. It governs expenditure, charity, spiritual retreat, confinement, and moksha-oriented tendencies.",
+  "hindi": "द्वादश भाव व्यय, हानि, खर्च, शयन, एकांत, विदेश, और मोक्ष का द्योतक है। यह खर्च, दान, त्याग, संयम, आध्यात्मिकता और भौतिक संसार से विरक्ति को दर्शाता है।",
+
+  "core_significations": {
+    "expenses_and_loss": [
+      "expenditure",
+      "losses",
+      "charity",
+      "wealth outflow"
+    ],
+    "moksha_and_spirituality": [
+      "liberation",
+      "spiritual progress",
+      "inner detachment",
+      "ashram or isolation"
+    ],
+    "foreign_and_travel": [
+      "residence abroad",
+      "foreign journeys",
+      "distant lands"
+    ],
+    "sleep_rest_isolation": [
+      "sleep",
+      "rest",
+      "meditation",
+      "confinement"
+    ],
+    "others": ["left eye", "bed pleasures", "hospital/prison/ashram experiences"]
+  },
+
+  "positive_results": [
+    "Spiritual growth and detachment from worldly desires",
+    "Favorable for foreign settlement or gains through distant lands",
+    "Ability to perform charity, compassion, and selfless work",
+    "Strong intuition and connection to inner worlds",
+    "Potential for moksha-oriented life habits"
+  ],
+
+  "negative_results": [
+    "Financial losses or unnecessary expenses",
+    "Sleep disturbances or isolation anxiety",
+    "Trouble relating to foreign travel or confinement",
+    "Hidden enemies or secretive struggles",
+    "Inability to maintain savings"
+  ],
+
+  "influence_rules": {
+    "benefic_in_12th": "Supports spirituality, charity, foreign gains and moksha.",
+    "malefic_in_12th": "Causes losses, expenditures, weakness, and isolation.",
+    "12th_lord_strong": "Gives foreign success, spiritual insight, hidden strength.",
+    "12th_lord_weak": "Financial drains, sorrow, hidden obstacles, isolation."
+  },
+
+  "source": {
+    "text": "Brihat Parashara Hora Shastra",
+    "chapter": "Bhava Phala Adhyaya",
+    "verse_reference": "BPHS House 12 classical synthesis"
+  },
+
+  "metadata": {
+    "tags": [
+      "vyaya",
+      "moksha",
+      "loss",
+      "expenses",
+      "foreign",
+      "isolation",
+      "sleep",
+      "house_12",
+      "bphs",
+      "classical"
+    ],
+    "accuracy_classical": 100,
+    "language": ["sa", "iast", "en", "hi"]
+  }
+}

@@ -1,0 +1,191 @@
+[
+  {
+    "id": "bphs_ch3_surya_nature",
+    "source": "BPHS",
+    "chapter": "3",
+    "verse_start": 10,
+    "verse_end": 22,
+    "sanskrit": null,
+    "iast": "Sūrya",
+    "translation_en": "The Sun (Sūrya) is the soul of all. Of royal status is Sūrya. He is a male planet. Sūrya is Sattvic in nature.",
+    "translation_hi": null,
+    "commentary_en": "Sūrya governs the soul (Atma) of all beings. He holds royal status in the planetary cabinet. Fire (Agni) is the presiding deity. He belongs to the Kshatriya (royal) caste.",
+    "effects": "Sūrya represents authority, soul, vitality, and royal connections. He is strong during daytime, in the South direction, and during Uttarayan (northern course of the Sun).",
+    "do": [],
+    "avoid": [],
+    "tags": ["graha", "surya", "sun", "planetary_nature", "sattvic"],
+    "keywords": ["soul", "atma", "royal", "authority", "fire", "agni", "kshatriya"],
+    "notes": {
+      "need_source": false,
+      "warnings": ["Sanskrit verses not provided in source HTML"]
+    }
+  },
+  {
+    "id": "bphs_ch3_chandra_nature",
+    "source": "BPHS",
+    "chapter": "3",
+    "verse_start": 10,
+    "verse_end": 22,
+    "sanskrit": null,
+    "iast": "Candra",
+    "translation_en": "The Moon (Candra) is the mind. Of royal status is Candra. She is a female planet. Candra is Sattvic in nature.",
+    "translation_hi": null,
+    "commentary_en": "Candra governs the mind (Manas) of all beings. She holds royal status in the planetary cabinet along with Sūrya. Water (Varuna) is the presiding deity. She belongs to the Vaishya (commercial) caste.",
+    "effects": "Candra represents mind, emotions, mental disposition, and fluctuations. She is strong during nighttime, in the North direction, during bright half (Shukla Paksha), and during Uttarayan. Waning Moon is malefic, waxing Moon is benefic.",
+    "do": [],
+    "avoid": [],
+    "tags": ["graha", "chandra", "moon", "planetary_nature", "sattvic"],
+    "keywords": ["mind", "manas", "emotions", "mental_state", "water", "varuna", "vaishya"],
+    "notes": {
+      "need_source": false,
+      "warnings": ["Sanskrit verses not provided in source HTML"]
+    }
+  },
+  {
+    "id": "bphs_ch3_mangala_nature",
+    "source": "BPHS",
+    "chapter": "3",
+    "verse_start": 10,
+    "verse_end": 22,
+    "sanskrit": null,
+    "iast": "Maṅgala",
+    "translation_en": "Mars (Maṅgala) is one's strength. Maṅgala is the Army chief in the planetary cabinet. He is a male planet. Maṅgala is Tamasic in nature and is a natural malefic.",
+    "translation_hi": null,
+    "commentary_en": "Maṅgala governs physical strength, courage, and military prowess. Subrahmanya (Lord Shiva's son) is the presiding deity. He governs the fire element and bitter plants.",
+    "effects": "Maṅgala represents strength, courage, aggression, and warfare. He is strong during nighttime, in the South direction, and during dark half (Krishna Paksha). He causes anger and impulsiveness.",
+    "do": [],
+    "avoid": [],
+    "tags": ["graha", "mangala", "mars", "planetary_nature", "tamasic", "malefic"],
+    "keywords": ["strength", "courage", "army", "warfare", "subrahmanya", "fire_element", "aggression"],
+    "notes": {
+      "need_source": false,
+      "warnings": ["Sanskrit verses not provided in source HTML"]
+    }
+  },
+  {
+    "id": "bphs_ch3_budha_nature",
+    "source": "BPHS",
+    "chapter": "3",
+    "verse_start": 10,
+    "verse_end": 22,
+    "sanskrit": null,
+    "iast": "Budha",
+    "translation_en": "Mercury (Budha) is the speech-giver. Budha is the Prince-apparent (Yuvaraja) in the planetary cabinet. He is a neuter planet. Budha is Rajasic in nature and is a natural benefic, but becomes malefic if he joins a malefic.",
+    "translation_hi": null,
+    "commentary_en": "Budha governs speech, intelligence, communication, and learning. Maha Vishnu is the presiding deity. He belongs to the Vaishya (commercial) caste and governs the earth element.",
+    "effects": "Budha represents communication, intellect, wit, commerce, and adaptability. He is strong both during day and night, and in the East direction. He is a conditional benefic/malefic based on association.",
+    "do": [],
+    "avoid": [],
+    "tags": ["graha", "budha", "mercury", "planetary_nature", "rajasic", "conditional_benefic"],
+    "keywords": ["speech", "communication", "intellect", "commerce", "vishnu", "earth_element", "vaishya"],
+    "notes": {
+      "need_source": false,
+      "warnings": ["Sanskrit verses not provided in source HTML"]
+    }
+  },
+  {
+    "id": "bphs_ch3_guru_nature",
+    "source": "BPHS",
+    "chapter": "3",
+    "verse_start": 10,
+    "verse_end": 22,
+    "sanskrit": null,
+    "iast": "Guru",
+    "translation_en": "Jupiter (Guru) confers knowledge and happiness. Guru is a Minister in the planetary cabinet. He is a male planet. Guru is Sattvic in nature and is a natural benefic.",
+    "translation_hi": null,
+    "commentary_en": "Guru governs knowledge (Jnana), wisdom, teaching, and happiness. Indra is the presiding deity. He is a Brahmin by caste and governs the space (ether/akasha) element.",
+    "effects": "Guru represents knowledge, wisdom, dharma, teaching, spirituality, and prosperity. He is strong during daytime, in the East direction, during bright half (Shukla Paksha), and during Uttarayan.",
+    "do": [],
+    "avoid": [],
+    "tags": ["graha", "guru", "jupiter", "planetary_nature", "sattvic", "benefic"],
+    "keywords": ["knowledge", "jnana", "wisdom", "teacher", "happiness", "indra", "space_element", "brahmin"],
+    "notes": {
+      "need_source": false,
+      "warnings": ["Sanskrit verses not provided in source HTML"]
+    }
+  },
+  {
+    "id": "bphs_ch3_shukra_nature",
+    "source": "BPHS",
+    "chapter": "3",
+    "verse_start": 10,
+    "verse_end": 22,
+    "sanskrit": null,
+    "iast": "Śukra",
+    "translation_en": "Venus (Śukra) governs semen (potency). Śukra is a Minister in the planetary cabinet. She is a female planet. Śukra is Rajasic in nature and is a natural benefic.",
+    "translation_hi": null,
+    "commentary_en": "Śukra governs reproductive potency, luxury, beauty, arts, and material pleasures. Shachi Devi (consort of Lord Indra) is the presiding deity. She is a Brahmin by caste and governs the water element.",
+    "effects": "Śukra represents luxury, beauty, arts, sensual pleasures, relationships, and wealth. She is strong during nighttime, in the North direction, during bright half (Shukla Paksha), and during Dakshināyana.",
+    "do": [],
+    "avoid": [],
+    "tags": ["graha", "shukra", "venus", "planetary_nature", "rajasic", "benefic"],
+    "keywords": ["potency", "semen", "luxury", "beauty", "arts", "shachi_devi", "water_element", "brahmin"],
+    "notes": {
+      "need_source": false,
+      "warnings": ["Sanskrit verses not provided in source HTML"]
+    }
+  },
+  {
+    "id": "bphs_ch3_shani_nature",
+    "source": "BPHS",
+    "chapter": "3",
+    "verse_start": 10,
+    "verse_end": 22,
+    "sanskrit": null,
+    "iast": "Śani",
+    "translation_en": "Saturn (Śani) denotes grief. Śani is a servant in the planetary cabinet. He is a neuter planet. Śani is Tamasic in nature and is a natural malefic.",
+    "translation_hi": null,
+    "commentary_en": "Śani governs sorrow, delays, hardships, discipline, and labor. Brahma is the presiding deity. He belongs to the Sudra (laborer) caste and governs the air element.",
+    "effects": "Śani represents grief, delays, obstacles, discipline, old age, and detachment. He is strong during nighttime, in the West direction, and during dark half (Krishna Paksha) and Dakshināyana.",
+    "do": [],
+    "avoid": [],
+    "tags": ["graha", "shani", "saturn", "planetary_nature", "tamasic", "malefic"],
+    "keywords": ["grief", "sorrow", "delays", "obstacles", "discipline", "brahma", "air_element", "sudra"],
+    "notes": {
+      "need_source": false,
+      "warnings": ["Sanskrit verses not provided in source HTML"]
+    }
+  },
+  {
+    "id": "bphs_ch3_rahu_nature",
+    "source": "BPHS",
+    "chapter": "3",
+    "verse_start": 10,
+    "verse_end": 30,
+    "sanskrit": null,
+    "iast": "Rāhu",
+    "translation_en": "Rāhu (North Node) is part of the planetary army. He is a malefic. Rāhu has smoky appearance with a blue mix physique. He resides in forests and is horrible. He is windy in temperament and is intelligent.",
+    "translation_hi": null,
+    "commentary_en": "Rāhu is the ascending node of the Moon, representing illusion, foreign influences, and sudden events. He rules the outcaste and unconventional matters.",
+    "effects": "Rāhu represents illusions, obsessions, foreign elements, sudden changes, and unconventional behavior. He causes confusion and material desires.",
+    "do": [],
+    "avoid": [],
+    "tags": ["graha", "rahu", "north_node", "planetary_nature", "malefic", "shadow_planet"],
+    "keywords": ["illusion", "foreign", "outcaste", "obsession", "unconventional", "smoky", "forests"],
+    "notes": {
+      "need_source": false,
+      "warnings": ["Sanskrit verses not provided in source HTML", "Limited description in source"]
+    }
+  },
+  {
+    "id": "bphs_ch3_ketu_nature",
+    "source": "BPHS",
+    "chapter": "3",
+    "verse_start": 10,
+    "verse_end": 30,
+    "sanskrit": null,
+    "iast": "Ketu",
+    "translation_en": "Ketu (South Node) is part of the planetary army. He is a malefic. Ketu is akin to Rāhu in appearance and nature.",
+    "translation_hi": null,
+    "commentary_en": "Ketu is the descending node of the Moon, representing spirituality, detachment, and moksha. Source states Ketu is similar to Rāhu in characteristics.",
+    "effects": "Ketu represents spirituality, detachment, losses, separation, and mystical experiences. He causes confusion and directs toward liberation.",
+    "do": [],
+    "avoid": [],
+    "tags": ["graha", "ketu", "south_node", "planetary_nature", "malefic", "shadow_planet"],
+    "keywords": ["spirituality", "detachment", "moksha", "separation", "mystical"],
+    "notes": {
+      "need_source": false,
+      "warnings": ["Sanskrit verses not provided in source HTML", "Very limited description - stated as 'akin to Rahu'"]
+    }
+  }
+]

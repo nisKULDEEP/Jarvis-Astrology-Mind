@@ -1,0 +1,93 @@
+{
+  "id": "bphs_house_lord_9",
+  "house": 9,
+  "house_name": "Bhagya / Dharma Bhava (Fortune, Dharma, Father, Blessings)",
+  "type": "house_lord_result",
+
+  "sanskrit": "नवमेशः शुभभावस्थो दीर्घभाग्यप्रदो भवेत् ।\nपितृसौख्यं गुरुक्रपा ज्ञानं धर्मप्रवर्तनम् ॥\nपापस्थो वा पापयुतो दुःखभाग्योऽल्पसौख्यवान् ।\nपितृवियोगः क्लेशनाशो भवेत् पापदर्शने ॥",
+
+  "iast": "navameśaḥ śubha-bhāvastho dīrgha-bhāgyaprado bhavet,\npitṛ-saukhyaṃ guru-kṛpā jñānaṃ dharma-pravartanam.\npāpastho vā pāpa-yuto duḥkha-bhāgyo'lp-saukhyavān,\npitṛ-viyogaḥ kleśa-nāśo bhavet pāpa-darśane.",
+
+  "english": "If the lord of the 9th house occupies benefic houses or associates with benefic planets, the native becomes fortunate, prosperous, righteous, blessed by teachers, and inclined toward dharma. He receives support from father, elders, and divine grace. If afflicted or placed in malefic houses, it reduces fortune, causes obstacles in dharma, loss or separation from father, and struggles in education and higher pursuits. Its condition signifies bhagya (fortune), higher learning, virtue, blessings, and spiritual merit.",
+
+  "hindi": "यदि नवमेश शुभ भावों में हो या शुभ ग्रहों से युक्त/दृष्ट हो, तो अत्यधिक भाग्य, धर्मनिष्ठा, पिता तथा गुरु से सहयोग, उच्च शिक्षा, पुण्य और दैवीय कृपा प्राप्त होती है। यदि पापभाव में हो या पापग्रहों से पीड़ित हो, तो भाग्य में कमी, धर्म से विचलन, शिक्षा में बाधाएँ, पिता से कष्ट या वियोग, और जीवन में उतार-चढ़ाव आते हैं। यह धर्म, भाग्य, गुरु-कृपा, और उच्च ज्ञान का सूचक है।",
+
+  "classical_principles": {
+    "strong_positions": [
+      "Own sign",
+      "Exaltation",
+      "Trikona (5th, 9th) — extremely auspicious",
+      "Kendra (1,4,7,10) — growth of fortune",
+      "Association with Jupiter, Venus, Mercury",
+      "9th lord in 11th — prosperity, desires fulfilled"
+    ],
+    "weak_positions": [
+      "Debilitation",
+      "6th or 8th — struggles in dharma, father issues",
+      "12th — loss of fortune, spiritual detachment",
+      "Affliction by Saturn, Rahu, Ketu",
+      "Conjunction with 6th, 8th, 12th lords"
+    ]
+  },
+
+  "positive_effects": [
+    "Strong fortune and luck",
+    "Support from father and elders",
+    "Favored by teachers and mentors",
+    "Inclination to dharma, charity, truth",
+    "Success in higher studies",
+    "Pilgrimages and spiritual upliftment",
+    "Overall righteousness and good character",
+    "Material prosperity through virtuous actions"
+  ],
+
+  "negative_effects": [
+    "Obstacles in education",
+    "Lack of fortune or delayed luck",
+    "Conflicts or separation from father",
+    "Reduced dharmic inclination",
+    "Struggles with teachers/elders",
+    "Unethical tendencies if severely afflicted",
+    "Fall from status or loss of reputation"
+  ],
+
+  "special_rules": [
+    "9th lord in Lagna → naturally fortunate, virtuous, spiritual.",
+    "9th lord in 2nd → prosperous family, wealth from father.",
+    "9th lord in 5th → rajayoga; strong intelligence and dharma.",
+    "9th lord in 7th → auspicious spouse; fortune through marriage.",
+    "9th lord in 10th → Dharma-Karma Adhipati Yoga; fame, leadership.",
+    "Afflicted 9th lord → pitru-dosha, loss of fortune.",
+    "With Jupiter → immense dharma, wisdom, grace.",
+    "With Sun (if Sun functional benefic) → honor and father’s support."
+  ],
+
+  "recommended_remedies": [
+    "Worship Lord Vishnu or Surya",
+    "Recite Aditya Hridayam or Vishnu Sahasranama",
+    "Serve father, elders, teachers",
+    "Donate ghee, yellow clothes, books",
+    "Perform pilgrimage or offer water to Sun daily"
+  ],
+
+  "source": {
+    "text": "Brihat Parashara Hora Shastra",
+    "chapter": "House Lord Effects — Navama Bhava",
+    "verse_reference": "BPHS: Ninth Lord Results"
+  },
+
+  "metadata": {
+    "tags": [
+      "bphs",
+      "house_lords",
+      "fortune",
+      "dharma",
+      "father",
+      "blessings",
+      "guru",
+      "bhagya",
+      "education"
+    ],
+    "language": ["sa", "iast", "en", "hi"]
+  }
+}

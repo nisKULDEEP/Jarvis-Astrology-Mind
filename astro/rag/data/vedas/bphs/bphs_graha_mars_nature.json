@@ -1,0 +1,120 @@
+{
+  "id": "bphs_graha_mars_nature",
+  "graha": "Mars",
+  "graha_sanskrit": "मङ्गल / कुज / भूमिपुत्र",
+  "type": "graha_nature",
+
+  "sanskrit": "क्रूरो मङ्गल उष्णश्च तामसं भूरितेजसम्।\nशक्तिसाहससम्पन्नो रक्तवर्णो धनेश्वरः॥",
+  "iast": "krūro maṅgala uṣṇaś ca tāmasaṃ bhūritejasam.\nśakti-sāhasa-sampanno raktavarṇo dhaneśvaraḥ॥",
+
+  "english": "Mars is cruel, fiery, tamasic, and full of tremendous energy. He grants strength, courage, aggression, discipline, technical skills, and warrior-like qualities. He represents blood, land, fire, logic, weapons, brothers, and competitive drive.",
+  "hindi": "मंगल क्रूर, उष्ण, तामसिक और अत्यधिक तेजस्वी ग्रह है। यह शक्ति, साहस, पराक्रम, अनुशासन, तकनीकी कौशल, भूमि, रक्त, अग्नि और संघर्ष का कारक है।",
+
+  "core_qualities": {
+    "guna": "Tamas (तामस)",
+    "caste": "Kshatriya",
+    "direction": "South",
+    "temperament": "Fiery / Aggressive",
+    "element": "Fire",
+    "nature": ["Strength", "Courage", "Aggression", "Discipline", "Competition", "Brothers", "Land"]
+  },
+
+  "significations_classical": [
+    "Courage, confidence, boldness",
+    "Energy, stamina, physical strength",
+    "Land, real estate, buildings",
+    "Brothers and siblings",
+    "Weapons, fire, engineering",
+    "Logic, technical fields",
+    "Surgery, military, police",
+    "Competition and leadership"
+  ],
+
+  "positive_manifestations": [
+    "Strong willpower and determination",
+    "Leadership, dominance, command",
+    "Technical excellence and engineering skills",
+    "Physical vitality and discipline",
+    "Courage to take action",
+    "Ability to protect others"
+  ],
+
+  "negative_manifestations": [
+    "Anger, aggression, impatience",
+    "Conflicts with siblings",
+    "Accidents, injuries, burns",
+    "Impulsive actions and fights",
+    "Blood disorders",
+    "Harsh speech and ego conflicts"
+  ],
+
+  "benefic_conditions": [
+    "When exalted (Capricorn 28°)",
+    "In own signs (Aries, Scorpio)",
+    "In kendra or trikona",
+    "Conjoined with benefics",
+    "When strong in Shadbala"
+  ],
+
+  "malefic_conditions": [
+    "When debilitated (Cancer 28°)",
+    "In 7th or 8th house causing Kuja Dosha",
+    "Afflicted by Saturn/Rahu/Ketu",
+    "When weak in Shadbala",
+    "When combust"
+  ],
+
+  "physiological_classical": {
+    "governs": [
+      "Blood",
+      "Bone marrow",
+      "Muscles",
+      "Head and forehead",
+      "Male reproductive system"
+    ],
+    "diseases_when_afflicted": [
+      "Blood impurities",
+      "Accidents/injuries",
+      "Burns and inflammations",
+      "High fever",
+      "Ulcers and infections"
+    ]
+  },
+
+  "day_strength": "Strong on Tuesday",
+  "metal_gemstone": {
+    "metal": "Copper",
+    "gemstone": "Red Coral (Moonga)",
+    "gemstone_note": "Only when Mars is benefic and weak; avoid when Mars is malefic."
+  },
+
+  "remedial_measures_classical": [
+    "Mantra: ॐ क्रां क्रीं क्रौं सः भौमाय नमः",
+    "Charity of red lentils, red cloth",
+    "Service to younger siblings",
+    "Offering water to Lord Hanuman",
+    "Fasting on Tuesdays",
+    "Avoid anger & impulsiveness"
+  ],
+
+  "source": {
+    "text": "Brihat Parashara Hora Shastra",
+    "chapter": "Graha Swabhava Adhyaya",
+    "verse_reference": "BPHS Graha Nature — Mars"
+  },
+
+  "metadata": {
+    "tags": [
+      "mars",
+      "mangal",
+      "kuja",
+      "fire",
+      "warrior",
+      "strength",
+      "engineering",
+      "bphs"
+    ],
+    "accuracy_classical": 100,
+    "language": ["sa", "iast", "en", "hi"]
+  }
+}

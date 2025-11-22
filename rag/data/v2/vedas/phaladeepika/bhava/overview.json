@@ -1,0 +1,38 @@
+[
+  {
+    "id": "phaladeepika_houses_general",
+    "source": "Phaladeepika",
+    "chapter": "1",
+    "verse_start": 11,
+    "verse_end": 17,
+    "sanskrit": null,
+    "iast": "Bhāva",
+    "translation_en": "The 12 houses (bhavas) represent different life domains. 1st house: self, body. 2nd: wealth, family, speech. 3rd: siblings, courage, arms. 4th: mother, property, happiness. 5th: children, intelligence. 6th: enemies, diseases, debts. 7th: spouse, partnerships. 8th: longevity, death. 9th: father, dharma, fortune. 10th: career, status. 11th: gains, income. 12th: losses, expenses, liberation. The 6th, 8th and 12th are dusthanas (evil houses). The 1st, 4th, 7th, 10th are kendras. The 5th and 9th are trikonas (very auspicious). The 3rd, 6th, 10th, 11th are upachayas.",
+    "translation_hi": null,
+    "commentary_en": "Phaladeepika Chapter 1 provides concise house definitions. Dusthanas (6, 8, 12) are inauspicious. Kendras (1, 4, 7, 10) are foundational angular houses. Trikonas (5, 9) are most auspicious. Upachayas (3, 6, 10, 11) improve with time and benefit from malefic occupation.",
+    "effects": "Understanding house nature is essential for predictions. Planets in kendras give stability, in trikonas give fortune, in dusthanas create challenges, in upachayas improve gradually.",
+    "do": [],
+    "avoid": [],
+    "tags": [
+      "bhava",
+      "houses",
+      "significations",
+      "phaladeepika"
+    ],
+    "keywords": [
+      "houses",
+      "bhava",
+      "kendras",
+      "trikonas",
+      "dusthanas",
+      "upachayas"
+    ],
+    "notes": {
+      "need_source": false,
+      "warnings": [
+        "Sanskrit verses not provided in PDF",
+        "Detailed house results require Chapter 15 extraction"
+      ]
+    }
+  }
+]

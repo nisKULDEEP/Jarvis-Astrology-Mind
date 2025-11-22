@@ -1,0 +1,275 @@
+[
+  {
+    "id": "bphs_ch11_bhava_general",
+    "source": "BPHS",
+    "chapter": "11",
+    "verse_start": null,
+    "verse_end": null,
+    "sanskrit": null,
+    "iast": "Bhāva",
+    "translation_en": "The Bhavas (houses) represent different areas of life. There are 12 Bhavas starting from Lagna (1st house - Tanu Bhava). The strength of a Bhava, its lord, and planets occupying it determine results in that life area.",
+    "translation_hi": null,
+    "commentary_en": "BPHS Chapters 11-24 detail the significations and effects of all 12 houses. Each chapter focuses on one house, describing its significations, favorable/unfavorable yogas, and timing of results. House lords in various positions modify results significantly.",
+    "effects": "Houses represent life domains: 1st (self/body), 2nd (wealth/family), 3rd (siblings/courage), 4th (mother/property), 5th (children/intelligence), 6th (enemies/diseases), 7th (spouse/partnerships), 8th (longevity/transformation), 9th (father/dharma), 10th (career/status), 11th (gains/aspirations), 12th (losses/liberation).",
+    "do": [],
+    "avoid": [],
+    "tags": ["bhava", "houses", "significations", "life_areas"],
+    "keywords": ["bhava", "houses", "life_domains", "significations"],
+    "notes": {
+      "need_source": false,
+      "warnings": ["General overview - detailed significations in subsequent entries"]
+    }
+  },
+  {
+    "id": "bphs_ch12_tanu_bhava",
+    "source": "BPHS",
+    "chapter": "12",
+    "verse_start": null,
+    "verse_end": null,
+    "sanskrit": null,
+    "iast": "Tanu Bhāva",
+    "translation_en": "1st House (Tanu/Lagna Bhava) signifies: physical body, self, appearance, personality, health, vitality, longevity, general life path, and overall fortune.",
+    "translation_hi": null,
+    "commentary_en": "The Ascendant is the most important house representing the native's entire existence. Strong Lagna and Lagna lord indicate good health, vitality, personality strength, and overall success. Benefics in Lagna enhance all positive qualities, while malefics can cause health issues and obstacles.",
+    "effects": "Strong 1st house gives robust health, attractive personality, self-confidence, longevity, and success. Weak or afflicted 1st house causes health problems, weak constitution, personality issues, and life struggles.",
+    "do": ["Strengthen Lagna lord", "Maintain good health", "Develop strong personality"],
+    "avoid": ["Neglecting physical health", "Weak self-image"],
+    "tags": ["bhava", "lagna", "first_house", "tanu", "self", "body"],
+    "keywords": ["lagna", "first_house", "self", "body", "health", "personality", "appearance"],
+    "notes": {
+      "need_source": false,
+      "warnings": []
+    }
+  },
+  {
+    "id": "bphs_ch13_dhana_bhava",
+    "source": "BPHS",
+    "chapter": "13",
+    "verse_start": null,
+    "verse_end": null,
+    "sanskrit": null,
+    "iast": "Dhana Bhāva",
+    "translation_en": "2nd House (Dhana Bhava) signifies: wealth, accumulated assets, family lineage, speech, food, face, right eye, early childhood, values, and material security.",
+    "translation_hi": null,
+    "commentary_en": "The 2nd house represents material resources and family heritage. Strong 2nd house and lord indicate wealth accumulation, eloquent speech, happy family life, and good food. Jupiter and Venus benefic the 2nd house for wealth. Malefics can cause wealth loss and harsh speech.",
+    "effects": "Strong 2nd house brings wealth, family happiness, pleasant speech sweet food, and financial security. Weak or afflicted 2nd causes poverty, family troubles, harsh speech, and eye problems.",
+    "do": ["Save and accumulate wealth", "Cultivate sweet speech", "Honor family traditions"],
+    "avoid": ["Wasteful spending", "Harsh speech", "Neglecting family"],
+    "tags": ["bhava", "dhana", "second_house", "wealth", "family", "speech"],
+    "keywords": ["second_house", "wealth", "family", "speech", "food", "accumulation", "values"],
+    "notes": {
+      "need_source": false,
+      "warnings": []
+    }
+  },
+  {
+    "id": "bphs_ch14_sahaja_bhava",
+    "source": "BPHS",
+    "chapter": "14",
+    "verse_start": null,
+    "verse_end": null,
+    "sanskrit": null,
+    "iast": "Sahaja Bhāva",
+    "translation_en": "3rd House (Sahaja Bhava) signifies: siblings (especially younger), courage, valor, short journeys, neighbors, communication, skills, hands, ears, mental firmness, and self-effort.",
+    "translation_hi": null,
+    "commentary_en": "The 3rd house represents self-effort, courage, and relationships with siblings. Strong 3rd house gives courage, good relations with siblings, communication skills, and success through personal efforts. Mars is the karaka for 3rd house matters.",
+    "effects": "Strong 3rd house brings courage, successful siblings, communication skills, artistic talents, and rewards for self-effort. Weak or afflicted 3rd causes cowardice, sibling conflicts, and failed initiatives.",
+    "do": ["Develop courage", "Strengthen sibling bonds", "Pursue skills and arts"],
+    "avoid": ["Cowardice", "Sibling rivalry", "Laziness"],
+    "tags": ["bhava", "sahaja", "third_house", "siblings", "courage", "communication"],
+    "keywords": ["third_house", "siblings", "courage", "communication", "skills", "self_effort", "valor"],
+    "notes": {
+      "need_source": false,
+      "warnings": []
+    }
+  },
+  {
+    "id": "bphs_ch15_bandhu_bhava",
+    "source": "BPHS",
+    "chapter": "15",
+    "verse_start": null,
+    "verse_end": null,
+    "sanskrit": null,
+    "iast": "Bandhu Bhāva",
+    "translation_en": "4th House (Bandhu/Sukha Bhava) signifies: mother, homeland, property, vehicles, houses, land, happiness, education, heart, chest, and general comforts.",
+    "translation_hi": null,
+    "commentary_en": "The 4th house represents domestic happiness and material comforts. Strong 4th house indicates long-living happy mother, property ownership, vehicles, academic education, and emotional contentment. Moon is the karaka for mother and 4th house matters.",
+    "effects": "Strong 4th house brings mother's happiness and longevity, property, vehicles, education, emotional peace, and domestic comforts. Weak or afflicted 4th causes mother's suffering, property loss, vehicle accidents, and emotional distress.",
+    "do": ["Care for mother", "Acquire property", "Pursue education", "Create domestic harmony"],
+    "avoid": ["Neglecting mother", "Selling ancestral property", "Domestic conflicts"],
+    "tags": ["bhava", "bandhu", "fourth_house", "mother", "property", "vehicles"],
+    "keywords": ["fourth_house", "mother", "property", "vehicles", "education", "happiness", "comfort"],
+    "notes": {
+      "need_source": false,
+      "warnings": []
+    }
+  },
+  {
+    "id": "bphs_ch16_putra_bhava",
+    "source": "BPHS",
+    "chapter": "16",
+    "verse_start": null,
+    "verse_end": null,
+    "sanskrit": null,
+    "iast": "Putra Bhāva",
+    "translation_en": "5th House (Putra Bhava) signifies: children (especially sons), intelligence, creativity, romance, speculation, past life merits (purva punya), disciples, stomach, and spiritual practices (mantras).",
+    "translation_hi": null,
+    "commentary_en": "The 5th house represents progeny and intelligence. Strong 5th house grants children, intellectual capacity, creative talents, romance, speculative gains, and spiritual wisdom. Jupiter is the primary karaka for children. Afflictions cause childlessness or children's suffering.",
+    "effects": "Strong 5th house brings intelligent children, creative abilities, romantic happiness, speculative success, and spiritual knowledge. Weak or afflicted 5th causes childlessness, low intelligence, failed romances, and speculative losses.",
+    "do": ["Pray for children", "Develop intellect", "Practice spirituality", "Express creativity"],
+    "avoid": ["Excessive speculation", "Neglecting children", "Intellectual arrogance"],
+    "tags": ["bhava", "putra", "fifth_house", "children", "intelligence", "creativity"],
+    "keywords": ["fifth_house", "children", "intelligence", "creativity", "romance", "speculation", "purva_punya"],
+    "notes": {
+      "need_source": false,
+      "warnings": []
+    }
+  },
+  {
+    "id": "bphs_ch17_ari_bhava",
+    "source": "BPHS",
+    "chapter": "17",
+    "verse_start": null,
+    "verse_end": null,
+    "sanskrit": null,
+    "iast": "Ari Bhāva",
+    "translation_en": "6th House (Ari/Shatru Bhava) signifies: enemies, diseases, debts, obstacles, litigation, servants/employees, maternal uncle, injuries, accidents, and service.",
+    "translation_hi": null,
+    "commentary_en": "The 6th house is a dusthana (inauspicious house) representing obstacles and adversaries. Paradoxically, a strong 6th house helps overcome enemies, diseases, and debts. Malefics in 6th can give victory over enemies (upachaya effect). 6th house lord in dusthana is favorable.",
+    "effects": "Strong 6th house brings victory over enemies, disease recovery, debt repayment, good servants, and service success. Weak or afflicted 6th causes chronic diseases, debts, litigation, and enemy troubles.",
+    "do": ["Overcome debts", "Maintain health", "Serve others"],
+    "avoid": ["Creating enemies", "Neglecting diseases", "Excessive loans"],
+    "tags": ["bhava", "ari", "sixth_house", "enemies", "diseases", "debts"],
+    "keywords": ["sixth_house", "enemies", "diseases", "debts", "obstacles", "servants", "litigation"],
+    "notes": {
+      "need_source": false,
+      "warnings": ["Dusthana house - strength has paradoxical effects"]
+    }
+  },
+  {
+    "id": "bphs_ch18_yuvati_bhava",
+    "source": "BPHS",
+    "chapter": "18",
+    "verse_start": null,
+    "verse_end": null,
+    "sanskrit": null,
+    "iast": "Yuvati Bhāva",
+    "translation_en": "7th House (Yuvati/Kalatra Bhava) signifies: spouse, marriage, partnerships, business associates, public relations, sexuality, long journeys (opposite of 1st), and death (maraka).",
+    "translation_hi": null,
+    "commentary_en": "The 7th house represents marriage and partnerships. Strong 7th house indicates good spouse, happy marriage, successful partnerships, and public fame. Venus is the karaka for spouse (for males). Malefics in 7th can cause marital discord. 7th lord is a maraka (death-inflicting) lord.",
+    "effects": "Strong 7th house brings attractive spouse, happy marriage, successful partnerships, and social recognition. Weak or afflicted 7th causes marital problems, separation, partnership failures, and health issues to spouse.",
+    "do": ["Choose spouse carefully", "Nurture marriage", "Build win-win partnerships"],
+    "avoid": ["Marital conflicts", "Unfair partnerships", "Excessive sexuality"],
+    "tags": ["bhava", "yuvati", "seventh_house", "spouse", "marriage", "partnerships"],
+    "keywords": ["seventh_house", "spouse", "marriage", "partnerships", "relationships", "public", "maraka"],
+    "notes": {
+      "need_source": false,
+      "warnings": ["7th lord is maraka - can cause health issues or death"]
+    }
+  },
+  {
+    "id": "bphs_ch19_randhra_bhava",
+    "source": "BPHS",
+    "chapter": "19",
+    "verse_start": null,
+    "verse_end": null,
+    "sanskrit": null,
+    "iast": "Randhra Bhāva",
+    "translation_en": "8th House (Randhra Bhava) signifies: longevity, death, transformation, occult sciences, sudden events, inheritance, legacies, accidents, chronic diseases, hidden matters, and sexuality.",
+    "translation_hi": null,
+    "commentary_en": "The 8th house is the most malefic dusthana representing death and transformation. However, it also indicates longevity, occult knowledge, and unearned wealth (inheritance). Saturn is the karaka for longevity. Benefics in 8th are generally unfavorable except for longevity. 8th lord is  a strong maraka.",
+    "effects": "Strong 8th house can give longevity, occult powers, inheritance, and research abilities, but also sudden upheavals. Weak or afflicted 8th causes short life, chronic diseases, accidents, and financial losses.",
+    "do": ["Study occult/mystical subjects", "Prepare for transformations", "Research deeply"],
+    "avoid": ["Risky activities", "Ignoring health warnings", "Excessive sexuality"],
+    "tags": ["bhava", "randhra", "eighth_house", "longevity", "death", "occult"],
+    "keywords": ["eighth_house", "longevity", "death", "transformation", "occult", "inheritance", "accidents"],
+    "notes": {
+      "need_source": false,
+      "warnings": ["Most malefic dusthana - 8th lord is strongest maraka"]
+    }
+  },
+  {
+    "id": "bphs_ch20_dharma_bhava",
+    "source": "BPHS",
+    "chapter": "20",
+    "verse_start": null,
+    "verse_end": null,
+    "sanskrit": null,
+    "iast": "Dharma Bhāva",
+    "translation_en": "9th House (Dharma/Bhagya Bhava) signifies: father, guru/teachers, religion, dharma, long pilgrimages, higher knowledge, fortune, past life merits, grandchildren, thighs, and dharmic practices.",
+    "translation_hi": null,
+    "commentary_en": "The 9th house is the most auspicious trine (trikona) representing dharma and fortune. Strong 9th house indicates fortunate father, spiritual inclinations, higher learning, pilgrimages, and general good luck. Jupiter and Sun are karakas for 9th house matters. 9th lord is extremely benefic.",
+    "effects": "Strong 9th house brings father's happiness, spiritual wisdom, foreign travels, higher education, good fortune, and dharmic life. Weak or afflicted 9th causes father's suffering, lack of faith, misfortune, and unethical behavior.",
+    "do": ["Honor father and guru", "Practice dharma", "Pursue higher knowledge", "Go on pilgrimages"],
+    "avoid": ["Adharmic actions", "Disrespecting elders", "Materialistic obsession"],
+    "tags": ["bhava", "dharma", "ninth_house", "father", "religion", "fortune"],
+    "keywords": ["ninth_house", "father", "guru", "dharma", "fortune", "pilgrimage", "higher_knowledge"],
+    "notes": {
+      "need_source": false,
+      "warnings": []
+    }
+  },
+  {
+    "id": "bphs_ch21_karma_bhava",
+    "source": "BPHS",
+    "chapter": "21",
+    "verse_start": null,
+    "verse_end": null,
+    "sanskrit": null,
+    "iast": "Karma Bhāva",
+    "translation_en": "10th House (Karma Bhava) signifies: profession, career, livelihood, status, fame, authority, government position, knees, and actions in society.",
+    "translation_hi": null,
+    "commentary_en": "The 10th house represents career and social status. It is the most powerful kendra and determines professional success, fame, and authority. Strong 10th house gives high positions, government roles, fame, and professional success. Sun and Mercury are karakas. Jupiter in 10th is highly auspicious.",
+    "effects": "Strong 10th house brings successful career, high status, fame, government positions, and professional recognition. Weak or afflicted 10th causes career failures, loss of reputation, and unemployment.",
+    "do": ["Pursue career excellence", "Build reputation", "Serve society"],
+    "avoid": ["Career neglect", "Unethical practices", "Damaging reputation"],
+    "tags": ["bhava", "karma", "tenth_house", "career", "status", "profession"],
+    "keywords": ["tenth_house", "career", "profession", "status", "fame", "authority", "government"],
+    "notes": {
+      "need_source": false,
+      "warnings": []
+    }
+  },
+  {
+    "id": "bphs_ch22_labha_bhava",
+    "source": "BPHS",
+    "chapter": "22",
+    "verse_start": null,
+    "verse_end": null,
+    "sanskrit": null,
+    "iast": "Lābha Bhāva",
+    "translation_en": "11th House (Labha Bhava) signifies: gains, income, fulfillment of desires, elder siblings, friends, large organizations, left ear, ankles, and aspirations.",
+    "translation_hi": null,
+    "commentary_en": "The 11th house represents gains and fulfillment of desires. It is an upachaya (growing) house where malefics do well. Strong 11th house indicates wealth accumulation, desire fulfillment, influential friends, and successful elder siblings. Multiple sources of income are indicated.",
+    "effects": "Strong 11th house brings wealth, fulfilled desires, helpful friends, successful elder siblings, and multiple income sources. Weak or afflicted 11th causes financial struggles, unfulfilled dreams, and friend troubles.",
+    "do": ["Cultivate friendships", "Build income sources", "Support elder siblings"],
+    "avoid": ["Excessive desires", "Neglecting friends", "Single income dependency"],
+    "tags": ["bhava", "labha", "eleventh_house", "gains", "income", "desires"],
+    "keywords": ["eleventh_house", "gains", "income", "desires", "friends", "elder_siblings", "wealth"],
+    "notes": {
+      "need_source": false,
+      "warnings": []
+    }
+  },
+  {
+    "id": "bphs_ch23_vyaya_bhava",
+    "source": "BPHS",
+    "chapter": "23",
+    "verse_start": null,
+    "verse_end": null,
+    "sanskrit": null,
+    "iast": "Vyaya Bhāva",
+    "translation_en": "12th House (Vyaya Bhava) signifies: losses, expenses, foreign lands, isolation, spirituality, liberation (moksha), sleep, bedpleasures, feet, left eye, and charitable giving.",
+    "translation_hi": null,
+    "commentary_en": "The 12th house is a dusthana representing loss and expenditure, but also spiritual liberation. Strong benefics in 12th can indicate foreign settlement, spiritual attainment, and charitable nature. Malefics in 12th reduce losses. 12th house also represents bedpleasures and sexuality. 12th lord is a maraka.",
+    "effects": "Strong 12th house can bring foreign settlement, spiritual wisdom, moksha, and charitable inclinations, but also expenses. Weak or afflicted 12th causes excessive losses, isolation, imprisonment, and sleep disorders.",
+    "do": ["Practice charity", "Pursue spirituality", "Plan for expenses"],
+    "avoid": ["Wasteful spending", "Excessive isolation", "Imprisonment risk"],
+    "tags": ["bhava", "vyaya", "twelfth_house", "losses", "expenses", "moksha"],
+    "keywords": ["twelfth_house", "losses", "expenses", "foreign", "spirituality", "moksha", "isolation"],
+    "notes": {
+      "need_source": false,
+      "warnings": ["Dusthana house - 12th lord is maraka"]
+    }
+  }
+]

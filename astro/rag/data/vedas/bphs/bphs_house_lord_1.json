@@ -1,0 +1,81 @@
+{
+  "id": "bphs_house_lord_1",
+  "house": 1,
+  "house_name": "Lagna / Ascendant",
+  "type": "house_lord_result",
+
+  "sanskrit": "लग्नेशो यदि केन्द्रे वा त्रिकोणे वा स्थितो भवेत्।\nधनधान्यसमृद्धिश्च दीर्घायुर्भवति ध्रुवम्॥\nदुष्यस्थो यदि लग्नेशः पापदृष्टोऽथवा भवेत्।\nक्षीणबलो दुःखयुक्तो रोगी जीवति दीनवत्॥",
+  "iast": "lagneśo yadi kendre vā trikoṇe vā sthito bhavet,\ndhana-dhānya-samṛddhiś ca dīrghāyur bhavati dhruvam.\nduṣyastho yadi lagneśaḥ pāpa-dṛṣṭo'thavā bhavet,\nkṣīṇa-balo duḥkha-yukto rogī jīvati dīnavat.",
+
+  "english": "If the Lagna lord is placed in a Kendra or Trikona, the native becomes prosperous in wealth and resources, enjoys good vitality, and lives a long life. But if the Lagna lord occupies a dusthana (6th, 8th, 12th) or is aspected by malefics, the native becomes weak, troubled, diseased, and lives with difficulties.",
+  "hindi": "यदि लग्नेश केंद्र या त्रिकोण में स्थित हो, तो जातक धन-धान्य से सम्पन्न, बलवान और दीर्घायु होता है। परन्तु यदि लग्नेश दुष्य भावों (6, 8, 12) में हो या पाप ग्रहों की दृष्टि से पीड़ित हो, तो जातक कमजोर, दुखी, रोगी और कष्टपूर्ण जीवन जीता है।",
+
+  "classical_principles": {
+    "strong_positions": [
+      "Kendra (1, 4, 7, 10)",
+      "Trikona (1, 5, 9)",
+      "Own sign",
+      "Exaltation sign"
+    ],
+    "weak_positions": [
+      "6th house",
+      "8th house",
+      "12th house",
+      "Enemy signs",
+      "Debilitation"
+    ]
+  },
+
+  "positive_effects": [
+    "Strong health and vitality",
+    "Long life (Ayushya)",
+    "Wealth and grain prosperity",
+    "Good reputation",
+    "Strong personality",
+    "Independent nature",
+    "Self-confidence and willpower"
+  ],
+
+  "negative_effects": [
+    "Poor health or low immunity",
+    "Chronic diseases",
+    "Weak constitution",
+    "Anxiety or fear",
+    "Financial instability",
+    "Lack of confidence",
+    "Troubles from enemies or debts"
+  ],
+
+  "special_rules": [
+    "If Lagna lord conjoins benefics → exceptionally good fortune.",
+    "If Lagna lord is vargottama → native rises high in life.",
+    "If malefics afflict Lagna lord → diseases + instability.",
+    "If Lagna lord is in 8th with benefic aspect → medium results."
+  ],
+
+  "recommended_remedies": [
+    "Strengthening the Lagna lord through mantra",
+    "Wearing gemstone of Lagna lord (only if chart permits)",
+    "Worship related to Lagna lord’s deity",
+    "Fasting or charity on weekday of Lagna lord"
+  ],
+
+  "source": {
+    "text": "Brihat Parashara Hora Shastra",
+    "chapter": "Bhava Adhyaya — House Lords",
+    "verse_reference": "BPHS House Lord Results — Lagna Lord"
+  },
+
+  "metadata": {
+    "tags": [
+      "bphs",
+      "house_lords",
+      "lagna",
+      "ascendant",
+      "self",
+      "health",
+      "longevity"
+    ],
+    "language": ["sa", "iast", "en", "hi"]
+  }
+}

@@ -1,0 +1,236 @@
+[
+  {
+    "id": "bphs_graha_sun",
+    "source": {
+      "text": "Brihat Parashara Hora Shastra (BPHS)",
+      "chapter": null,
+      "verse": null,
+      "commentator": null
+    },
+    "sanskrit": "रवि: तेजस्वी राजस प्रवर्तनकर्ता आत्मा-कारकः।",
+    "iast": "raviḥ tejasvī rājasa pravartanakartā ātmā-kārakaḥ.",
+    "english": "Sun: luminous, royal, activator; karaka for soul, authority and public status.",
+    "hindi": "सूर्य — तेजस्वी, राजसी प्रवृत्ति; आत्मा और अधिकार का कारक।",
+    "metadata": {
+      "category": "graha",
+      "subtype": "core",
+      "tags": ["sun", "ravi", "authority", "self", "status", "raja"],
+      "accuracy_classical": 95
+    },
+    "effects": [
+      "Represents soul (ātman), authority, father, leadership, public reputation.",
+      "Strengthening Sun brings visibility, vitality, leadership opportunities and clarity of purpose.",
+      "Weak/afflicted Sun may cause ego conflicts, health issues (vitality), disputes with seniors or authority figures.",
+      "Sun in a benefic position supports government favors, promotions, and formal recognition."
+    ],
+    "notes": "Use as primary karaka for self-expression, leadership and official roles. For precise remedies and verse references, attach BPHS chapter/verse from your preferred edition."
+  },
+  {
+    "id": "bphs_graha_moon",
+    "source": {
+      "text": "Brihat Parashara Hora Shastra (BPHS)",
+      "chapter": null,
+      "verse": null,
+      "commentator": null
+    },
+    "sanskrit": "चन्द्रः मनसो द्वारं सौम्यः मातृकारकः पोषण-प्रदः।",
+    "iast": "candraḥ manaso dvāraṃ saumyāḥ mātṛ-kārakaḥ poṣaṇa-pradaḥ.",
+    "english": "Moon: doorway of the mind; gentle, maternal, provider of nourishment and receptivity.",
+    "hindi": "चन्द्र — मन का द्वार, सौम्य, मातृ-कारक; पोषण और संवेदना का प्रदाता।",
+    "metadata": {
+      "category": "graha",
+      "subtype": "core",
+      "tags": ["moon", "candra", "mind", "emotion", "mother", "nourishment"],
+      "accuracy_classical": 95
+    },
+    "effects": [
+      "Rules émotions, mental mood, comfort, nourishment, mother and domestic environment.",
+      "Strong Moon yields emotional balance, intuition, family warmth and popularity.",
+      "Afflicted Moon yields mood swings, worry, sleep disturbances, or sensitivity.",
+      "Moon with benefic aspects supports household harmony and maternal support."
+    ],
+    "notes": "Primary indicator for mind and emotional receptivity. Use for timing of activities that require nurturing, domestic matters, and emotional readiness."
+  },
+  {
+    "id": "bphs_graha_mars",
+    "source": {
+      "text": "Brihat Parashara Hora Shastra (BPHS)",
+      "chapter": null,
+      "verse": null,
+      "commentator": null
+    },
+    "sanskrit": "मंगलः शक्तिशालिः क्रूर-शक्तिः पराक्रमी कार्यकर्ता।",
+    "iast": "maṅgalaḥ śaktiśāliḥ krūra-śaktiḥ parākramī kāryakartā.",
+    "english": "Mars: forceful, energetic, aggressive; karaka for courage, action, warfare and physical energy.",
+    "hindi": "मंगल — बलवान, उग्र-शक्ति; युद्ध, साहस, क्रिया और शारीरिक ऊर्जा का संकेत।",
+    "metadata": {
+      "category": "graha",
+      "subtype": "core",
+      "tags": ["mars", "maṅgala", "energy", "aggression", "action", "courage"],
+      "accuracy_classical": 95
+    },
+    "effects": [
+      "Represents energy, courage, physical activity, conflicts, surgery, and assertiveness.",
+      "Strong Mars brings initiative, competitive success, and ability to overcome obstacles.",
+      "Afflicted Mars can cause anger, accidents, inflammation, conflicts or impulsive behavior.",
+      "Mars in warlike houses (1,4,7,10) often shows prominent action and possible confrontation depending on aspects."
+    ],
+    "notes": "Use for health matters involving inflammation, for timing of physical and decisive actions, and to assess potential conflict."
+  },
+  {
+    "id": "bphs_graha_mercury",
+    "source": {
+      "text": "Brihat Parashara Hora Shastra (BPHS)",
+      "chapter": null,
+      "verse": null,
+      "commentator": null
+    },
+    "sanskrit": "बुधः बुद्धिदाता वाग्भ्यां कौशलम् ज्ञान-संप्रेषकः।",
+    "iast": "budhaḥ buddhidātā vāgbhyāṃ kauśalam jñāna-saṃpreṣakaḥ.",
+    "english": "Mercury: giver of intellect and eloquence; governs speech, commerce, learning and dexterity.",
+    "hindi": "बुध — बुद्धि-प्रदान करनेवाला; वाणी, व्यापार, शिक्षा और कौशल का कारक।",
+    "metadata": {
+      "category": "graha",
+      "subtype": "core",
+      "tags": ["mercury", "budha", "intellect", "speech", "commerce", "skill"],
+      "accuracy_classical": 95
+    },
+    "effects": [
+      "Rules speech, analysis, commerce, calculation, writing and communication skills.",
+      "Well-placed Mercury supports clarity of thought, negotiation, learning and trade.",
+      "Afflicted Mercury may produce miscommunication, nervousness, errors in calculation or restlessness.",
+      "Mercury with benefic influences benefits negotiations, teaching, and commerce."
+    ],
+    "notes": "Primary for tasks requiring intellect, study, commerce and communications; evaluates timing for contracts, negotiations and study."
+  },
+  {
+    "id": "bphs_graha_jupiter",
+    "source": {
+      "text": "Brihat Parashara Hora Shastra (BPHS)",
+      "chapter": null,
+      "verse": null,
+      "commentator": null
+    },
+    "sanskrit": "गुरु बृहस्पति: धर्मज्ञ विद्या-प्रभूत: शुभ-प्रदः।",
+    "iast": "guru bṛhaspatiḥ: dharmajña vidyā-prabhūtaḥ śubha-pradaḥ.",
+    "english": "Jupiter: guru, teacher, bestower of wisdom, dharma and expansion; affirms growth and blessing.",
+    "hindi": "बृहस्पति (गुरु) — धर्म, ज्ञान, आशीर्वाद और विस्तार लानेवाला।",
+    "metadata": {
+      "category": "graha",
+      "subtype": "core",
+      "tags": ["jupiter", "guru", "wisdom", "expansion", "dharma", "blessings"],
+      "accuracy_classical": 95
+    },
+    "effects": [
+      "Represents wisdom, faith, teaching, fortune, children and spiritual inclinations.",
+      "Strong Jupiter yields optimism, guidance from elders/teachers, favorable judgments and expansion.",
+      "Afflicted Jupiter may cause overconfidence, legal troubles if contradicted by malefics, or moral confusion.",
+      "Jupiter in trinal houses and benefic positions strongly favors learning, spiritual pursuits and prosperity."
+    ],
+    "notes": "Use for long-term growth, teaching, legal and ethical matters; key for assessing beneficial timing of auspicious events."
+  },
+  {
+    "id": "bphs_graha_venus",
+    "source": {
+      "text": "Brihat Parashara Hora Shastra (BPHS)",
+      "chapter": null,
+      "verse": null,
+      "commentator": null
+    },
+    "sanskrit": "शुक्रः सौख्य-प्रदः कला-सौंदर्य-कारकः प्रेम-प्रदः।",
+    "iast": "śukraḥ saukhya-pradaḥ kalā-saundarya-kārakaḥ prema-pradaḥ.",
+    "english": "Venus: giver of comfort and pleasure; karaka for art, beauty, relationships and luxury.",
+    "hindi": "शुक्र — सुख, सौंदर्य, कला और प्रेम का दाता।",
+    "metadata": {
+      "category": "graha",
+      "subtype": "core",
+      "tags": ["venus", "śukra", "love", "comfort", "art", "relationships"],
+      "accuracy_classical": 95
+    },
+    "effects": [
+      "Represents relationships, beauty, art, sensual pleasure, comforts and partnerships.",
+      "Well-placed Venus supports harmonious relationships, financial ease through pleasing activities, and creative output.",
+      "Afflicted Venus may show indulgence, attachment issues, or obstacles in romantic or creative pursuits.",
+      "Venus strong in charts favors marriage, partnerships, luxury purchases and artistic success."
+    ],
+    "notes": "Key karaka for relationship and artistic matters, assess for marriage timing and partnership health."
+  },
+  {
+    "id": "bphs_graha_saturn",
+    "source": {
+      "text": "Brihat Parashara Hora Shastra (BPHS)",
+      "chapter": null,
+      "verse": null,
+      "commentator": null
+    },
+    "sanskrit": "शनि धीरो बोधितः कर्म-फल-प्रदाता बाधा-करः।",
+    "iast": "śani dhīro bodhitaḥ karma-phala-pradātā bādhā-karaḥ.",
+    "english": "Saturn: patient, austere, bestower of karmic results; brings delays, discipline and endurance.",
+    "hindi": "शनि — धैर्यवान, कर्मफल देनेवाला; देरी, अनुशासन और परीक्षाओं का संकेत।",
+    "metadata": {
+      "category": "graha",
+      "subtype": "core",
+      "tags": ["saturn", "śani", "discipline", "delay", "karma", "endurance"],
+      "accuracy_classical": 95
+    },
+    "effects": [
+      "Represents discipline, long-term responsibility, delays, endurance and restrictions.",
+      "Strong Saturn grants stability, persistence, and the ability to accomplish difficult long-term tasks.",
+      "Afflicted Saturn may produce heaviness, delays, loss or chronic pressures and melancholy.",
+      "Saturn aspects and placements are critical for assessing long-term career struggles and karmic responsibilities."
+    ],
+    "notes": "Use Saturn to evaluate long-term projects, delays, service, and karmic tests; Sade-Sati and Dhaiyya effects derive from Saturnal placement relative to Moon."
+  },
+  {
+    "id": "bphs_graha_rahu",
+    "source": {
+      "text": "Brihat Parashara Hora Shastra (BPHS) / Classical Graha Commentaries",
+      "chapter": null,
+      "verse": null,
+      "commentator": null
+    },
+    "sanskrit": "राहु: मायावी तमोगुणी प्रवृत्ति, आकांक्षा-अवरोधकः।",
+    "iast": "rāhuḥ māyāvī tamoguṇī pravṛtti, ākāṅkṣā-avarodhakaḥ.",
+    "english": "Rahu: shadowy, illusion-making; associated with ambition, fascination, foreign/ unusual influences and obsession.",
+    "hindi": "राहु — मायावी, इच्छा-प्रधान; अपरिचित या अनूठे प्रभावों, लत या भ्रम का सूचक।",
+    "metadata": {
+      "category": "graha",
+      "subtype": "core",
+      "tags": ["rahu", "shadow", "obsession", "foreign", "innovation", "illusion"],
+      "accuracy_classical": 95
+    },
+    "effects": [
+      "Represents illusions, obsession, unusual or foreign influences, sudden gains or unrest.",
+      "Benefic (in context) can bring innovation, unconventional success, involvement with foreign elements.",
+      "Afflicted Rahu often produces confusion, misplaced desires, scandals or hidden anxieties.",
+      "Rahu combined with strong yogas can deliver sudden and unconventional rises; afflicted Rahu gives instability."
+    ],
+    "notes": "Rahu is a lunar node (shadow planet). Use with caution — effects are context dependent on sign, house, aspects, and dasha timing."
+  },
+  {
+    "id": "bphs_graha_ketu",
+    "source": {
+      "text": "Brihat Parashara Hora Shastra (BPHS) / Classical Graha Commentaries",
+      "chapter": null,
+      "verse": null,
+      "commentator": null
+    },
+    "sanskrit": "केतु: वैराग्य-प्रद व वैदिक ज्ञानोद्योगी, त्वरित-बोधकः।",
+    "iast": "ketuḥ vairāgya-prada vai vedika jñānoudyogī, tvarit-bodhakaḥ.",
+    "english": "Ketu: gives detachment and sudden insight; indicates spirituality, past-life karmic separations and non-material tendencies.",
+    "hindi": "केतु — वैराग्य और अंतर्दृष्टि का सूचक; आध्यात्मिक प्रवृत्ति और कर्मात्मक अलगाव से जुड़ा।",
+    "metadata": {
+      "category": "graha",
+      "subtype": "core",
+      "tags": ["ketu", "detachment", "spirituality", "insight", "past-karma"],
+      "accuracy_classical": 95
+    },
+    "effects": [
+      "Represents detachment, introspection, sudden spiritual insights and separation from material attachments.",
+      "Strong Ketu favors spiritual inclinations, occult interest, and sudden non-material revelations.",
+      "Afflicted Ketu can produce confusion of direction, lack of motivation, or abrupt changes.",
+      "Ketu bestows intuitive flashes and unanticipated separations; it often functions as a dissolving principle."
+    ],
+    "notes": "Ketu is the other lunar node. Interpret together with Rahu and within the dasha/bhava context for meaningful guidance."
+  }
+]

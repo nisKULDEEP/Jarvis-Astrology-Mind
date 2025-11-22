@@ -1,0 +1,70 @@
+{
+  "id": "bphs_house_09_dharma",
+  "house": 9,
+  "name_sanskrit": "नवम भाव / धर्म भाव / भाग्य भाव",
+  "name_english": "9th House — Dharma, Fortune, Father, Higher Knowledge, Blessings",
+
+  "type": "house_result",
+
+  "sanskrit": "भाग्यं धर्मो गुरोः पित्रा सुदीर्घयात्रा शुभानि च।\nनवमे भाव एतानि फलानि परिकीर्तितम्॥",
+  "iast": "bhāgyaṃ dharmo guroḥ pitrā sudīrgha-yātrā śubhāni ca.\nnavame bhāva etāni phalāni parikīrtitam॥",
+
+  "english": "The 9th house represents dharma (righteousness), fortune, blessings, higher learning, scriptures, father, gurus, long-distance travel, and divine grace. It indicates fate, luck, morality, ethics, expansion of consciousness, and spiritual merit from past births.",
+  "hindi": "नवम भाव धर्म, भाग्य, भाग्य वृद्धि, उच्च ज्ञान, पिता, गुरु, लंबी यात्राएँ और ईश्वरीय कृपा का द्योतक है। यह पिछले जन्म के पुण्य, नैतिकता, सत्य, आध्यात्मिक प्रगति और सौभाग्य को दर्शाता है।",
+
+  "core_significations": {
+    "dharma_and_virtue": ["ethics", "morality", "truthfulness", "righteous actions"],
+    "fortune_and_luck": ["past-life merit", "luck", "grace", "divine protection"],
+    "higher_learning": ["philosophy", "scriptures", "Vedas", "advanced education"],
+    "travel_and_growth": ["pilgrimage", "long-distance travel", "spiritual journeys"],
+    "family": ["father", "teachers", "gurus", "mentors"]
+  },
+
+  "positive_results": [
+    "Strong fortune and divine protection",
+    "Wisdom, higher knowledge, and academic excellence",
+    "Blessings of father, teachers, and mentors",
+    "Spiritual progress and righteous conduct",
+    "Success in long-distance travel, pilgrimage, and expansion",
+    "Highly auspicious for prosperity and luck"
+  ],
+
+  "negative_results": [
+    "Weak fortune and obstacles due to lack of past merit",
+    "Disharmony with father, teachers, or elders",
+    "Loss of direction, lack of faith or moral confusion",
+    "Delays in higher studies or spiritual pursuits",
+    "Travel-related difficulties or setbacks",
+    "Dogma, rigid beliefs, or misuse of religion"
+  ],
+
+  "influence_rules": {
+    "benefic_in_9th": "Bestows extraordinary luck, wisdom, and blessings; increases virtue, honor, and prosperity.",
+    "malefic_in_9th": "Causes loss of faith, conflicts with father or Guru, travel troubles, and reduced fortune.",
+    "9th_lord_strong": "Gives righteous nature, wisdom, prosperity, respect for tradition, and good outcomes in life.",
+    "9th_lord_weak": "Produces misfortune, loss of guidance, obstacles in dharma, and weak success."
+  },
+
+  "source": {
+    "text": "Brihat Parashara Hora Shastra",
+    "chapter": "Bhava Phala Adhyaya",
+    "verse_reference": "BPHS House 9 classical synthesis"
+  },
+
+  "metadata": {
+    "tags": [
+      "dharma",
+      "fortune",
+      "bhagya",
+      "father",
+      "guru",
+      "travel",
+      "ethics",
+      "house_9",
+      "bphs",
+      "classical"
+    ],
+    "accuracy_classical": 100,
+    "language": ["sa", "iast", "en", "hi"]
+  }
+}

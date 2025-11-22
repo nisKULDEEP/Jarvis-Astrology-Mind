@@ -1,0 +1,157 @@
+[
+ {
+  "planet": "Sun",
+  "dasha_category": "Weak State",
+  "keywords": [
+   "Quarrels",
+   "Disease",
+   "Anguish",
+   "Danger",
+   "Distress"
+  ],
+  "prediction_text": "Causes quarrels and sudden wrath of the king, the relatives will suffer from disease and the native will be wandering about. There will be intense anguish and danger from concealed wealth. The grain will be in danger of being burnt by fire and wife and sons (children) will be in distress.",
+  "is_favorable": false
+ },
+ {
+  "planet": "Sun",
+  "dasha_category": "Strong State",
+  "keywords": [
+   "Wealth",
+   "Renown",
+   "Success",
+   "Cruelty",
+   "Travel"
+  ],
+  "prediction_text": "Acquisition of wealth through cruel deeds, journeys and quarrels, roaming through mountains and maintaining, real, renown success in ventures, severity in temper and nature, devotion to duty and happiness.",
+  "is_favorable": true
+ },
+ {
+  "planet": "Moon",
+  "dasha_category": "Strong State",
+  "keywords": [
+   "Peace",
+   "Wealth",
+   "Family",
+   "Devotion",
+   "Success"
+  ],
+  "prediction_text": "Peace of mind, success in all ventures, acquisition of wealth, good food, gains of wife, sons, clothes, ornaments, cows, agricultural land and devotion to Brahmins. These effects are derived in full if the Moon be endowed with full strength.",
+  "is_favorable": true
+ },
+ {
+  "planet": "Moon",
+  "dasha_category": "Weak State",
+  "keywords": [
+   "Weakness",
+   "Ineffective",
+   "Animosity",
+   "Rheumatism"
+  ],
+  "prediction_text": "During the remaining ten days i.e. from the sixth tithi of krishna paksha up to Amavasya the Moon begins to wane and becomes weaker and weaker. Very little good effects will be derived from such a Moon. There will be animosity with wicked people, loss of wealth and suffering from Rheumatism.",
+  "is_favorable": false
+ },
+ {
+  "planet": "Mars",
+  "dasha_category": "General",
+  "keywords": [
+   "Cruelty",
+   "Fire",
+   "Litigation",
+   "Disease",
+   "Misery"
+  ],
+  "prediction_text": "Acquisition of wealth through cruel deeds, fighting etc., gain of money by administering falsehood, cheating and cruel actions, suffering always from bilious complaints, impurity of blood and fever, intrigues with low class women, quarreling with his wife, children, relatives and elders and misery caused by it. Efforts to earn money through lands, litigation and the king.",
+  "is_favorable": false
+ },
+ {
+  "planet": "Mercury",
+  "dasha_category": "General",
+  "keywords": [
+   "Learning",
+   "Friends",
+   "Fame",
+   "Happiness",
+   "Speech"
+  ],
+  "prediction_text": "Meeting with friends, happiness, admiration from learned persons, acquisition of fame, beneficience by preceptors, eloquency in speech, helping others, happiness to wife, children, friends and relations. Benefit of learning from preceptors, gain of agricultural lands, cows and horses.",
+  "is_favorable": true
+ },
+ {
+  "planet": "Jupiter",
+  "dasha_category": "General",
+  "keywords": [
+   "Honour",
+   "Children",
+   "Wealth",
+   "Grandeur",
+   "Religion"
+  ],
+  "prediction_text": "Involvement in religious affairs, birth of children or happiness in respect of children, honour from the king, praise by distinguished persons, acquisition of elephants, horses and other conveyances, fulfilment of one's ambitions. Acquisition of new clothes, servants, retinue and similar grandeur.",
+  "is_favorable": true
+ },
+ {
+  "planet": "Venus",
+  "dasha_category": "General",
+  "keywords": [
+   "Luxury",
+   "Wealth",
+   "Pleasure",
+   "Arts",
+   "Vehicles"
+  ],
+  "prediction_text": "Obtaining of materials and facilities for sport and happiness, acquisition of good vehicles, cows, precious stones, ornaments, a treasure, enjoyment in association with young women, intellectual pursuits. Journey by sea, conferment of honours by the king. Acquisition of wife, jewels, clothes, lustrous gems.",
+  "is_favorable": true
+ },
+ {
+  "planet": "Saturn",
+  "dasha_category": "General",
+  "keywords": [
+   "Disease",
+   "Loss",
+   "Separation",
+   "Servants",
+   "Evil Talk"
+  ],
+  "prediction_text": "Wife and children suffering from gout, rheumatism or similar diseases, loss in agriculture, evil talk, intercourse with wicked women, desertion of servants, separation from wealth. Acquisition of wealth consequent of war or disturbances, acquisition of servants and old women.",
+  "is_favorable": false
+ },
+ {
+  "planet": "Rahu",
+  "dasha_category": "Weak State",
+  "keywords": [
+   "Danger",
+   "Poison",
+   "Loss",
+   "Humiliation",
+   "Failure"
+  ],
+  "prediction_text": "Danger from the king, thief, poison, fire and weapons, distress to children, mental tension, loss of kinsmen, humiliation from low caste people, loss of reputation, failure and losses in all ventures and demotion in status.",
+  "is_favorable": false
+ },
+ {
+  "planet": "Rahu",
+  "dasha_category": "Strong State",
+  "keywords": [
+   "Splendour",
+   "Success",
+   "Wealth",
+   "Fame",
+   "Happiness"
+  ],
+  "prediction_text": "Full of auspicious effects if Rahu be associated with a benefic or be posited in an auspicious house. The native will enjoy the splendour like that of a king. He will achieve success in all his ventures and will live happily in his house. He will accumulate lasting wealth and his fame will spread far and wide.",
+  "is_favorable": true
+ },
+ {
+  "planet": "Ketu",
+  "dasha_category": "General",
+  "keywords": [
+   "Sorrow",
+   "Confusion",
+   "Trouble",
+   "Banishment",
+   "Disease"
+  ],
+  "prediction_text": "Suffering from sorrow and confusion caused by females, trouble from the rich and loss of wealth. He will do injustice to others. He will be banished from his country (native place). He will suffer from dental trouble, pain in the legs and phlegmatic troubles.",
+  "is_favorable": false
+ }
+]

@@ -1,0 +1,758 @@
+[
+ {
+  "planet": "Sun",
+  "house_from_moon": 1,
+  "nature": "Malefic",
+  "result_description": "Wearisome journey, fatigue, diseases, loss of wealth, becoming short tempered and sick.",
+  "vedha_house": null
+ },
+ {
+  "planet": "Sun",
+  "house_from_moon": 2,
+  "nature": "Malefic",
+  "result_description": "Loss of wealth, unhappiness, obstinacy and victim of deceit by others.",
+  "vedha_house": null
+ },
+ {
+  "planet": "Sun",
+  "house_from_moon": 3,
+  "nature": "Benefic",
+  "result_description": "Acquistion of a new position, gain of wealth, happiness, freedom from diseases and destruction of enemies.",
+  "vedha_house": 9
+ },
+ {
+  "planet": "Sun",
+  "house_from_moon": 4,
+  "nature": "Malefic",
+  "result_description": "Diseases, impediments to sexual enjoyments.",
+  "vedha_house": null
+ },
+ {
+  "planet": "Sun",
+  "house_from_moon": 5,
+  "nature": "Malefic",
+  "result_description": "Mental anguish, ill health, humiliation in all possible ways.",
+  "vedha_house": null
+ },
+ {
+  "planet": "Sun",
+  "house_from_moon": 6,
+  "nature": "Benefic",
+  "result_description": "Freedom from diseases, destruction of enemies, removal of sorrows and anxieties.",
+  "vedha_house": 12
+ },
+ {
+  "planet": "Sun",
+  "house_from_moon": 7,
+  "nature": "Malefic",
+  "result_description": "Wearisome jorneys, stomach disorders, trouble in the anus and suffering humiliation.",
+  "vedha_house": null
+ },
+ {
+  "planet": "Sun",
+  "house_from_moon": 8,
+  "nature": "Malefic",
+  "result_description": "Fear, diseases, quarrels, royal displeasure, suffering from excessive heat.",
+  "vedha_house": null
+ },
+ {
+  "planet": "Sun",
+  "house_from_moon": 9,
+  "nature": "Malefic",
+  "result_description": "Danger, humiliation, separation from close relations and mental depression.",
+  "vedha_house": null
+ },
+ {
+  "planet": "Sun",
+  "house_from_moon": 10,
+  "nature": "Benefic",
+  "result_description": "Success in a great and important undertaking.",
+  "vedha_house": 4
+ },
+ {
+  "planet": "Sun",
+  "house_from_moon": 11,
+  "nature": "Benefic",
+  "result_description": "New position, honour, wealth and freedom from diseases.",
+  "vedha_house": 5
+ },
+ {
+  "planet": "Sun",
+  "house_from_moon": 12,
+  "nature": "Malefic",
+  "result_description": "Sorrow, toss of wealth, quarrels with friends and fever.",
+  "vedha_house": null
+ },
+ {
+  "planet": "Moon",
+  "house_from_moon": 1,
+  "nature": "Benefic",
+  "result_description": "Dawn of fortune.",
+  "vedha_house": 5
+ },
+ {
+  "planet": "Moon",
+  "house_from_moon": 2,
+  "nature": "Malefic",
+  "result_description": "Loss of wealth.",
+  "vedha_house": null
+ },
+ {
+  "planet": "Moon",
+  "house_from_moon": 3,
+  "nature": "Benefic",
+  "result_description": "Success.",
+  "vedha_house": 9
+ },
+ {
+  "planet": "Moon",
+  "house_from_moon": 4,
+  "nature": "Malefic",
+  "result_description": "Fear.",
+  "vedha_house": null
+ },
+ {
+  "planet": "Moon",
+  "house_from_moon": 5,
+  "nature": "Malefic",
+  "result_description": "Sorrow.",
+  "vedha_house": null
+ },
+ {
+  "planet": "Moon",
+  "house_from_moon": 6,
+  "nature": "Benefic",
+  "result_description": "Freedom from diseases.",
+  "vedha_house": 12
+ },
+ {
+  "planet": "Moon",
+  "house_from_moon": 7,
+  "nature": "Benefic",
+  "result_description": "Happiness.",
+  "vedha_house": 2
+ },
+ {
+  "planet": "Moon",
+  "house_from_moon": 8,
+  "nature": "Malefic",
+  "result_description": "Unhappy and troublesome events.",
+  "vedha_house": null
+ },
+ {
+  "planet": "Moon",
+  "house_from_moon": 9,
+  "nature": "Malefic",
+  "result_description": "Sickness.",
+  "vedha_house": null
+ },
+ {
+  "planet": "Moon",
+  "house_from_moon": 10,
+  "nature": "Benefic",
+  "result_description": "Fulfilment of ambitions.",
+  "vedha_house": 4
+ },
+ {
+  "planet": "Moon",
+  "house_from_moon": 11,
+  "nature": "Benefic",
+  "result_description": "Joy.",
+  "vedha_house": 8
+ },
+ {
+  "planet": "Moon",
+  "house_from_moon": 12,
+  "nature": "Malefic",
+  "result_description": "Expenditure.",
+  "vedha_house": null
+ },
+ {
+  "planet": "Mars",
+  "house_from_moon": 1,
+  "nature": "Malefic",
+  "result_description": "Mental Depression, separation from relations and diseases caused by impurity of blood, bile and heat.",
+  "vedha_house": null
+ },
+ {
+  "planet": "Mars",
+  "house_from_moon": 2,
+  "nature": "Malefic",
+  "result_description": "Fear, exchange of hot words and loss of wealth.",
+  "vedha_house": null
+ },
+ {
+  "planet": "Mars",
+  "house_from_moon": 3,
+  "nature": "Benefic",
+  "result_description": "Success in all undertakings, acquistion of gold ornaments and happiness caused thereby.",
+  "vedha_house": 12
+ },
+ {
+  "planet": "Mars",
+  "house_from_moon": 4,
+  "nature": "Malefic",
+  "result_description": "Loss of position, stomach disorders and sorrow through relations.",
+  "vedha_house": null
+ },
+ {
+  "planet": "Mars",
+  "house_from_moon": 5,
+  "nature": "Malefic",
+  "result_description": "Fever, unnecessary desires, mental agony through son, quarrel with relations.",
+  "vedha_house": null
+ },
+ {
+  "planet": "Mars",
+  "house_from_moon": 6,
+  "nature": "Benefic",
+  "result_description": "End of strife and withdrawal of enemies, freedom from diseases, victory, gain of wealth and success in all undertakings.",
+  "vedha_house": 9
+ },
+ {
+  "planet": "Mars",
+  "house_from_moon": 7,
+  "nature": "Malefic",
+  "result_description": "Misunderstanding with wife, eye diseases, stomach-ache and similar disorders.",
+  "vedha_house": null
+ },
+ {
+  "planet": "Mars",
+  "house_from_moon": 8,
+  "nature": "Malefic",
+  "result_description": "Fever, anaemia, loss of wealth and honour.",
+  "vedha_house": null
+ },
+ {
+  "planet": "Mars",
+  "house_from_moon": 9,
+  "nature": "Malefic",
+  "result_description": "Humiliation through loss of wealth, difficulty in walking due to weakness and wastage in the several constituent elements of body.",
+  "vedha_house": null
+ },
+ {
+  "planet": "Mars",
+  "house_from_moon": 10,
+  "nature": "Malefic",
+  "result_description": "Misbehaviour, failure in efforts and exhaustion.",
+  "vedha_house": null
+ },
+ {
+  "planet": "Mars",
+  "house_from_moon": 11,
+  "nature": "Benefic",
+  "result_description": "Gain of wealth, freedom from diseases and increase in landed property.",
+  "vedha_house": 5
+ },
+ {
+  "planet": "Mars",
+  "house_from_moon": 12,
+  "nature": "Malefic",
+  "result_description": "Loss of wealth, sickness caused by exessive heat.",
+  "vedha_house": null
+ },
+ {
+  "planet": "Mercury",
+  "house_from_moon": 1,
+  "nature": "Malefic",
+  "result_description": "Loss of wealth.",
+  "vedha_house": null
+ },
+ {
+  "planet": "Mercury",
+  "house_from_moon": 2,
+  "nature": "Benefic",
+  "result_description": "Gain of wealth.",
+  "vedha_house": 5
+ },
+ {
+  "planet": "Mercury",
+  "house_from_moon": 3,
+  "nature": "Malefic",
+  "result_description": "Fear from enemies.",
+  "vedha_house": null
+ },
+ {
+  "planet": "Mercury",
+  "house_from_moon": 4,
+  "nature": "Benefic",
+  "result_description": "Accrual of wealth.",
+  "vedha_house": 3
+ },
+ {
+  "planet": "Mercury",
+  "house_from_moon": 5,
+  "nature": "Malefic",
+  "result_description": "Quarrel with wife and children.",
+  "vedha_house": null
+ },
+ {
+  "planet": "Mercury",
+  "house_from_moon": 6,
+  "nature": "Benefic",
+  "result_description": "Success.",
+  "vedha_house": 9
+ },
+ {
+  "planet": "Mercury",
+  "house_from_moon": 7,
+  "nature": "Malefic",
+  "result_description": "Misunderstandings.",
+  "vedha_house": null
+ },
+ {
+  "planet": "Mercury",
+  "house_from_moon": 8,
+  "nature": "Benefic",
+  "result_description": "Gain of wealth and birth of children.",
+  "vedha_house": 1
+ },
+ {
+  "planet": "Mercury",
+  "house_from_moon": 9,
+  "nature": "Malefic",
+  "result_description": "Destruction in undertakings.",
+  "vedha_house": null
+ },
+ {
+  "planet": "Mercury",
+  "house_from_moon": 10,
+  "nature": "Benefic",
+  "result_description": "Happiness all round.",
+  "vedha_house": 8
+ },
+ {
+  "planet": "Mercury",
+  "house_from_moon": 11,
+  "nature": "Benefic",
+  "result_description": "Increase in prosperity.",
+  "vedha_house": 12
+ },
+ {
+  "planet": "Mercury",
+  "house_from_moon": 12,
+  "nature": "Malefic",
+  "result_description": "Fear of humiliation.",
+  "vedha_house": null
+ },
+ {
+  "planet": "Jupiter",
+  "house_from_moon": 1,
+  "nature": "Malefic",
+  "result_description": "Departure from the native place, heavy expenditure and ill will towards others.",
+  "vedha_house": null
+ },
+ {
+  "planet": "Jupiter",
+  "house_from_moon": 2,
+  "nature": "Benefic",
+  "result_description": "Acquisition of wealth, domestic happiness and influence over others.",
+  "vedha_house": 12
+ },
+ {
+  "planet": "Jupiter",
+  "house_from_moon": 3,
+  "nature": "Malefic",
+  "result_description": "Loss of position, separation from friends, obstacles in business and diseases.",
+  "vedha_house": null
+ },
+ {
+  "planet": "Jupiter",
+  "house_from_moon": 4,
+  "nature": "Malefic",
+  "result_description": "Sorrow through relations, humiliation and danger from quadrupeds.",
+  "vedha_house": null
+ },
+ {
+  "planet": "Jupiter",
+  "house_from_moon": 5,
+  "nature": "Benefic",
+  "result_description": "Birth of children, association with noble persons and royal favour.",
+  "vedha_house": 4
+ },
+ {
+  "planet": "Jupiter",
+  "house_from_moon": 6,
+  "nature": "Malefic",
+  "result_description": "Trouble from enemies and cousins and diseases.",
+  "vedha_house": null
+ },
+ {
+  "planet": "Jupiter",
+  "house_from_moon": 7,
+  "nature": "Benefic",
+  "result_description": "Journey for an auspicious work, happiness with wife and acquisition of children.",
+  "vedha_house": 3
+ },
+ {
+  "planet": "Jupiter",
+  "house_from_moon": 8,
+  "nature": "Malefic",
+  "result_description": "Tiresome journeys resulting in fatigue, unlucky, misery and loss of wealth.",
+  "vedha_house": null
+ },
+ {
+  "planet": "Jupiter",
+  "house_from_moon": 9,
+  "nature": "Benefic",
+  "result_description": "Prosperity all round.",
+  "vedha_house": 10
+ },
+ {
+  "planet": "Jupiter",
+  "house_from_moon": 10,
+  "nature": "Malefic",
+  "result_description": "Danger to property, position and children.",
+  "vedha_house": null
+ },
+ {
+  "planet": "Jupiter",
+  "house_from_moon": 11,
+  "nature": "Benefic",
+  "result_description": "Birth of children, gain of new position and honour.",
+  "vedha_house": 8
+ },
+ {
+  "planet": "Jupiter",
+  "house_from_moon": 12,
+  "nature": "Malefic",
+  "result_description": "Grief, fear caused through property.",
+  "vedha_house": null
+ },
+ {
+  "planet": "Venus",
+  "house_from_moon": 1,
+  "nature": "Benefic",
+  "result_description": "Conferment of all kinds of enjoyments.",
+  "vedha_house": 8
+ },
+ {
+  "planet": "Venus",
+  "house_from_moon": 2,
+  "nature": "Benefic",
+  "result_description": "Gain of wealth.",
+  "vedha_house": 7
+ },
+ {
+  "planet": "Venus",
+  "house_from_moon": 3,
+  "nature": "Benefic",
+  "result_description": "Prosperity.",
+  "vedha_house": 1
+ },
+ {
+  "planet": "Venus",
+  "house_from_moon": 4,
+  "nature": "Benefic",
+  "result_description": "Increase in happiness and friends.",
+  "vedha_house": 10
+ },
+ {
+  "planet": "Venus",
+  "house_from_moon": 5,
+  "nature": "Benefic",
+  "result_description": "Birth of children.",
+  "vedha_house": 9
+ },
+ {
+  "planet": "Venus",
+  "house_from_moon": 6,
+  "nature": "Malefic",
+  "result_description": "Accidents.",
+  "vedha_house": null
+ },
+ {
+  "planet": "Venus",
+  "house_from_moon": 7,
+  "nature": "Malefic",
+  "result_description": "Trouble to wife.",
+  "vedha_house": null
+ },
+ {
+  "planet": "Venus",
+  "house_from_moon": 8,
+  "nature": "Benefic",
+  "result_description": "Acqusition of wealth.",
+  "vedha_house": 5
+ },
+ {
+  "planet": "Venus",
+  "house_from_moon": 9,
+  "nature": "Benefic",
+  "result_description": "Happiness.",
+  "vedha_house": 11
+ },
+ {
+  "planet": "Venus",
+  "house_from_moon": 10,
+  "nature": "Malefic",
+  "result_description": "Quarrels.",
+  "vedha_house": null
+ },
+ {
+  "planet": "Venus",
+  "house_from_moon": 11,
+  "nature": "Benefic",
+  "result_description": "Safety.",
+  "vedha_house": 3
+ },
+ {
+  "planet": "Venus",
+  "house_from_moon": 12,
+  "nature": "Benefic",
+  "result_description": "Acquisition of wealth.",
+  "vedha_house": 6
+ },
+ {
+  "planet": "Saturn",
+  "house_from_moon": 1,
+  "nature": "Malefic",
+  "result_description": "Diseases and performance of funeral rites.",
+  "vedha_house": null
+ },
+ {
+  "planet": "Saturn",
+  "house_from_moon": 2,
+  "nature": "Malefic",
+  "result_description": "Loss of wealth and children.",
+  "vedha_house": null
+ },
+ {
+  "planet": "Saturn",
+  "house_from_moon": 3,
+  "nature": "Benefic",
+  "result_description": "Gain of position or employment and acqusition of wealth and servants.",
+  "vedha_house": 12
+ },
+ {
+  "planet": "Saturn",
+  "house_from_moon": 4,
+  "nature": "Malefic",
+  "result_description": "Loss of wife, relations and wealth.",
+  "vedha_house": null
+ },
+ {
+  "planet": "Saturn",
+  "house_from_moon": 5,
+  "nature": "Malefic",
+  "result_description": "Diminishing of wealth, loss of children and confusion of mind.",
+  "vedha_house": null
+ },
+ {
+  "planet": "Saturn",
+  "house_from_moon": 6,
+  "nature": "Benefic",
+  "result_description": "Happiness all round.",
+  "vedha_house": 9
+ },
+ {
+  "planet": "Saturn",
+  "house_from_moon": 7,
+  "nature": "Malefic",
+  "result_description": "Suffering to wife and danger during journeys.",
+  "vedha_house": null
+ },
+ {
+  "planet": "Saturn",
+  "house_from_moon": 8,
+  "nature": "Malefic",
+  "result_description": "Loss of children, cattle, friends and wealth, and suffering from diseases.",
+  "vedha_house": null
+ },
+ {
+  "planet": "Saturn",
+  "house_from_moon": 9,
+  "nature": "Malefic",
+  "result_description": "Loss of wealth, obstacles to the performance of good deeds, death of an elderly relative equal to father and perpetual sorrow.",
+  "vedha_house": null
+ },
+ {
+  "planet": "Saturn",
+  "house_from_moon": 10,
+  "nature": "Malefic",
+  "result_description": "Indulgence in sinful actions, loss of honour and suffering from diseases.",
+  "vedha_house": null
+ },
+ {
+  "planet": "Saturn",
+  "house_from_moon": 11,
+  "nature": "Benefic",
+  "result_description": "All kinds of happiness, gain of wealth and receipt of unique honour.",
+  "vedha_house": 5
+ },
+ {
+  "planet": "Saturn",
+  "house_from_moon": 12,
+  "nature": "Malefic",
+  "result_description": "Engagement in a business bringing no gains, loss of wealth through enemies, and sickness to wife and son.",
+  "vedha_house": null
+ },
+ {
+  "planet": "Rahu",
+  "house_from_moon": 1,
+  "nature": "Malefic",
+  "result_description": "Sickness or death.",
+  "vedha_house": null
+ },
+ {
+  "planet": "Rahu",
+  "house_from_moon": 2,
+  "nature": "Malefic",
+  "result_description": "Loss of wealth.",
+  "vedha_house": null
+ },
+ {
+  "planet": "Rahu",
+  "house_from_moon": 3,
+  "nature": "Benefic",
+  "result_description": "Happiness.",
+  "vedha_house": null
+ },
+ {
+  "planet": "Rahu",
+  "house_from_moon": 4,
+  "nature": "Malefic",
+  "result_description": "Sorrow.",
+  "vedha_house": null
+ },
+ {
+  "planet": "Rahu",
+  "house_from_moon": 5,
+  "nature": "Malefic",
+  "result_description": "Financial loss.",
+  "vedha_house": null
+ },
+ {
+  "planet": "Rahu",
+  "house_from_moon": 6,
+  "nature": "Benefic",
+  "result_description": "Happiness.",
+  "vedha_house": null
+ },
+ {
+  "planet": "Rahu",
+  "house_from_moon": 7,
+  "nature": "Malefic",
+  "result_description": "Losses (of wealth).",
+  "vedha_house": null
+ },
+ {
+  "planet": "Rahu",
+  "house_from_moon": 8,
+  "nature": "Malefic",
+  "result_description": "Danger to life.",
+  "vedha_house": null
+ },
+ {
+  "planet": "Rahu",
+  "house_from_moon": 9,
+  "nature": "Malefic",
+  "result_description": "Losses (of wealth).",
+  "vedha_house": null
+ },
+ {
+  "planet": "Rahu",
+  "house_from_moon": 10,
+  "nature": "Benefic",
+  "result_description": "Gains (of wealth).",
+  "vedha_house": null
+ },
+ {
+  "planet": "Rahu",
+  "house_from_moon": 11,
+  "nature": "Benefic",
+  "result_description": "Happiness.",
+  "vedha_house": null
+ },
+ {
+  "planet": "Rahu",
+  "house_from_moon": 12,
+  "nature": "Malefic",
+  "result_description": "Expenditure.",
+  "vedha_house": null
+ },
+ {
+  "planet": "Ketu",
+  "house_from_moon": 1,
+  "nature": "Malefic",
+  "result_description": "Sickness or death.",
+  "vedha_house": null
+ },
+ {
+  "planet": "Ketu",
+  "house_from_moon": 2,
+  "nature": "Malefic",
+  "result_description": "Loss of wealth.",
+  "vedha_house": null
+ },
+ {
+  "planet": "Ketu",
+  "house_from_moon": 3,
+  "nature": "Benefic",
+  "result_description": "Happiness.",
+  "vedha_house": null
+ },
+ {
+  "planet": "Ketu",
+  "house_from_moon": 4,
+  "nature": "Malefic",
+  "result_description": "Sorrow.",
+  "vedha_house": null
+ },
+ {
+  "planet": "Ketu",
+  "house_from_moon": 5,
+  "nature": "Malefic",
+  "result_description": "Financial loss.",
+  "vedha_house": null
+ },
+ {
+  "planet": "Ketu",
+  "house_from_moon": 6,
+  "nature": "Benefic",
+  "result_description": "Happiness.",
+  "vedha_house": null
+ },
+ {
+  "planet": "Ketu",
+  "house_from_moon": 7,
+  "nature": "Malefic",
+  "result_description": "Losses (of wealth).",
+  "vedha_house": null
+ },
+ {
+  "planet": "Ketu",
+  "house_from_moon": 8,
+  "nature": "Malefic",
+  "result_description": "Danger to life.",
+  "vedha_house": null
+ },
+ {
+  "planet": "Ketu",
+  "house_from_moon": 9,
+  "nature": "Malefic",
+  "result_description": "Losses (of wealth).",
+  "vedha_house": null
+ },
+ {
+  "planet": "Ketu",
+  "house_from_moon": 10,
+  "nature": "Benefic",
+  "result_description": "Gains (of wealth).",
+  "vedha_house": null
+ },
+ {
+  "planet": "Ketu",
+  "house_from_moon": 11,
+  "nature": "Benefic",
+  "result_description": "Happiness.",
+  "vedha_house": null
+ },
+ {
+  "planet": "Ketu",
+  "house_from_moon": 12,
+  "nature": "Malefic",
+  "result_description": "Expenditure.",
+  "vedha_house": null
+ }
+]

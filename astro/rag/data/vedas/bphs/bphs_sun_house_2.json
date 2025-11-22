@@ -1,0 +1,51 @@
+{
+  "id": "bphs_sun_house_2",
+  "planet": "Sun",
+  "house": 2,
+  "house_name": "Dhana Bhava (Second House)",
+  "type": "planet_in_house",
+
+  "sanskrit": "द्वितीये सूर्ये जातकः पishुनः कलहप्रियः।\nधनहानिं करोति सूर्यः वाक्प्रकर्षं न विन्दति ॥",
+  "iast": "dvitīye sūrye jātakaḥ piśunaḥ kalahapriyaḥ,\ndhanahāniṃ karoti sūryaḥ vāk-prakarṣaṃ na vindati.",
+  
+  "english_literal": "When the Sun occupies the second house, the native becomes backbiting, fond of quarrels, suffers loss of wealth, and does not enjoy excellence of speech.",
+  
+  "english_commentary": "Sun in the 2nd house impacts speech, family harmony, and financial stability. Classical texts describe a harsh or authoritative voice and challenges with savings early in life. When Sun is strong and unafflicted, it brings authoritative speech, family pride, and prosperity. Affliction may cause arguments, ego in speech, and financial fluctuations.",
+  
+  "hindi": "द्वितीय भाव में सूर्य होने पर जातक कटुवक्ता, कलहप्रिय तथा कभी-कभी धन हानि का अनुभव करता है। वाणी कठोर या अधिकारपूर्ण हो सकती है। यदि सूर्य शुभ और मजबूत हो तो वाणी में प्रभाव, पारिवारिक प्रतिष्ठा और धन लाभ भी देता है। पापदृष्ट होने पर पारिवारिक विवाद और आर्थिक उतार-चढ़ाव बढ़ते हैं।",
+
+  "positive_effects": [
+    "Commanding and influential speech (if Sun is strong)",
+    "Family pride and authoritative presence",
+    "Ability to influence through voice",
+    "Courage in financial decisions",
+    "Respect in family matters (if unafflicted)"
+  ],
+
+  "negative_effects": [
+    "Harsh speech or ego-driven communication",
+    "Conflicts within family",
+    "Fluctuating wealth or early-life financial loss",
+    "Eye/face-related health sensitivity",
+    "Tendency toward arguments or dominance"
+  ],
+
+  "special_yogas": [
+    "If Sun is in Leo → Strong finances, authoritative speech.",
+    "If Sun is exalted in Aries → Wealth from leadership, government, or father.",
+    "If Sun is debilitated in Libra → Speech troubles, family misunderstandings, low savings.",
+    "With Jupiter aspect → good speech, financial stability.",
+    "With Saturn/Rahu → harsh speech, disputes, money instability."
+  ],
+
+  "classical_references": {
+    "text": "Brihat Parashara Hora Shastra",
+    "chapter": "Graha in Bhavas",
+    "verse_reference": "BPHS — Sun in 2nd House"
+  },
+
+  "metadata": {
+    "tags": ["sun", "2nd_house", "dhana_bhava", "speech", "wealth", "bphs"],
+    "language": ["sa", "iast", "en", "hi"]
+  }
+}

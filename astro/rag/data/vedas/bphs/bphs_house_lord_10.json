@@ -1,0 +1,95 @@
+{
+  "id": "bphs_house_lord_10",
+  "house": 10,
+  "house_name": "Karma / Rajya Bhava (Profession, Status, Authority)",
+  "type": "house_lord_result",
+
+  "sanskrit": "दशमेशः शुभभावस्थो राजसम्मानं महत् फलम् ।\nकर्मसिद्धिः कीर्तिवृद्धिर्नृपप्रियतया युतः ॥\nपापस्थो वा पापयुतो राजद्वेषं व्ययं भयं ।\nकर्मविघ्नं यशोनाशं पापदृष्टौ विनिर्दिशेत् ॥",
+
+  "iast": "daśameśaḥ śubha-bhāvastho rāja-sammānaṃ mahat phalam,\nkarma-siddhiḥ kīrti-vṛddhir nṛpa-priyatayā yutaḥ.\npāpastho vā pāpa-yuto rāja-dveṣaṃ vyayaṃ bhayam,\nkarma-vighnaṃ yaśo-nāśaṃ pāpa-dṛṣṭau vinirdiśet.",
+
+  "english": "When the lord of the 10th house occupies benefic houses or associates with benefics, the native gains honor, status, recognition, and professional success. His actions succeed, his reputation expands, and he receives support from authorities and superiors. If the lord is placed in malefic houses or afflicted, the person faces career obstacles, loss of status, disputes with authorities, fear, setbacks, and instability in karma. The 10th lord determines profession, work, fame, authority, power, duties and karma alignment.",
+
+  "hindi": "यदि दशमेश शुभ भाव में हो या शुभ ग्रहों से युक्त/दृष्ट हो, तो व्यक्ति को राजकीय मान-सम्मान, पद-प्रतिष्ठा, उच्च स्थान, और कार्यों में सफलता मिलती है। यदि पापभाव में हो या पापग्रहों से पीड़ित हो, तो करियर में बाधाएँ, काम में रुकावट, वरिष्ठों से विवाद, प्रतिष्ठा में गिरावट और भय की स्थितियाँ उत्पन्न होती हैं। दशमेश कर्म, पेशा, सम्मान, और राजकीय सहयोग का प्रमुख संकेतक है।",
+
+  "classical_principles": {
+    "strong_positions": [
+      "Own sign → powerful karma results",
+      "Exaltation → major status and authority",
+      "Kendra (1, 4, 7, 10) → career rise",
+      "Trikona (5, 9) → rajayoga effects",
+      "Association with Sun, Jupiter, Mercury",
+      "10th lord in 5th/9th → great fame and success"
+    ],
+    "weak_positions": [
+      "Debilitation → career struggles",
+      "6th → disputes, excessive workload",
+      "8th → sudden career breaks",
+      "12th → job loss, foreign struggles",
+      "Affliction by Saturn, Rahu, Mars (harsh placement)",
+      "Conjunction with 6th, 8th, 12th lords"
+    ]
+  },
+
+  "positive_effects": [
+    "Career achievements",
+    "Success in professional undertakings",
+    "Authority, leadership, command",
+    "Recognition and fame",
+    "Support from government or seniors",
+    "Stable and honorable reputation",
+    "Favorable public image",
+    "Strong karma and purposeful actions"
+  ],
+
+  "negative_effects": [
+    "Career delays or failures",
+    "Conflicts with bosses or government",
+    "Loss of reputation",
+    "Instability in job or work",
+    "Scandals or public criticism",
+    "Fear, pressure, or overwork",
+    "Sudden fall from position",
+    "Struggles in managing responsibilities"
+  ],
+
+  "special_rules": [
+    "10th lord in Lagna → self-made success, strong ambition.",
+    "10th lord in 2nd → wealth through profession.",
+    "10th lord in 4th → government roles, public respect.",
+    "10th lord in 6th → service sector; overwork; struggles.",
+    "10th lord in 7th → business partnerships succeed.",
+    "10th lord in 9th → major rajayoga; divine grace in karma.",
+    "10th lord in 10th → exceptionally strong profession; leadership.",
+    "Afflicted 10th lord → unstable career, reputation issues."
+  ],
+
+  "recommended_remedies": [
+    "Worship Lord Surya or Vishnu",
+    "Recite Aditya Hridayam or Vishnu Sahasranama",
+    "Serve father, teachers, government officers",
+    "Donate wheat, jaggery, copper",
+    "Perform Surya Arghya daily"
+  ],
+
+  "source": {
+    "text": "Brihat Parashara Hora Shastra",
+    "chapter": "House Lord Effects — Dashama Bhava",
+    "verse_reference": "BPHS: Tenth Lord Results"
+  },
+
+  "metadata": {
+    "tags": [
+      "bphs",
+      "house_lords",
+      "profession",
+      "status",
+      "authority",
+      "government",
+      "karma",
+      "fame",
+      "recognition"
+    ],
+    "language": ["sa", "iast", "en", "hi"]
+  }
+}

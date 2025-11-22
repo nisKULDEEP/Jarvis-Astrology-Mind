@@ -1,0 +1,11 @@
+fastapi
+uvicorn[standard]
+pydantic
+requests
+python-dotenv
+google-generativeai
+geopy
+timezonefinder
+pytest
+# pyswisseph - install separately: pip install -e ./pyswisseph
+# flatlib - install separately: pip install --no-deps flatlib (works with newer pyswisseph)

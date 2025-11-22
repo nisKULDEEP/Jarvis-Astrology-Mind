@@ -1,0 +1,85 @@
+{
+  "id": "bphs_house_lord_6",
+  "house": 6,
+  "house_name": "Shatru • Roga • Rina Bhava (Enemies, Diseases, Debts)",
+  "type": "house_lord_result",
+
+  "sanskrit": "षष्ठेशः शुभस्थितो वा स्वोच्चत्रिकोणगेहगः ।\nऋणविच्छेदकारी स्यात् शौर्ययुक्तो जितारिपुः ॥\nदुष्टभावगतः पापैः पापकृत् दूषितो यदि ।\nरोगिणं ऋणदीनं च शत्रुदुःखसमन्वितम् ॥",
+
+  "iast": "ṣaṣṭheśaḥ śubha-sthito vā svōcca-trikoṇa-gehagaḥ,\nṛṇa-vicchedakārī syāt śaurya-yukto jitā-ripuḥ.\nduṣṭa-bhāva-gataḥ pāpaiḥ pāpakṛt dūṣito yadi,\nrogiṇaṃ ṛṇa-dīnaṃ ca śatru-duḥkha-samanvitam.",
+
+  "english": "If the lord of the 6th house occupies benefic houses such as Kendra, Trikona, its own sign or exaltation, the native overcomes enemies, destroys debts, remains courageous and victorious in conflicts. But if afflicted or placed in malefic houses, it causes disease, debts, poverty, fear from enemies, disputes, and service-related distress.",
+
+  "hindi": "यदि षष्ठेश केंद्र, त्रिकोण, स्वगृह या उच्च में हो, तो जातक शत्रुओं पर विजय पाता है, ऋणमुक्त होता है, साहसी और संघर्ष में सफल रहता है। यदि यह पापभावों में या पापदृष्ट हो, तो रोग, कर्ज, शत्रुता, मानसिक तनाव और सेवा/नौकरी से कष्ट देता है।",
+
+  "classical_principles": {
+    "strong_positions": [
+      "Kendra (1, 4, 7, 10)",
+      "Trikona (1, 5, 9)",
+      "Own sign",
+      "Exaltation",
+      "Association with benefics"
+    ],
+    "weak_positions": [
+      "8th house",
+      "12th house",
+      "Afflicted by Saturn, Rahu, Ketu or Mars",
+      "Hemmed between malefics"
+    ]
+  },
+
+  "positive_effects": [
+    "Victory over enemies and competitors",
+    "Ability to clear debts",
+    "Good health and resilience",
+    "Success in competitive exams",
+    "Strong service/administrative roles",
+    "Good ability in healing or managing crises",
+    "Fearlessness and courage"
+  ],
+
+  "negative_effects": [
+    "Chronic diseases",
+    "Debts, loans, financial struggles",
+    "Enemies causing mental stress",
+    "Litigation and disputes",
+    "Job/service instability",
+    "Fear, anxiety, or hidden opposition"
+  ],
+
+  "special_rules": [
+    "6th lord in 6th → excellent for defeating enemies; strong immunity.",
+    "6th lord in Lagna → courageous but prone to health fluctuations.",
+    "6th lord in 10th → government service; job pressure.",
+    "6th lord in 8th → chronic illness; debt traps.",
+    "Afflicted by Rahu → addictions or obsessive conflicts.",
+    "With Saturn → long-term struggles but eventual victory through discipline."
+  ],
+
+  "recommended_remedies": [
+    "Recite ‘ॐ ह्रीं नमः शिवाय’ or Maha Mrityunjaya Mantra",
+    "Feed stray animals on Saturdays",
+    "Avoid unnecessary disputes",
+    "Donate medicines for health-related karmic relief",
+    "Perform Navagraha Shanti if severely afflicted"
+  ],
+
+  "source": {
+    "text": "Brihat Parashara Hora Shastra",
+    "chapter": "House Lord Results — Shatru/ Roga Bhava",
+    "verse_reference": "BPHS: Sixth Lord Effects"
+  },
+
+  "metadata": {
+    "tags": [
+      "bphs",
+      "house_lords",
+      "enemies",
+      "diseases",
+      "debts",
+      "competition",
+      "service"
+    ],
+    "language": ["sa", "iast", "en", "hi"]
+  }
+}

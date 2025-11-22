@@ -1,0 +1,56 @@
+{
+  "id": "bphs_house_02_dhana",
+  "house": 2,
+  "name_sanskrit": "धन भाव",
+  "name_english": "2nd House — Dhana Bhava",
+  "type": "house_result",
+
+  "sanskrit": "धनं वाणीभोजनं जातकस्य द्वितीयस्थं भवनं च। कुलेऽपि संस्कारो धनेन सह निश्चीयते।",
+  "iast": "dhanaṃ vāṇī-bhojanaṃ jāṭakasya dvitīyasthaṃ bhavanaṃ ca. kule'pi saṃskāro dhanena saha niścīyate.",
+
+  "english": "The 2nd house governs wealth, speech, food, family upbringing, and accumulated resources. It reveals financial capacity, quality of speech, nourishment, early education, and cultural values.",
+  "hindi": "द्वितीय भाव धन, वाणी, भोजन, परिवार, संस्कार, और संचित संपत्ति का कारक है। यही भाव बताता है कि व्यक्ति की वित्तीय क्षमता, वाणी की गुणवत्ता, भोजन की आदतें और परिवारिक संस्कार कैसे होंगे।",
+
+  "core_significations": {
+    "wealth": ["accumulated wealth", "resources", "savings"],
+    "speech": ["voice quality", "truthfulness", "communication"],
+    "food": ["eating habits", "nourishment", "diet"],
+    "family": ["family values", "culture", "education received"],
+    "face": ["eyes", "teeth", "tongue", "mouth"]
+  },
+
+  "positive_results": [
+    "Good wealth accumulation",
+    "Sweet and influential speech",
+    "Strong family support and values",
+    "Good nourishment and healthy diet",
+    "Clarity in communication and learning"
+  ],
+
+  "negative_results": [
+    "Financial instability or weak savings",
+    "Harsh or deceitful speech",
+    "Weak family support or broken early upbringing",
+    "Eye or mouth-related health issues",
+    "Poor eating habits or addictions"
+  ],
+
+  "influence_rules": {
+    "benefic_in_2nd": "Increase wealth, cultured speech, good food habits, family harmony.",
+    "malefic_in_2nd": "Financial loss, speech problems, quarrels, bad eating habits, addictions.",
+    "2nd_lord_strong": "Wealth grows steadily, strong values, articulate speech.",
+    "2nd_lord_weak": "Unstable finances, family troubles, problems with food or speech."
+  },
+
+  "source": {
+    "text": "Brihat Parashara Hora Shastra",
+    "chapter": "Bhava Phala Adhyaya",
+    "verse_reference": "BPHS House 2 classical synthesis"
+  },
+
+  "metadata": {
+    "tags": ["dhana", "house_2", "wealth", "speech", "family", "bphs", "classical"],
+    "accuracy_classical": 100,
+    "language": ["sa", "iast", "en", "hi"]
+  }
+}

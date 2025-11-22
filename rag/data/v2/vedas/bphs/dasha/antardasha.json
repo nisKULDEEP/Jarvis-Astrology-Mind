@@ -1,0 +1,65 @@
+[
+  {
+    "id": "bphs_antardasha_system",
+    "source": "BPHS",
+    "chapter": "51-60",
+    "verse_start": null,
+    "verse_end": null,
+    "sanskrit": null,
+    "iast": "Antaradaśā",
+    "translation_en": "Antardasha (sub-period) is the subdivision of Mahadasha into 9 parts, following the same planetary sequence as Vimshottari Mahadasha. Each Mahadasha contains 9 Antardashas of all 9 planets in their prescribed order. The duration of each Antardasha is proportional to the years allocated to each planet in the Vimshottari system.",
+    "translation_hi": null,
+    "commentary_en": "BPHS Chapters 52-60 describe the effects of all 81 Antardasha combinations (9 Mahadashas × 9 Antardashas). The Antardasha sequence within any Mahadasha follows the Vimshottari order starting from the Mahadasha lord itself. Effects depend on the combined strength, placement, and mutual relationships of both the Mahadasha and Antardasha lords.",
+    "effects": "Antardasha refines the timing of events within a Mahadasha. The Antardasha lord modifies and colors the results of the Mahadasha lord. Favorable Antardashas can bring good results even in difficult Mahadashas, while unfavorable Antardashas can create challenges in otherwise good Mahadashas.",
+    "do": [],
+    "avoid": [],
+    "tags": ["dasha", "antardasha", "sub_period", "timing", "vimshottari"],
+    "keywords": ["antardasha", "sub_period", "dasha_subdivision", "timing_refinement", "planetary_combinations"],
+    "notes": {
+      "need_source": false,
+      "warnings": ["Full extraction of all 81 Antardasha combinations from BPHS Chapters 52-60 requires extensive parsing", "This entry provides system overview - detailed combinations available in source text"]
+    }
+  },
+  {
+    "id": "bphs_ch47_dasha_timing_principles",
+    "source": "BPHS",
+    "chapter": "47",
+    "verse_start": 3,
+    "verse_end": 4,
+    "sanskrit": null,
+    "iast": null,
+    "translation_en": "The effects of the Dashas of the Grahas are in accordance with their strength. The effects of a Grah in the first Dreshkan are realized at the commencement of the Dasha. The Grah in the second Dreshkan makes its effects felt in the middle of the Dasha. The effects of the Grah in the third Dreshkan are experienced at the end of the Dasha. If the Grah is retrograde, these effects would be in the reverse order. The Dasha effects of Rahu and Ketu, who are always retrograde, will always be realized in the reverse order.",
+    "translation_hi": null,
+    "commentary_en": "Dasha timing principles: (1) Strength of planet determines intensity of results. (2) Dreshkan (10-degree division) position determines timing within dasha - first dreshkan gives early results, second gives middle results, third gives late results. (3) Retrograde planets reverse this timing order. (4) Rahu and Ketu, being always retrograde, always give results in reverse order (end first, then middle, then beginning).",
+    "effects": "Understanding dreshkan placement and retrograde motion is crucial for accurate dasha prediction timing. Strong planets in first dreshkan give immediate results at dasha start. Retrograde planets delay early promises until dasha end.",
+    "do": [],
+    "avoid": [],
+    "tags": ["dasha", "timing", "dreshkan", "retrograde", "principles"],
+    "keywords": ["dasha_timing", "dreshkan", "retrograde", "early_results", "late_results", "strength"],
+    "notes": {
+      "need_source": false,
+      "warnings": ["Sanskrit verses not provided in source HTML"]
+    }
+  },
+  {
+    "id": "bphs_ch47_dasha_strength_factors",
+    "source": "BPHS",
+    "chapter": "47",
+    "verse_start": 5,
+    "verse_end": 6,
+    "sanskrit": null,
+    "iast": null,
+    "translation_en": "The effects are favourable, if at the commencement of the Dasha the Dasha Lord is in Lagn, in his exaltation, own, or a friendly Rāśi. The results are unfavourable, if the Dasha Lord is in Ari, Randhr, or Vyaya Bhava, in his debilitation, or in an inimical Rāśi.",
+    "translation_hi": null,
+    "commentary_en": "Core dasha strength factors: FAVORABLE - Dasha lord in 1st house (Lagna), exalted, in own sign, or in friendly sign. UNFAVORABLE - Dasha lord in 6th (enemies), 8th (death/transformation), or 12th (loss) house, debilitated, or in enemy sign. Birth chart placement determines fundamental dasha quality.",
+    "effects": "Dasha lord's natal placement is the primary determinant of dasha results. Even generally benefic planets give poor results if badly placed. Conversely, well-placed malefics can give good results during their dashas.",
+    "do": [],
+    "avoid": [],
+    "tags": ["dasha", "strength", "placement", "favorable", "unfavorable"],
+    "keywords": ["dasha_strength", "exaltation", "debilitation", "dusthana", "friendly_sign", "enemy_sign"],
+    "notes": {
+      "need_source": false,
+      "warnings": ["Sanskrit verses not provided in source HTML"]
+    }
+  }
+]

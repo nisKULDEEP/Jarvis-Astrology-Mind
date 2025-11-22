@@ -1,0 +1,44 @@
+[
+  {
+    "id": "bphs_nakshatra_system",
+    "source": "BPHS",
+    "chapter": "3",
+    "verse_start": null,
+    "verse_end": null,
+    "sanskrit": null,
+    "iast": "Nakṣatra",
+    "translation_en": "The 27 Nakshatras (lunar mansions) are: Ashvini, Bharani, Krittika, Rohini, Mrigasira, Ardra, Punarvasu, Pushya, Aslesha, Magha, Purvaphalguni, Uttaraphalguni, Hasta, Chitra, Swati, Vishaka, Anuradha, Jyeshtha, Mula, Purvashadha, Uttarashadha, Shravana, Dhanishtha, Satabhisha, Purvabhadra, Uttarabhadra, and Revati.",
+    "translation_hi": null,
+    "commentary_en": "Nakshatras are 13°20' divisions of the zodiac, each ruled by a planet. They are fundamental to Vedic astrology for birth time rectification, determining Vimshottari dasha starting point, muhurta (electional astrology), and understanding psychological/karmic patterns. Each nakshatra has unique characteristics including deity, gana (temperament), guna (quality), and specific significations.",
+    "effects": "The birth nakshatra (where Moon is placed) determines: (1) Starting Mahadasha in Vimshottari system, (2) Psychological temperament, (3) Life path and dharma, (4) Compatibility analysis, (5) Remedial measures. Each nakshatra carries specific karmic patterns from past lives.",
+    "do": [],
+    "avoid": [],
+    "tags": ["nakshatra", "lunar_mansion", "psychology"],
+    "keywords": ["nakshatra", "lunar_mansion", "27_divisions", "vimshottari", "birth_star"],
+    "notes": {
+      "need_source": false,
+      "warnings": ["Detailed nakshatra attributes (deities, ganas, planets, padas) require extraction from multiple BPHS sections and supplementary texts"]
+    }
+  },
+  {
+    "id": "bphs_nakshatra_lords",
+    "source": "BPHS",
+    "chapter": "46-60",
+    "verse_start": null,
+    "verse_end": null,
+    "sanskrit": null,
+    "iast": null,
+    "translation_en": "Nakshatra lords in Vimshottari sequence: Ketu (Ashvini, Magha, Mula), Venus (Bharani, Purvaphalguni, Purvashadha), Sun (Krittika, Uttaraphalguni, Uttarashadha), Moon (Rohini, Hasta, Shravana), Mars (Mrigasira, Chitra, Dhanishtha), Rahu (Ardra, Swati, Satabhisha), Jupiter (Punarvasu, Vishaka, Purvabhadra), Saturn (Pushya, Anuradha, Uttarabhadra), Mercury (Aslesha, Jyeshtha, Revati).",
+    "translation_hi": null,
+    "commentary_en": "Each planet lords over 3 nakshatras, creating a repeating cycle of 9 planets across 27 nakshatras. The nakshatra lord determines the starting Mahadasha and significantly influences the native's temperament and life experiences.",
+    "effects": "Nakshatra lordship affects dasha timing, psychological patterns, career inclinations, and life themes. The relationship between nakshatra lord and birth chart planets creates specific karmic patterns.",
+    "do": [],
+    "avoid": [],
+    "tags": ["nakshatra", "lords", "vimshottari", "dasha"],
+    "keywords": ["nakshatra_lords", "vimshottari_rulers", "dasha_sequence"],
+    "notes": {
+      "need_source": false,
+      "warnings": []
+    }
+  }
+]

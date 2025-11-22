@@ -1,0 +1,107 @@
+[
+  {
+    "id": "bphs_ch3_grahas_benefic_malefic",
+    "source": "BPHS",
+    "chapter": "3",
+    "verse_start": 11,
+    "verse_end": 13,
+    "sanskrit": null,
+    "iast": null,
+    "translation_en": "Among these, Sūrya, Śani, Maṅgala, decreasing Candra, Rāhu and Ketu are malefics, while the rest are benefics. Budha, however, is a malefic, if he joins a malefic. When Candra is ahead of Sūrya but within 120 degrees, she has medium strength. Between 120 to 240 degrees she is very auspicious. From 240 to 0 degrees she is bereft of strength. Waning Candra (Krishna Paksha, dark half) is a malefic and waxing Candra (Shukla Paksha, bright half) is a benefic. Should Candra be in conjunction with a benefic, or receiving an aspect from a benefic, she turns a benefic, even if in a waning state. If waning Candra and Budha are together, both are benefics.",
+    "translation_hi": null,
+    "commentary_en": "Classification of natural benefics and malefics. Natural malefics: Sun, Saturn, Mars, waning Moon, Rahu, Ketu. Natural benefics: waxing Moon, Mercury (conditional), Jupiter, Venus. Mercury becomes malefic when associated with malefics. Moon's benefic/malefic nature depends on lunar phase and associations.",
+    "effects": "Understanding benefic and malefic nature is fundamental for prediction. Malefics cause obstacles and difficulties but also provide strength and discipline. Benefics provide ease, support, and auspicious results.",
+    "do": [],
+    "avoid": [],
+    "tags": ["graha", "benefic", "malefic", "disposition", "classification"],
+    "keywords": ["natural_benefic", "natural_malefic", "waxing_moon", "waning_moon", "krishna_paksha", "shukla_paksha", "conditional"],
+    "notes": {
+      "need_source": false,
+      "warnings": ["Sanskrit verses not provided in source HTML"]
+    }
+  },
+  {
+    "id": "bphs_ch3_grahas_guna",
+    "source": "BPHS",
+    "chapter": "3",
+    "verse_start": 22,
+    "verse_end": 22,
+    "sanskrit": null,
+    "iast": null,
+    "translation_en": "Sattvic Grahas are the luminaries and Guru, Śukra and Budha are Rajasik, while Maṅgala and Śani are Tamasic.",
+    "translation_hi": null,
+    "commentary_en": "Planetary classification based on the three Gunas (qualities). Sattvic (purity, goodness): Sun, Moon, Jupiter. Rajasic (passion, activity): Venus, Mercury. Tamasic (inertia, darkness): Mars, Saturn.",
+    "effects": "Sattvic planets promote purity, spirituality, and wisdom. Rajasic planets drive worldly activity, desires, and material pursuits. Tamasic planets create inertia, obstacles, passion, and sometimes destruction or transformation.",
+    "do": [],
+    "avoid": [],
+    "tags": ["graha", "guna", "sattva", "rajas", "tamas", "disposition"],
+    "keywords": ["sattvic", "rajasic", "tamasic", "three_gunas", "spiritual_quality"],
+    "notes": {
+      "need_source": false,
+      "warnings": ["Sanskrit verses not provided in source HTML"]
+    }
+  },
+  {
+    "id": "bphs_ch3_grahas_gender",
+    "source": "BPHS",
+    "chapter": "3",
+    "verse_start": 19,
+    "verse_end": 19,
+    "sanskrit": null,
+    "iast": null,
+    "translation_en": "Budha and Śani are neuters. Candra and Śukra are females, while Sūrya, Maṅgala and Guru are males.",
+    "translation_hi": null,
+    "commentary_en": "Gender classification of planets. Masculine: Sun, Mars, Jupiter. Feminine: Moon, Venus. Neuter/Eunuch: Mercury, Saturn.",
+    "effects": "Gender influences significations related to relationships, progeny, and general life themes. Masculine planets indicate male relations and assertive energy, feminine planets indicate female relations and receptive energy, neuter planets indicate mixed or ambiguous matters.",
+    "do": [],
+    "avoid": [],
+    "tags": ["graha", "gender", "masculine", "feminine", "neuter", "disposition"],
+    "keywords": ["male", "female", "neuter", "eunuch", "gender_classification"],
+    "notes": {
+      "need_source": false,
+      "warnings": ["Sanskrit verses not provided in source HTML"]
+    }
+  },
+  {
+    "id": "bphs_ch3_grahas_cabinet",
+    "source": "BPHS",
+    "chapter": "3",
+    "verse_start": 14,
+    "verse_end": 15,
+    "sanskrit": null,
+    "iast": null,
+    "translation_en": "Of royal status are Sūrya and Candra, while Maṅgala is the Army chief. Prince-apparent is Budha. The ministerial Grahas are Guru and Śukra. Śani is a servant. Rāhu and Ketu form the Grah Army.",
+    "translation_hi": null,
+    "commentary_en": "Planetary hierarchy in the cosmic government. Kings: Sun and Moon. Army Chief: Mars. Prince/Heir: Mercury. Ministers: Jupiter and Venus. Servant: Saturn. Army: Rahu and Ketu.",
+    "effects": "This hierarchy determines relative strength and authority in matters. Royal planets have supreme authority, ministerial planets provide guidance and support, army provides force, servants execute orders.",
+    "do": [],
+    "avoid": [],
+    "tags": ["graha", "hierarchy", "cabinet", "royal_status", "disposition"],
+    "keywords": ["king", "minister", "prince", "army_chief", "servant", "hierarchy"],
+    "notes": {
+      "need_source": false,
+      "warnings": ["Sanskrit verses not provided in source HTML"]
+    }
+  },
+  {
+    "id": "bphs_ch3_grahas_governances",
+    "source": "BPHS",
+    "chapter": "3",
+    "verse_start": 12,
+    "verse_end": 13,
+    "sanskrit": null,
+    "iast": null,
+    "translation_en": "Sūrya is the soul of all. Candra is the mind. Maṅgala is one's strength. Budha is speech-giver, while Guru confers Knowledge and happiness. Śukra governs semen (potency), while Śani denotes grief.",
+    "translation_hi": null,
+    "commentary_en": "Core significations of planets in human life. Sun=Soul/Atma, Moon=Mind/Manas, Mars=Physical Strength, Mercury=Speech/Communication, Jupiter=Knowledge/Happiness, Venus=Reproductive Potency/Pleasure, Saturn=Grief/Suffering.",
+    "effects": "These are the primary karaka (significator) roles. Afflictions to these planets directly impact their respective domains in life.",
+    "do": [],
+    "avoid": [],
+    "tags": ["graha", "significations", "karaka", "governance", "disposition"],
+    "keywords": ["soul", "mind", "strength", "speech", "knowledge", "happiness", "semen", "potency", "grief"],
+    "notes": {
+      "need_source": false,
+      "warnings": ["Sanskrit verses not provided in source HTML"]
+    }
+  }
+]

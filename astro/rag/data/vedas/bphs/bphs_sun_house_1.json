@@ -1,0 +1,52 @@
+{
+  "id": "bphs_sun_house_1",
+  "planet": "Sun",
+  "house": 1,
+  "house_name": "Lagna (Ascendant / Tanu Bhava)",
+  "type": "planet_in_house",
+
+  "sanskrit": "लग्ने सूर्ये कृशः पीतः तीक्ष्णनेत्रोऽल्पजीवकः।\nदुर्बलं तन्मुखं चैव स्वार्थी च प्रकृतिर्भवेत् ॥",
+  "iast": "lagne sūrye kṛśaḥ pītaḥ tīkṣṇa-netro'lpajīvakaḥ,\ndurbalaṃ tanmukhaṃ caiva svārthī ca prakṛtir bhavet.",
+  
+  "english_literal": "With the Sun in the ascendant, the native will be lean, yellowish in complexion, sharp-eyed, short-lived, having weak constitution, and selfish by nature.",
+  
+  "english_commentary": "Sun in the 1st house makes the native authoritative, proud, ambitious, and strong-willed. The classical text warns of health issues, dryness, and ego. When strong and unafflicted, the native becomes a leader, royal, commanding, and influential. Affliction or debilitation causes health issues, headaches, eye troubles, and arrogance.",
+  
+  "hindi": "लग्न में सूर्य होने पर जातक दुबला, पीतवर्ण, तेज़ नज़र वाला, स्वास्थ्य में कमजोर और कुछ हद तक स्वार्थी स्वभाव का माना गया है। यदि सूर्य मजबूत हो तो नेतृत्व, प्रतिष्ठा, अधिकार और उन्नति देता है। यदि पापदृष्ट या नीच हो तो अहंकार, स्वास्थ्य समस्याएँ, आँखों में कष्ट आदि देता है।",
+
+  "positive_effects": [
+    "Strong leadership qualities",
+    "High confidence and authority",
+    "Royal nature, dignity, and ambition",
+    "Influence over others",
+    "Good willpower and determination",
+    "Administrative ability"
+  ],
+
+  "negative_effects": [
+    "Health problems (head, eyes, constitution)",
+    "Arrogance and ego",
+    "Dryness, heat-related issues",
+    "Self-centered tendencies",
+    "Conflict with father or authority"
+  ],
+
+  "special_yogas": [
+    "If Sun is exalted in Aries → Rajayoga, strong body, excellent leadership.",
+    "If Sun is in own sign Leo → Powerful personality, fame.",
+    "If Sun is debilitated in Libra → health issues, low confidence unless Neechabhanga occurs.",
+    "With benefic aspects (Jupiter, Moon) → dignity + compassion.",
+    "With malefic aspects → ego, aggression, health drains."
+  ],
+
+  "classical_references": {
+    "text": "Brihat Parashara Hora Shastra",
+    "chapter": "Graha in Bhavas",
+    "verse_reference": "BPHS — Sun in Lagna"
+  },
+
+  "metadata": {
+    "tags": ["sun", "lagna", "ascendant", "bphs", "graha_in_bhava"],
+    "language": ["sa", "iast", "en", "hi"]
+  }
+}

@@ -1,0 +1,81 @@
+{
+  "id": "bphs_house_lord_3",
+  "house": 3,
+  "house_name": "Sahaja Bhava (Courage, Siblings, Effort, Skills)",
+  "type": "house_lord_result",
+
+  "sanskrit": "तृतीयेशः केन्दोच्चस्वगृहे वा स्थितो भवेत्।\nधैर्ययुक्तो वीर्यवान् भ्रातृसुखसमन्वितः॥\nकुशलः कर्मसु नानेषु कीर्तिमान् लोकपूजितः।\nदुष्टभावगतः पापदृष्टो वा यदि भवेत्।\nभ्रातृवियोगो भयरोगादिदुःखमानवेत्॥",
+  "iast": "tṛtīyeśaḥ kendo’cca-svagṛhe vā sthito bhavet,\ndhairya-yukto vīryavān bhrātṛ-sukha-samanvitaḥ.\nkuśalaḥ karmasu nāneṣu kīrtimān loka-pūjitaḥ.\nduṣṭa-bhāva-gataḥ pāpa-dṛṣṭo vā yadi bhavet,\nbhrātṛ-viyogo bhaya-rogādi-duḥkham ānayet.",
+
+  "english": "If the lord of the 3rd house is placed in a Kendra, Trikona, exaltation, or own sign, the native becomes courageous, skillful, respected, and enjoys good relations with siblings. If afflicted or placed in dusthanas, it may cause separation from siblings, fear, health issues, and lack of initiative.",
+  "hindi": "यदि तृतीयेश केंद्र, त्रिकोण, उच्च या स्वगृह में स्थित हो तो जातक साहसी, कुशल, प्रसिद्ध और भ्रातृसुख से युक्त होता है। यदि तृतीयेश दुष्टभावों में हो या पापदृष्ट हो, तो भाई-बहनों से दूरी, भय, रोग तथा कर्म में बाधाएँ उत्पन्न होती हैं।",
+
+  "classical_principles": {
+    "strong_positions": [
+      "Kendra",
+      "Trikona",
+      "Own sign",
+      "Exaltation",
+      "3rd house itself (self-strength)"
+    ],
+    "weak_positions": [
+      "6th house",
+      "8th house",
+      "12th house",
+      "Debilitation",
+      "Afflicted by malefics"
+    ]
+  },
+
+  "positive_effects": [
+    "Strong willpower and initiative",
+    "Good relations with siblings",
+    "Success in skills, arts, communication, marketing",
+    "Courage in facing challenges",
+    "Travel and short journeys produce gain",
+    "Leadership in team-based activities"
+  ],
+
+  "negative_effects": [
+    "Conflict or separation from siblings",
+    "Lack of initiative or confidence",
+    "Fear, anxiety, or hesitation in actions",
+    "Failure in self-driven projects",
+    "Health issues related to lungs/arms/shoulders",
+    "Struggle to maintain consistency"
+  ],
+
+  "special_rules": [
+    "3rd lord in 3rd → Very strong courage and personal power.",
+    "3rd lord in 11th → Powerful combination for success and sibling harmony.",
+    "Afflicted 3rd lord → quarrels, loss of siblings, or strained relations.",
+    "3rd lord in 8th → Sudden events, secrecy in actions, or risky behavior.",
+    "Strong 3rd lord gives skills in writing, communication, media."
+  ],
+
+  "recommended_remedies": [
+    "Help siblings or cousins regularly",
+    "Chanting Mars or Mercury mantras (depending on the 3rd lord)",
+    "Avoiding impulsive actions or harsh communication",
+    "Performing charity to students or young artists",
+    "Strengthening the 3rd lord through mantra and meditation"
+  ],
+
+  "source": {
+    "text": "Brihat Parashara Hora Shastra",
+    "chapter": "House Lord Results — Sahaja Bhava",
+    "verse_reference": "BPHS: Third Lord Effects"
+  },
+
+  "metadata": {
+    "tags": [
+      "bphs",
+      "house_lords",
+      "sahaja",
+      "courage",
+      "siblings",
+      "efforts"
+    ],
+    "language": ["sa", "iast", "en", "hi"]
+  }
+}

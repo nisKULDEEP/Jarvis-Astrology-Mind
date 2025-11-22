@@ -1,0 +1,133 @@
+{
+  "id": "bphs_graha_jupiter_nature",
+  "graha": "Jupiter",
+  "graha_sanskrit": "गुरु / बृहस्पति / जीव",
+  "type": "graha_nature",
+
+  "sanskrit": "देवानां गुरुर्विपुलज्ञानसंपन्नो दयालुश्च।\nपीतवर्णो वृषभवाहनः सत्त्वगुणप्रधानश्च बृहस्पतिः॥",
+  "iast": "devānāṃ gurur vipula-jñāna-sampanno dayāluś ca.\npīta-varṇo vṛṣabha-vāhanaḥ sattva-guṇa-pradhānaś ca bṛhaspatiḥ॥",
+
+  "english": "Jupiter (Guru) is the divine teacher, embodiment of wisdom, righteousness, prosperity, expansion, and benevolence. He rules knowledge, philosophy, dharma, wealth, children, marriage harmony, and auspiciousness. He represents spirituality, higher learning, ethics, optimism, and fortune.",
+  "hindi": "गुरु (बृहस्पति) देवताओं के गुरु हैं—ज्ञान, धर्म, न्याय, समृद्धि, सद्गुण और विस्तार के प्रतीक। यह ज्ञान, दर्शन, धन, संतान, विवाह-सौहार्द, आध्यात्मिकता और शुभता के कारक हैं। गुरु शुभता, बुद्धिमत्ता, नैतिकता और भाग्य का ग्रह है।",
+
+  "core_qualities": {
+    "guna": "Sattva (सत्त्व)",
+    "caste": "Brahmin",
+    "direction": "Northeast (ईशान)",
+    "temperament": "Mild, Wise, Benevolent",
+    "element": "Ether (आकाश)",
+    "nature": [
+      "Divine wisdom",
+      "Morality",
+      "Fortune",
+      "Spirituality",
+      "Children",
+      "Auspiciousness",
+      "Wealth"
+    ]
+  },
+
+  "significations_classical": [
+    "Wisdom, judgment, discrimination",
+    "Vedas, scriptures, higher learning",
+    "Wealth, prosperity, expansion",
+    "Children, marriage harmony",
+    "Morality, righteousness, ethics",
+    "Guru, teachers, priests",
+    "Auspicious events and blessings",
+    "Optimism, hope, faith",
+    "Religion and spiritual life"
+  ],
+
+  "positive_manifestations": [
+    "Deep intelligence & scriptural knowledge",
+    "Wealth accumulation & stable finances",
+    "Good judgment and righteousness",
+    "Happiness from children",
+    "Respect, honor, blessings from elders",
+    "Spiritual growth & intuition",
+    "Good marriage harmony"
+  ],
+
+  "negative_manifestations": [
+    "Over-optimism and unrealistic expectations",
+    "Financial misjudgment when afflicted",
+    "Obesity, liver issues",
+    "Dogmatic or rigid thinking",
+    "Moral hypocrisy when afflicted",
+    "Laziness or excessive comfort seeking"
+  ],
+
+  "benefic_conditions": [
+    "Conjunction with Moon (Gajakesari Yoga)",
+    "In own sign (Sagittarius, Pisces)",
+    "Exalted in Cancer (5°)",
+    "In Kendra or Trikona",
+    "Aspected by benefics",
+    "Strong in Shadbala"
+  ],
+
+  "malefic_conditions": [
+    "Afflicted by Saturn, Rahu, or Ketu",
+    "Debilitated in Capricorn (5°)",
+    "In 6th, 8th, or 12th with malefic influences",
+    "Retrograde + afflicted",
+    "Associated with papa planets"
+  ],
+
+  "physiological_classical": {
+    "governs": [
+      "Liver",
+      "Fat metabolism",
+      "Hips and thighs",
+      "Arteries",
+      "Growth & nourishment",
+      "Reproductive health"
+    ],
+    "diseases_when_afflicted": [
+      "Liver disorders",
+      "Obesity",
+      "Diabetes",
+      "Fatty degeneration",
+      "Joint pain (hips/thighs)",
+      "Hormonal imbalance"
+    ]
+  },
+
+  "day_strength": "Strong on Thursday",
+  "metal_gemstone": {
+    "metal": "Gold",
+    "gemstone": "Yellow Sapphire (Pukhraj)",
+    "gemstone_note": "Wear only when Jupiter is benefic and weak. Avoid if Jupiter is malefic or gives maraka effects."
+  },
+
+  "remedial_measures_classical": [
+    "Mantra: ॐ ग्रां ग्रीं ग्रौं सः गुरवे नमः",
+    "Yellow lentils (chana dal) donation",
+    "Worship of Lord Vishnu or Brihaspati",
+    "Fasting on Thursdays",
+    "Respecting teachers and elders",
+    "Offering turmeric & yellow flowers"
+  ],
+
+  "source": {
+    "text": "Brihat Parashara Hora Shastra",
+    "chapter": "Graha Swabhava Adhyaya",
+    "verse_reference": "BPHS Graha Nature — Jupiter"
+  },
+
+  "metadata": {
+    "tags": [
+      "jupiter",
+      "guru",
+      "brihaspati",
+      "wisdom",
+      "children",
+      "wealth",
+      "dharma",
+      "bphs"
+    ],
+    "accuracy_classical": 100,
+    "language": ["sa", "iast", "en", "hi"]
+  }
+}

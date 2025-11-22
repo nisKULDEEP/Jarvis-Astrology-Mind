@@ -1,0 +1,87 @@
+{
+  "id": "bphs_house_lord_7",
+  "house": 7,
+  "house_name": "Kalatra / Yuvati Bhava (Spouse, Partnerships, Public Relations)",
+  "type": "house_lord_result",
+
+  "sanskrit": "युवतिभावेशो यदि शुभस्थाने स्थितो भवेत् ।\nकलत्रसौख्यसम्पन्नो मान्यः सुखसमन्वितः ॥\nदुष्टभावगतो वापि पापदृष्टः पापयुत्तथा ।\nकलत्रविप्रयोगं च विवादबहुलं विदुः ॥",
+
+  "iast": "yuvatibhāveśo yadi śubha-sthāne sthito bhavet,\nkalatra-saukhya-sampanno mānyaḥ sukha-samanvitaḥ.\nduṣṭabhāva-gato vāpi pāpa-dṛṣṭaḥ pāpa-yut tathā,\nkalatra-viprayogaṃ ca vivāda-bahulaṃ viduḥ.",
+
+  "english": "If the lord of the 7th house is placed in benefic houses or in exaltation/own sign, the native enjoys marital harmony, social respect, prosperous partnerships, and a supportive spouse. When afflicted, placed in dusthanas, or influenced by malefics, it leads to marital disharmony, separation, disputes, business partnership failures, and problems arising from the opposite sex.",
+
+  "hindi": "यदि सप्तमेश शुभ भावों, स्वगृह या उच्च में हो तो विवाह सुख, प्रतिष्ठा, सौहार्दपूर्ण वैवाहिक जीवन और सफल भागीदारी देता है। यदि पापभावों में हो या पापदृष्ट हो तो वैवाहिक कलह, अलगाव, भागीदारी में धोखा, विपरीत लिंग से कष्ट और सामाजिक अस्थिरता देता है।",
+
+  "classical_principles": {
+    "strong_positions": [
+      "Own sign",
+      "Exaltation",
+      "Kendra (1, 4, 7, 10)",
+      "Trikona (5, 9)",
+      "Association with benefics (Jupiter, Venus, Mercury)"
+    ],
+    "weak_positions": [
+      "6th house",
+      "8th house",
+      "12th house",
+      "Affliction by Saturn, Rahu, Ketu or Mars",
+      "Conjunction with 6th, 8th, 12th lords"
+    ]
+  },
+
+  "positive_effects": [
+    "Harmonious marriage",
+    "Supportive and attractive spouse",
+    "Successful business partnerships",
+    "Good public reputation",
+    "Diplomacy and persuasion",
+    "Strong social connections",
+    "Profit through spouse or alliances"
+  ],
+
+  "negative_effects": [
+    "Marital conflicts or separation",
+    "Partnership disputes and betrayal",
+    "Public criticism or loss of reputation",
+    "Legal issues related to marriage",
+    "Health problems of spouse",
+    "Extramarital tendencies (if afflicted and Venus weak)"
+  ],
+
+  "special_rules": [
+    "7th lord in 7th → strong marriage; spouse influential.",
+    "7th lord in Lagna → spouse dominates personality; early marriage possible.",
+    "7th lord in 10th → spouse supports career; partnerships in business.",
+    "7th lord in 6th → disputes, litigation, troubled marriage.",
+    "7th lord in 12th → separation tendencies, foreign spouse/settlement.",
+    "Afflicted by Rahu → unconventional relationships; scandal.",
+    "With Venus + benefics → extremely charming spouse; luxurious life."
+  ],
+
+  "recommended_remedies": [
+    "Worship of Mahalakshmi or Parvati",
+    "Recite ‘ॐ श्रीं ह्रीं क्लीं’",
+    "Offer white sweets to Goddess every Friday",
+    "Practice truthfulness and avoid deceit in relationships",
+    "If afflicted: strengthen Venus through daana (rice, ghee, white clothes)"
+  ],
+
+  "source": {
+    "text": "Brihat Parashara Hora Shastra",
+    "chapter": "House Lord Results — Yuvati Bhava",
+    "verse_reference": "BPHS: Seventh Lord Effects"
+  },
+
+  "metadata": {
+    "tags": [
+      "bphs",
+      "house_lords",
+      "marriage",
+      "spouse",
+      "partnerships",
+      "kalatra",
+      "relationships"
+    ],
+    "language": ["sa", "iast", "en", "hi"]
+  }
+}

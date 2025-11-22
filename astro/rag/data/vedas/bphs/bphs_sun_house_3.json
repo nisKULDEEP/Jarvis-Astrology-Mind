@@ -1,0 +1,51 @@
+{
+  "id": "bphs_sun_house_3",
+  "planet": "Sun",
+  "house": 3,
+  "house_name": "Bhratru Bhava (Third House)",
+  "type": "planet_in_house",
+
+  "sanskrit": "तृतीये सूर्ये जातकः पराक्रमी धैर्यवान् च।\nभ्रातृविरोधो भवति चित्ते च स्थैर्यम् अल्पं स्यात् ॥",
+  "iast": "tṛtīye sūrye jātakaḥ parākramī dhairyavān ca,\nbhrātṛ-virodho bhavati citte ca sthairyam alpaṃ syāt.",
+
+  "english_literal": "When the Sun occupies the third house, the native becomes courageous and bold, but experiences conflict with brothers and has mental restlessness.",
+  
+  "english_commentary": "Sun in the 3rd house enhances courage, leadership, initiative, communication skills, and desire for recognition. It creates a pioneering personality. However, Sun's heat may cause ego clashes with siblings and mental restlessness if afflicted. Strong Sun brings fame through writing, communication, or independent ventures.",
+  
+  "hindi": "तृतीय भाव में सूर्य होने पर जातक पराक्रमी, साहसी और नेतृत्व गुणों वाला होता है। लेकिन भाइयों-बहनों से मतभेद उत्पन्न हो सकते हैं। मन में अस्थिरता या बेचैनी हो सकती है। शुभ सूर्य होने पर लेखन, संचार और स्वतंत्र पेशों में सफलता देता है।",
+
+  "positive_effects": [
+    "Great courage and initiative",
+    "Leadership in communication, media, writing",
+    "Ability to take bold decisions",
+    "Strong willpower and self-confidence",
+    "Success in independent ventures"
+  ],
+
+  "negative_effects": [
+    "Ego clashes with siblings",
+    "Mental restlessness",
+    "Over-assertiveness in communication",
+    "Short-tempered responses",
+    "Lack of cooperation within family if afflicted"
+  ],
+
+  "special_yogas": [
+    "Sun in Aries → Extremely courageous, powerful communicator",
+    "Sun in Leo → Fame through self-effort, independent success",
+    "Sun in Libra → Weak courage, fear of taking risks",
+    "With Mars → Great warrior energy, strong siblings gain",
+    "With Saturn → Sibling tension, hard struggles"
+  ],
+
+  "classical_references": {
+    "text": "Brihat Parashara Hora Shastra",
+    "chapter": "Graha in Bhavas",
+    "verse_reference": "BPHS — Sun in 3rd House"
+  },
+
+  "metadata": {
+    "tags": ["sun", "3rd_house", "courage", "siblings", "communication", "bphs"],
+    "language": ["sa", "iast", "en", "hi"]
+  }
+}

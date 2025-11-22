@@ -1,0 +1,55 @@
+{
+  "id": "bphs_house_01_lagna",
+  "house": 1,
+  "name_sanskrit": "लग्न",
+  "name_english": "Ascendant (Lagna)",
+  "type": "house_result",
+
+  "sanskrit": "लग्नं देहस्वभावजातकस्य मूलकारणम्। यत्र लग्नं तत्र देहबलं रूपं च विनिर्णीयते।",
+  "iast": "lagnaṃ deha-svabhāva-jātakasya mūla-kāraṇam. yatra lagnaṃ tatra deha-balaṃ rūpaṃ ca vinirṇīyate.",
+  
+  "english": "The Ascendant forms the foundation of the body, nature, and the native’s inherent traits. Lagna determines physical strength, appearance, temperament, vitality, and the overall quality of birth.",
+  "hindi": "लग्न शरीर, स्वभाव, प्रकृति और जन्म की मूल गुणवत्ता का आधार है। इसी से रूप, बल, तेज, स्वभाव और जीवन की दिशा का निर्धारण होता है।",
+
+  "core_significations": {
+    "body": ["physical form", "complexion", "height", "build"],
+    "mind": ["temperament", "self-identity", "personality"],
+    "health": ["vitality", "constitution", "immunity"],
+    "life": ["general fortune", "life direction", "beginning of life"]
+  },
+
+  "positive_results": [
+    "Strong health and vitality",
+    "Attractive personality",
+    "Good confidence and decisiveness",
+    "Clarity in thoughts and actions",
+    "General good fortune and auspicious beginnings"
+  ],
+
+  "negative_results": [
+    "Weak constitution if afflicted",
+    "Low confidence or unstable personality",
+    "Chronic health issues from birth",
+    "Confusion or lack of direction in life",
+    "Poor physical endurance"
+  ],
+
+  "influence_rules": {
+    "benefic_in_lagna": "Enhances vitality, charm, confidence, intelligence, and general success.",
+    "malefic_in_lagna": "Causes health issues, frustration, physical weakness, fear, or distortion of personality.",
+    "lagna_lord_strong": "Native becomes powerful, influential, respected, and prosperous.",
+    "lagna_lord_weak": "Native faces struggles in health, identity, career direction, and personal stability."
+  },
+
+  "source": {
+    "text": "Brihat Parashara Hora Shastra",
+    "chapter": "Bhava Phala Adhyaya",
+    "verse_reference": "BPHS House 1 summary (classical synthesis)"
+  },
+
+  "metadata": {
+    "tags": ["lagna", "ascendant", "house_1", "bphs", "classical"],
+    "accuracy_classical": 100,
+    "language": ["sa", "iast", "en", "hi"]
+  }
+}

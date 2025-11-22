@@ -1,0 +1,83 @@
+{
+  "id": "bphs_house_lord_4",
+  "house": 4,
+  "house_name": "Sukha Bhava (Mother, Home, Comforts, Education, Vehicles)",
+  "type": "house_lord_result",
+
+  "sanskrit": "चतुर्थेशो केन्द्रत्रिकोणोच्चस्वगृहे स्थितः।\nसुखसम्पन्नो भवन्तीष्टमातृस्नेहसमन्वितः॥\nविद्यायुक्तो वाहनागारसंपन्नो भवन्ति च।\nदुष्टभावस्थितो पापदृष्टो वा यदि भवेत्।\nमातृवियोगो गृहक्लेशो दुःखमानयेत्॥",
+  "iast": "caturtheśo kendra-trikoṇocca-svagṛhe sthitaḥ,\nsukha-sampanno bhavanty iṣṭa-mātṛ-sneha-samanvitaḥ.\nvidyā-yukto vāhanāgāra-sampanno bhavati ca.\nduṣṭabhāva-sthito pāpa-dṛṣṭo vā yadi bhavet,\nmātṛ-viyogo gṛha-kleśo duḥkham ānayet.",
+
+  "english": "If the lord of the 4th house is placed in a Kendra, Trikona, exalted or in its own sign, the native is blessed with maternal happiness, property, conveyances, good education, and comforts. When afflicted or placed in dusthanas, it causes loss of domestic peace, issues with property, separation from mother, and instability in home life.",
+  "hindi": "यदि चतुर्थेश केंद्र, त्रिकोण, उच्च या स्वगृह में हो, तो जातक मातृसुख, संपत्ति, वाहन, गृह-सुख और उत्तम शिक्षा से संपन्न होता है। यदि यह दुष्टभावों में स्थित हो या पापदृष्ट हो, तो मातृवियोग, संपत्ति विवाद, गृहकलह और मानसिक अशांति होती है।",
+
+  "classical_principles": {
+    "strong_positions": [
+      "Kendra (1,4,7,10)",
+      "Trikona (1,5,9)",
+      "Exaltation",
+      "Own sign",
+      "4th house itself (Sukha Bhava strength)"
+    ],
+    "weak_positions": [
+      "6th house (debts, disputes)",
+      "8th house (obstacles, hidden troubles)",
+      "12th house (loss, expenses)",
+      "Debilitation",
+      "Malefic conjunctions"
+    ]
+  },
+
+  "positive_effects": [
+    "Strong mother-child bond",
+    "Possession of property, land, home, vehicles",
+    "Peaceful and comfortable domestic life",
+    "Success in education, learning, academics",
+    "Well-decorated and prosperous home",
+    "Good mental stability and emotional grounding",
+    "Success in agriculture, real-estate, vehicles"
+  ],
+
+  "negative_effects": [
+    "Property disputes or loss of home",
+    "Mother’s ill-health or emotional distance",
+    "Domestic quarrels & lack of peace",
+    "Interruptions in education",
+    "Unstable mental state or anxiety",
+    "Problems with vehicles or real-estate"
+  ],
+
+  "special_rules": [
+    "4th lord in 4th → best for home peace, mother, property.",
+    "4th lord in 10th → strong career + public respect + stable home.",
+    "4th lord in 8th → danger to mother, property losses, emotional instability.",
+    "4th lord with Moon (benefic) → enhances maternal blessings.",
+    "4th lord afflicted by Rahu/Ketu → sudden property issues, relocations."
+  ],
+
+  "recommended_remedies": [
+    "Serve and respect mother",
+    "Donate white items (rice, milk) on Mondays",
+    "Chant Chandra mantra (ॐ सोम सोमाय नमः)",
+    "Avoid harsh speech at home",
+    "Strengthen house peace via meditation & vastu cleanliness"
+  ],
+
+  "source": {
+    "text": "Brihat Parashara Hora Shastra",
+    "chapter": "House Lord Results — Sukha Bhava",
+    "verse_reference": "BPHS: Fourth Lord Effects"
+  },
+
+  "metadata": {
+    "tags": [
+      "bphs",
+      "house_lords",
+      "sukha",
+      "mother",
+      "property",
+      "vehicles",
+      "education"
+    ],
+    "language": ["sa", "iast", "en", "hi"]
+  }
+}

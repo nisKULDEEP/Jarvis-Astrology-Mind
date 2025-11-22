@@ -1,0 +1,84 @@
+{
+  "id": "bphs_house_lord_5",
+  "house": 5,
+  "house_name": "Putra Bhava (Children, Intelligence, Purva-Punya, Creativity)",
+  "type": "house_lord_result",
+
+  "sanskrit": "पञ्चमेशः केन्द्रत्रिकोणोच्चस्वगृहे स्थितः ।\nविद्यावान् सुतसमृद्धिश्च प्राज्ञो मन्त्रोक्तसिद्धिमान् ॥\nपापकृत् दूषितो दोषैः पापभावगतो यदि ।\nसुतदोषं च विद्याहानिं बुद्धिनाशं प्रयच्छति ॥",
+
+  "iast": "pañcameśaḥ kendra-trikoṇocca-svagṛhe sthitaḥ,\nvidyāvān suta-samṛddhiś ca prājño mantrōkta-siddhimān.\npāpakṛt dūṣito doṣaiḥ pāpa-bhāvagato yadi,\nsuta-doṣaṃ ca vidyā-hāniṃ buddhi-nāśaṃ prayacchati.",
+
+  "english": "If the lord of the 5th house is placed in a Kendra, Trikona, exalted or in its own sign, the native becomes intelligent, blessed with children, creative, fortunate, and capable of mantra siddhi. When afflicted or placed in malefic houses, it gives issues related to children, loss of education, poor judgment, and obstacles in learning or creativity.",
+
+  "hindi": "यदि पंचमेश केंद्र, त्रिकोण, उच्च या स्वगृह में हो, तो जातक बुद्धिमान, संतान-सुख से सम्पन्न, रचनात्मक, भाग्यवान और मंत्र-सिद्धि वाला होता है। यदि यह पापभावों में हो या पापदृष्ट हो, तो संतान-समस्या, शिक्षा में बाधा, बुद्धिहीनता और मानसिक अस्थिरता होती है।",
+
+  "classical_principles": {
+    "strong_positions": [
+      "Kendra (1,4,7,10)",
+      "Trikona (1,5,9)",
+      "Exaltation sign",
+      "Own sign/self-house placement",
+      "Association with benefics (Jupiter, Venus, Moon)"
+    ],
+    "weak_positions": [
+      "6th house (disease, disputes)",
+      "8th house (obstacles, chronic problems)",
+      "12th house (loss, sorrow)",
+      "Conjunction with malefics (Rahu, Ketu, Saturn, Mars) when not friendly"
+    ]
+  },
+
+  "positive_effects": [
+    "Good children and happiness from progeny",
+    "Strong intelligence and memory",
+    "Success in education and competitive exams",
+    "Creativity, performing arts, writing skills",
+    "Purva-Punya (past-life merit) support",
+    "Mantra Siddhi and spiritual inclination",
+    "Good moral values, fame in arts or knowledge"
+  ],
+
+  "negative_effects": [
+    "Children-related problems (delay, illness, distance)",
+    "Educational hurdles or interruptions",
+    "Poor judgment, emotional immaturity",
+    "Mental instability or confusion",
+    "Problems in love affairs",
+    "Lack of creativity or anxiety in learning"
+  ],
+
+  "special_rules": [
+    "5th lord in 5th → extremely auspicious; strong children, intelligence, fortune.",
+    "5th lord in 9th → ‘Maha-Rajayoga’; fortune from Purva-Punya.",
+    "5th lord in 7th → love marriage, creative partnerships.",
+    "5th lord in 8th → danger or troubles to children.",
+    "5th lord with Jupiter → excellent for education & children.",
+    "Afflicted by Rahu/Ketu → mental instability, unusual romance/love issues."
+  ],
+
+  "recommended_remedies": [
+    "Chant ‘ॐ नमो भगवते वासुदेवाय’ daily",
+    "Donate yellow items on Thursdays",
+    "Serve children and teachers",
+    "Strengthen Jupiter through mantra or fasting",
+    "Avoid intoxicants to protect intelligence"
+  ],
+
+  "source": {
+    "text": "Brihat Parashara Hora Shastra",
+    "chapter": "House Lord Results — Putra Bhava",
+    "verse_reference": "BPHS: Fifth Lord Effects"
+  },
+
+  "metadata": {
+    "tags": [
+      "bphs",
+      "house_lords",
+      "children",
+      "education",
+      "intelligence",
+      "purva_punya"
+    ],
+    "language": ["sa", "iast", "en", "hi"]
+  }
+}

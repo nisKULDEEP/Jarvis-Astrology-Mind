@@ -1,0 +1,101 @@
+[
+  {
+    "karana": "Bava",
+    "number": 1,
+    "effects": "Stable and grounded period. Supports new beginnings, small purchases, and family-related work.",
+    "today_do": ["Start routine work", "Begin new tasks", "Good for family activities"],
+    "today_avoid": ["Procrastination"],
+    "tags": ["stable", "progress", "family"],
+    "origin": "Brihat Samhita"
+  },
+  {
+    "karana": "Balava",
+    "number": 2,
+    "effects": "Good for planning, creativity, and long-term work. Mind is clear and active.",
+    "today_do": ["Plan long-term goals", "Creative tasks", "Study or research"],
+    "today_avoid": ["Overthinking"],
+    "tags": ["planning", "creativity", "clarity"],
+    "origin": "Phaladeepika"
+  },
+  {
+    "karana": "Kaulava",
+    "number": 3,
+    "effects": "Cooperative and friendly period. Favorable for partnership or teamwork.",
+    "today_do": ["Meetings", "Joint ventures", "Relationship activities"],
+    "today_avoid": ["Arguments"],
+    "tags": ["cooperation", "relationships", "teamwork"],
+    "origin": "Saravali"
+  },
+  {
+    "karana": "Taitila",
+    "number": 4,
+    "effects": "Supports confidence, courage, and executing pending tasks.",
+    "today_do": ["Complete pending work", "Courageous actions"],
+    "today_avoid": ["Impulsive risks"],
+    "tags": ["confidence", "completion"],
+    "origin": "Brihat Parashara Hora Shastra"
+  },
+  {
+    "karana": "Garaja",
+    "number": 5,
+    "effects": "Encourages discipline and structure. Best for legal, formal, or documentation work.",
+    "today_do": ["Legal work", "Documentation", "Organizing tasks"],
+    "today_avoid": ["Carelessness"],
+    "tags": ["discipline", "organization", "legal"],
+    "origin": "Phaladeepika"
+  },
+  {
+    "karana": "Vanija",
+    "number": 6,
+    "effects": "Excellent for finance, business, negotiations, purchases, and trade.",
+    "today_do": ["Business meetings", "Negotiations", "Financial planning"],
+    "today_avoid": ["Hasty spending"],
+    "tags": ["business", "trade", "finance"],
+    "origin": "Saravali"
+  },
+  {
+    "karana": "Vishti",
+    "number": 7,
+    "effects": "Most challenging karana. Brings obstacles, pressure, delays, stress. Avoid new beginnings.",
+    "today_do": ["Meditation", "Routine tasks only"],
+    "today_avoid": ["Starting new work", "Travel", "Major decisions"],
+    "tags": ["obstacles", "avoid", "stress"],
+    "origin": "Brihat Samhita"
+  },
+  {
+    "karana": "Shakuni",
+    "number": 8,
+    "effects": "Good for analysis, strategy, investigation. Favorable for research and planning.",
+    "today_do": ["Strategy making", "Research work", "Problem solving"],
+    "today_avoid": ["Rushed decisions"],
+    "tags": ["strategy", "analysis", "research"],
+    "origin": "Phaladeepika"
+  },
+  {
+    "karana": "Chatushpada",
+    "number": 9,
+    "effects": "Supports spiritual progress, rituals, temple visits, and grounding energy.",
+    "today_do": ["Meditation", "Temple visit", "Spiritual reading"],
+    "today_avoid": ["Arguments"],
+    "tags": ["spirituality", "peace"],
+    "origin": "Saravali"
+  },
+  {
+    "karana": "Naga",
+    "number": 10,
+    "effects": "Heavy and intense period. Brings deep emotional reactions. Best for inner work.",
+    "today_do": ["Shadow work", "Healing rituals"],
+    "today_avoid": ["Major decisions", "Sensitive conversations"],
+    "tags": ["intensity", "healing"],
+    "origin": "Brihat Samhita"
+  },
+  {
+    "karana": "Kimstughna",
+    "number": 11,
+    "effects": "Highly auspicious karana. Excellent for all good work, new beginnings, relationships, and wealth activities.",
+    "today_do": ["New beginnings", "Important decisions", "Financial planning"],
+    "today_avoid": [],
+    "tags": ["auspicious", "success", "new beginnings"],
+    "origin": "Brihat Parashara Hora Shastra"
+  }
+]

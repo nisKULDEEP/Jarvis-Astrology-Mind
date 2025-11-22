@@ -1,0 +1,149 @@
+[
+  {
+    "id": "phaladeepika_ch2_surya_physical",
+    "source": "Phaladeepika",
+    "chapter": "2",
+    "verse_start": 8,
+    "verse_end": 8,
+    "sanskrit": null,
+    "iast": "Sūrya",
+    "translation_en": "The temperament of the Sun is bilious. He has strong bones in his body. He has scanty hair. He has a dark red form. His eyes are of reddish-brown color. He is dressed in red colored clothes. His body is square built. He is brave and possesses massive arms.",
+    "translation_hi": null,
+    "commentary_en": "Sun's physical attributes from Phaladeepika: Bilious (Pitta) constitution, strong skeletal structure, sparse hair, dark red complexion, reddish-brown eyes, red clothing preference, square/stocky build, bravery, and strong arms. These traits manifest when Sun is strong in ascendant or as ascendant lord.",
+    "effects": "Natives with strong Sun influence exhibit: bilious temperament, strong bones, scanty hair (tendency to baldness), reddish complexion, reddish-brown eyes, square muscular build, brave nature, and physical strength.",
+    "do": [],
+    "avoid": [],
+    "tags": ["graha", "surya", "physical_traits", "appearance", "temperament"],
+    "keywords": ["sun", "bilious", "pitta", "red_eyes", "square_body", "scanty_hair", "brave", "strong_bones"],
+    "notes": {
+      "need_source": false,
+      "warnings": ["Sanskrit verses not provided in PDF"]
+    }
+  },
+  {
+    "id": "phaladeepika_ch2_chandra_physical",
+    "source": "Phaladeepika",
+    "chapter": "2",
+    "verse_start": 9,
+    "verse_end": 9,
+    "sanskrit": null,
+    "iast": "Candra",
+    "translation_en": "The body of the Moon is huge. She is young as well as old. She is lean and thin and white. Her eyes are attractive and her hair is black and thin. She has jurisdiction over blood. She is soft-spoken. She is dressed in white colored clothes and possesses fair complexion. She is mild in temperament and has wind and phlegm in her composition.",
+    "translation_hi": null,
+    "commentary_en": "Moon's physical attributes: Large body but lean, youthful yet mature appearance, white/fair complexion, attractive eyes, black thin hair, governs blood, soft speech, white clothing, mild temperament, Vata-Kapha (wind and phlegm) constitution.",
+    "effects": "Natives with strong Moon influence exhibit: large yet lean frame, fair complexion, attractive eyes, black thin hair, soft pleasant voice, mild gentle nature, and Vata-Kapha constitution affecting circulation and fluids.",
+    "do": [],
+    "avoid": [],
+    "tags": ["graha", "chandra", "physical_traits", "appearance", "temperament"],
+    "keywords": ["moon", "fair_complexion", "attractive_eyes", "soft_spoken", "vata_kapha", "wind", "phlegm", "blood"],
+    "notes": {
+      "need_source": false,
+      "warnings": ["Sanskrit verses not provided in PDF"]
+    }
+  },
+  {
+    "id": "phaladeepika_ch2_mangala_physical",
+    "source": "Phaladeepika",
+    "chapter": "2",
+    "verse_start": 10,
+    "verse_end": 10,
+    "sanskrit": null,
+    "iast": "Maṅgala",
+    "translation_en": "Mars has lean waist. His hair is curly and bright. There is cruelty (fierceness) in his look. He has a cruel nature and is bilious. He is dressed in red clothes and his body has a red hue. He is wrathful but exceedingly generous. He looks youthful and has jurisdiction over marrow in the body.",
+    "translation_hi": null,
+    "commentary_en": "Mars' physical attributes: Lean waist, curly bright hair, fierce look, cruel/aggressive nature, bilious (Pitta) constitution, red clothing and complexion, anger-prone but generous, youthful appearance even in old age, governs bone marrow. Phaladeepika notes that strong Mars in ascendant maintains youthful appearance.",
+    "effects": "Natives with strong Mars influence exhibit: slim waist, curly hair, fierce penetrating gaze, aggressive nature, red complexion, bilious constitution, youthful appearance, generous despite anger, and strong marrow/immunity.",
+    "do": [],
+    "avoid": [],
+    "tags": ["graha", "mangala", "physical_traits", "appearance", "temperament"],
+    "keywords": ["mars", "lean_waist", "curly_hair", "fierce_look", "bilious", "pitta", "red_complexion", "youthful", "marrow", "generous"],
+    "notes": {
+      "need_source": false,
+      "warnings": ["Sanskrit verses not provided in PDF"]
+    }
+  },
+  {
+    "id": "phaladeepika_ch2_budha_physical",
+    "source": "Phaladeepika",
+    "chapter": "2",
+    "verse_start": 11,
+    "verse_end": 11,
+    "sanskrit": null,
+    "iast": "Budha",
+    "translation_en": "Mercury is green like Durva (a kind of grass). There is mixture of wind, bile and phlegm in his composition. His body is full of veins. He is soft-spoken by nature. He has a balanced built (that is, his limbs are in even proportion). He is fond of fun and frolic. He governs the skin.",
+    "translation_hi": null,
+    "commentary_en": "Mercury's physical attributes: Green complexion like Durva grass, Tridosha constitution (balanced Vata-Pitta-Kapha), prominent veins, soft speech, well-proportioned symmetrical body, fun-loving playful nature, governs skin. The balanced constitution indicates versatility and adaptability.",
+    "effects": "Natives with strong Mercury influence exhibit: greenish complexion, balanced proportionate build, visible veins, soft pleasant speech, playful fun-loving nature, good skin, and balanced tridosha constitution.",
+    "do": [],
+    "avoid": [],
+    "tags": ["graha", "budha", "physical_traits", "appearance", "temperament"],
+    "keywords": ["mercury", "green_complexion", "tridosha", "balanced", "soft_spoken", "veins", "skin", "playful", "proportionate"],
+    "notes": {
+      "need_source": false,
+      "warnings": ["Sanskrit verses not provided in PDF"]
+    }
+  },
+  {
+    "id": "phaladeepika_ch2_guru_physical",
+    "source": "Phaladeepika",
+    "chapter": "2",
+    "verse_start": 12,
+    "verse_end": 12,
+    "sanskrit": null,
+    "iast": "Guru",
+    "translation_en": "Jupiter has a body with a yellowish hue. His eyes and hair are brown. His chest is firm and elevated. He has a huge body. Phlegm is predominant in his composition. He is very intelligent. His voice is like that of a lion or the sound of a conch. He is always after wealth.",
+    "translation_hi": null,
+    "commentary_en": "Jupiter's physical attributes: Yellowish body color, brown eyes and hair, prominent broad chest, large heavy body, Kapha (phlegmatic) constitution, high intelligence, deep resonant voice like lion's roar or conch sound, inclined toward wealth accumulation. Jupiter's karaka status for wealth is reflected in physical traits.",
+    "effects": "Natives with strong Jupiter influence exhibit: yellowish complexion, brown eyes and hair, broad elevated chest, large heavy frame, phlegmatic constitution, exceptional intelligence, deep commanding voice, and wealth-consciousness.",
+    "do": [],
+    "avoid": [],
+    "tags": ["graha", "guru", "physical_traits", "appearance", "temperament"],
+    "keywords": ["jupiter", "yellowish_hue", "brown_eyes", "elevated_chest", "huge_body", "kapha", "phlegm", "intelligent", "lion_voice", "wealth"],
+    "notes": {
+      "need_source": false,
+      "warnings": ["Sanskrit verses not provided in PDF"]
+    }
+  },
+  {
+    "id": "phaladeepika_ch2_shukra_physical",
+    "source": "Phaladeepika",
+    "chapter": "2",
+    "verse_start": 13,
+    "verse_end": 13,
+    "sanskrit": null,
+    "iast": "Śukra",
+    "translation_en": "Venus is dressed in clothes of various colors. He possesses curly hair. He has a huge body with similar limbs. Phlegm and wind are predominant in his composition. His body is of the color of Durva sprout. He has a very beautiful appearance. He has broad eyes. He has well maintained his virile power.",
+    "translation_hi": null,
+    "commentary_en": "Venus' physical attributes: Multicolored clothing preference, curly hair, large body with proportionate limbs, Vata-Kapha (wind and phlegm) constitution, greenish color like Durva grass sprouts, exceptionally beautiful appearance, broad expressive eyes, strong sexual potency. Venus' jurisdiction over semen is reflected in maintained virility.",
+    "effects": "Natives with strong Venus influence exhibit: love of varied colorful clothing, curly hair, large proportionate build, greenish complexion, exceptional beauty, broad attractive eyes, sexual vitality, and Vata-Kapha constitution.",
+    "do": [],
+    "avoid": [],
+    "tags": ["graha", "shukra", "physical_traits", "appearance", "temperament"],
+    "keywords": ["venus", "multicolor_clothes", "curly_hair", "beautiful", "broad_eyes", "green_complexion", "vata_kapha", "virile", "sexual_power"],
+    "notes": {
+      "need_source": false,
+      "warnings": ["Sanskrit verses not provided in PDF"]
+    }
+  },
+  {
+    "id": "phaladeepika_ch2_shani_physical",
+    "source": "Phaladeepika",
+    "chapter": "2",
+    "verse_start": 14,
+    "verse_end": 14,
+    "sanskrit": null,
+    "iast": "Śani",
+    "translation_en": "Saturn is lame. His eyes are deep set. He has a large but lean body full of veins. He is lazy by nature. The color of his body is black. There is predominance of wind in his composition. He is hard hearted and backbiter. He is dull-headed. His teeth and nails are large. His hair and limbs are stiff. He is impure. He has a fierce appearance and is ill tempered by nature. He is dressed in black clothes. He looks old.",
+    "translation_hi": null,
+    "commentary_en": "Saturn's physical attributes: Lame/limping gait, deep-set eyes, large but emaciated frame with prominent veins, lazy temperament, black complexion, Vata (wind) constitution dominating, hard-hearted cruel nature, backbiting tendency, dull intellect, large teeth and nails, stiff hair and limbs, impure/unclean, fierce look, bad temper, black clothing, aged appearance. Saturn's malefic nature fully reflected in physical manifestation.",
+    "effects": "Natives with strong Saturn influence exhibit: limping or awkward gait, sunken eyes, tall lean body, visible veins, lazy nature, dark/black complexion, Vata constitution, hardness, large teeth/nails, stiff movements, aged appearance, and tendency toward impurity.",
+    "do": [],
+    "avoid": [],
+    "tags": ["graha", "shani", "physical_traits", "appearance", "temperament"],
+    "keywords": ["saturn", "lame", "deep_set_eyes", "lean_body", "black_complexion", "vata", "lazy", "hard_hearted", "old_appearance", "fierce"],
+    "notes": {
+      "need_source": false,
+      "warnings": ["Sanskrit verses not provided in PDF"]
+    }
+  }
+]

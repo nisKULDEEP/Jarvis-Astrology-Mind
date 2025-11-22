@@ -1,0 +1,95 @@
+{
+  "id": "bphs_house_lord_11",
+  "house": 11,
+  "house_name": "Labha Bhava (Gains, Income, Desires)",
+  "type": "house_lord_result",
+
+  "sanskrit": "एकादशस्य नाथः शुभस्थाने शुभैः स्थितः ।\nलाभं पुत्रं सुखं कीर्तिं वर्धयेत् सर्वतः शुभम् ॥\nपापस्थो वा पापयुतो वित्तनाशं व्ययं भयम् ।\nमित्रद्रोहं स्वजनवैरं विघ्नं चैव विनिर्दिशेत् ॥",
+
+  "iast": "ekādaśasya nāthaḥ śubha-sthāne śubhaiḥ sthitaḥ,\nlābhaṃ putraṃ sukhaṃ kīrtiṃ vardhayet sarvataḥ śubham.\npāpastho vā pāpa-yuto vittanāśaṃ vyayaṃ bhayam,\nmitra-drohaṃ svajana-vairaṃ vighnaṃ caiva vinirdiśet.",
+
+  "english": "When the lord of the 11th house is placed in benefic houses and associated with benefic planets, it brings gains, wealth, fulfillment of desires, support from friends, and rise in reputation. Such placement enhances income, prosperity, comfort and growth. When afflicted or placed in malefic houses, it causes loss of wealth, instability in income, disputes with friends or elder siblings, fear, and obstacles in achieving goals. The 11th lord governs gains, social circles, fulfillment of ambitions, and prosperity.",
+
+  "hindi": "जब लाभ भाव का स्वामी शुभ भावों में हो या शुभ ग्रहों से युक्त/दृष्ट हो, तब लाभ में वृद्धि, धन-प्राप्ति, इच्छाओं की पूर्ति, मित्रों से सहयोग और यश में वृद्धि होती है। ऐसे व्यक्ति को आय में स्थिरता और वृद्धि मिलती है। यदि पापभाव में हो या पापग्रहों से पीड़ित हो, तो धन-हानि, आय में अस्थिरता, मित्रों या बड़े भाई से विवाद, भय, और लक्ष्यों में बाधा होती है। लाभेश लाभ, आय, मित्र-वृंद, और इच्छापूर्ति का मुख्य संकेतक है।",
+
+  "classical_principles": {
+    "strong_positions": [
+      "Own sign → strong gains and high income",
+      "Exaltation → exceptional prosperity",
+      "Kendra (1,4,7,10) → stable gains and recognition",
+      "Trikona (5,9) → rajayoga-like results in income",
+      "Association with Jupiter, Mercury, Venus",
+      "11th lord in 2nd → major wealth accumulation"
+    ],
+    "weak_positions": [
+      "Debilitation → unstable income",
+      "Affliction by Saturn, Rahu, Mars",
+      "6th → debt and disputes with coworkers",
+      "8th → sudden loss of gains",
+      "12th → increased expenses and no savings",
+      "Conjunction with 6th, 8th, 12th lords leads to income loss"
+    ]
+  },
+
+  "positive_effects": [
+    "Increase in income",
+    "Fulfillment of desires",
+    "Supportive social circle",
+    "Growth in reputation",
+    "Progress in business",
+    "Financial stability",
+    "Blessings for prosperity",
+    "Success in efforts and undertakings"
+  ],
+
+  "negative_effects": [
+    "Income instability",
+    "Loss of wealth",
+    "Conflicts with elder siblings",
+    "Issues with friends or social networks",
+    "Fear or obstacles in goals",
+    "High expenditure",
+    "Lack of social support"
+  ],
+
+  "special_rules": [
+    "11th lord in Lagna → self-earned gains, strong ambition.",
+    "11th lord in 2nd → huge financial growth; strong dhana yoga.",
+    "11th lord in 4th → gains through property, vehicles, public roles.",
+    "11th lord in 5th → children bring gains; intelligence brings success.",
+    "11th lord in 6th → gains via service but unstable; debts possible.",
+    "11th lord in 7th → partnership gains; business success.",
+    "11th lord in 9th → divine blessing; extraordinary prosperity.",
+    "11th lord in 10th → gains through profession; fame.",
+    "11th lord in 12th → income wasted; high expenses."
+  ],
+
+  "recommended_remedies": [
+    "Worship Lord Vishnu or Lakshmi",
+    "Chant ‘Om Shreem Mahalakshmyai Namah’",
+    "Donate clothes, food, curd, or white items",
+    "Serve elder siblings, teachers, or friends",
+    "Perform Friday Lakshmi Puja"
+  ],
+
+  "source": {
+    "text": "Brihat Parashara Hora Shastra",
+    "chapter": "House Lord Effects — Ekadasha Bhava",
+    "verse_reference": "BPHS: 11th Lord Results"
+  },
+
+  "metadata": {
+    "tags": [
+      "bphs",
+      "house_lords",
+      "gains",
+      "income",
+      "desires",
+      "friends",
+      "elder_siblings",
+      "prosperity",
+      "wealth"
+    ],
+    "language": ["sa", "iast", "en", "hi"]
+  }
+}

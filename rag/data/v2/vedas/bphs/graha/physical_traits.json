@@ -1,0 +1,191 @@
+[
+  {
+    "id": "bphs_ch3_surya_physical",
+    "source": "BPHS",
+    "chapter": "3",
+    "verse_start": 23,
+    "verse_end": 23,
+    "sanskrit": null,
+    "iast": "Sūrya",
+    "translation_en": "Sūrya's eyes are honey-coloured. He has a square body. He is of clean habits, bilious, intelligent and has limited hair (on his head).",
+    "translation_hi": null,
+    "commentary_en": "Physical description from BPHS indicates Sūrya has honey-colored eyes, a square/well-built physique, maintains cleanliness, has a bilious (Pitta) constitution, possesses intelligence, and has sparse hair.",
+    "effects": "Natives influenced by strong Sūrya may exhibit these physical characteristics: honey-colored or light eyes, well-built square frame, clean appearance, and tendency toward baldness or thinning hair.",
+    "do": [],
+    "avoid": [],
+    "tags": ["graha", "surya", "physical_traits", "appearance", "constitution"],
+    "keywords": ["honey_eyes", "square_body", "bilious", "pitta", "clean_habits", "limited_hair", "intelligent"],
+    "notes": {
+      "need_source": false,
+      "warnings": ["Sanskrit verses not provided in source HTML"]
+    }
+  },
+  {
+    "id": "bphs_ch3_chandra_physical",
+    "source": "BPHS",
+    "chapter": "3",
+    "verse_start": 24,
+    "verse_end": 24,
+    "sanskrit": null,
+    "iast": "Candra",
+    "translation_en": "Candra is very windy and phlegmatic. She is learned and has a round body. She has auspicious looks and sweet speech, is fickle-minded and very lustful.",
+    "translation_hi": null,
+    "commentary_en": "Physical description indicates Candra has a round/full body, auspicious and pleasing appearance, with Vata-Kapha (windy and phlegmatic) constitution. Mental characteristics include being learned, sweet-spoken, but fickle-minded and lustful.",
+    "effects": "Natives influenced by strong Candra exhibit round physique, pleasant appearance, sweet voice, learning capacity, but may experience mental fluctuations and strong desires.",
+    "do": [],
+    "avoid": [],
+    "tags": ["graha", "chandra", "physical_traits", "appearance", "constitution"],
+    "keywords": ["round_body", "windy", "vata", "phlegmatic", "kapha", "auspicious_looks", "sweet_speech", "fickle_minded", "lustful", "learned"],
+    "notes": {
+      "need_source": false,
+      "warnings": ["Sanskrit verses not provided in source HTML"]
+    }
+  },
+  {
+    "id": "bphs_ch3_mangala_physical",
+    "source": "BPHS",
+    "chapter": "3",
+    "verse_start": 25,
+    "verse_end": 25,
+    "sanskrit": null,
+    "iast": "Maṅgala",
+    "translation_en": "Maṅgala has blood-red eyes, is fickle-minded, liberal, bilious, given to anger and has thin waist and thin physique.",
+    "translation_hi": null,
+    "commentary_en": "Physical description shows Maṅgala with blood-red eyes, thin waist and slim build, bilious (Pitta) constitution. Temperamentally fickle-minded, generous (liberal), and prone to anger.",
+    "effects": "Natives influenced by strong Maṅgala may have red or reddish eyes, slim athletic build, thin waist, bilious nature, generous disposition but quick temper and mental restlessness.",
+    "do": [],
+    "avoid": [],
+    "tags": ["graha", "mangala", "physical_traits", "appearance", "constitution"],
+    "keywords": ["blood_red_eyes", "thin_waist", "thin_physique", "bilious", "pitta", "fickle_minded", "liberal", "anger"],
+    "notes": {
+      "need_source": false,
+      "warnings": ["Sanskrit verses not provided in source HTML"]
+    }
+  },
+  {
+    "id": "bphs_ch3_budha_physical",
+    "source": "BPHS",
+    "chapter": "3",
+    "verse_start": 26,
+    "verse_end": 26,
+    "sanskrit": null,
+    "iast": "Budha",
+    "translation_en": "Budha is endowed with an attractive physique and the capacity to use words with many meanings. He is fond of jokes. He has a mix of all the three humours.",
+    "translation_hi": null,
+    "commentary_en": "Budha possesses an attractive, well-proportioned physique. He exhibits Tridosha constitution (balanced mix of Vata, Pitta, Kapha). Intellectually skilled in wordplay, double meanings, wit, and humor.",
+    "effects": "Natives influenced by strong Budha have attractive appearance, balanced constitution, wit, communication skills, ability for wordplay and humor, and intellectual versatility.",
+    "do": [],
+    "avoid": [],
+    "tags": ["graha", "budha", "physical_traits", "appearance", "constitution"],
+    "keywords": ["attractive_physique", "tridosha", "wordplay", "wit", "jokes", "humor", "versatile"],
+    "notes": {
+      "need_source": false,
+      "warnings": ["Sanskrit verses not provided in source HTML"]
+    }
+  },
+  {
+    "id": "bphs_ch3_guru_physical",
+    "source": "BPHS",
+    "chapter": "3",
+    "verse_start": 27,
+    "verse_end": 27,
+    "sanskrit": null,
+    "iast": "Guru",
+    "translation_en": "Guru has a big body, tawny hair and tawny eyes, is phlegmatic, intelligent and learned in Shastras.",
+    "translation_hi": null,
+    "commentary_en": "Guru has a large, well-built body with tawny (golden-brown) colored hair and eyes. Constitution is Kapha (phlegmatic). Distinguished by intelligence and deep knowledge of scriptures (Shastras).",
+    "effects": "Natives influenced by strong Guru exhibit large/heavy build, golden-brown hair and eyes, phlegmatic constitution, intellectual capacity, and inclination toward scriptural learning.",
+    "do": [],
+    "avoid": [],
+    "tags": ["graha", "guru", "physical_traits", "appearance", "constitution"],
+    "keywords": ["big_body", "large_build", "tawny_hair", "tawny_eyes", "phlegmatic", "kapha", "intelligent", "learned", "shastras"],
+    "notes": {
+      "need_source": false,
+      "warnings": ["Sanskrit verses not provided in source HTML"]
+    }
+  },
+  {
+    "id": "bphs_ch3_shukra_physical",
+    "source": "BPHS",
+    "chapter": "3",
+    "verse_start": 28,
+    "verse_end": 28,
+    "sanskrit": null,
+    "iast": "Śukra",
+    "translation_en": "Śukra is charming, has a splendorous physique, is excellent, or great in disposition, has charming eyes, is a poet, is phlegmatic and windy and has curly hair.",
+    "translation_hi": null,
+    "commentary_en": "Śukra possesses exceptional charm and splendorous (radiant/beautiful) physique with charming eyes and curly hair. Constitution is Vata-Kapha (windy and phlegmatic). Talented in poetry and arts with excellent disposition.",
+    "effects": "Natives influenced by strong Śukra exhibit physical beauty, charm, radiant appearance, attractive eyes, curly hair, poetic/artistic talent, and balanced yet sensitive nature.",
+    "do": [],
+    "avoid": [],
+    "tags": ["graha", "shukra", "physical_traits", "appearance", "constitution"],
+    "keywords": ["charming", "splendorous", "beautiful", "charming_eyes", "curly_hair", "poet", "artistic", "phlegmatic", "windy", "vata_kapha"],
+    "notes": {
+      "need_source": false,
+      "warnings": ["Sanskrit verses not provided in source HTML"]
+    }
+  },
+  {
+    "id": "bphs_ch3_shani_physical",
+    "source": "BPHS",
+    "chapter": "3",
+    "verse_start": 29,
+    "verse_end": 29,
+    "sanskrit": null,
+    "iast": "Śani",
+    "translation_en": "Śani has an emaciated and long physique, has tawny eyes, is windy in temperament, has big teeth, is indolent and lame and has coarse hair.",
+    "translation_hi": null,
+    "commentary_en": "Śani exhibits emaciated (very thin/lean) and tall physique with tawny eyes, large teeth, and coarse hair. Constitution is Vata (windy). Characterized by laziness (indolence) and physical defects (lameness).",
+    "effects": "Natives influenced by strong Śani may have thin/lean build, tall stature, dull eyes, prominent teeth, coarse hair, Vata constitution, tendency toward laziness, and potential physical ailments or limping.",
+    "do": [],
+    "avoid": [],
+    "tags": ["graha", "shani", "physical_traits", "appearance", "constitution"],
+    "keywords": ["emaciated", "thin", "long_physique", "tall", "tawny_eyes", "big_teeth", "coarse_hair", "windy", "vata", "indolent", "lazy", "lame"],
+    "notes": {
+      "need_source": false,
+      "warnings": ["Sanskrit verses not provided in source HTML"]
+    }
+  },
+  {
+    "id": "bphs_ch3_rahu_physical",
+    "source": "BPHS",
+    "chapter": "3",
+    "verse_start": 30,
+    "verse_end": 30,
+    "sanskrit": null,
+    "iast": "Rāhu",
+    "translation_en": "Rāhu has smoky appearance with a blue mix physique. He resides in forests and is horrible. He is windy in temperament and is intelligent.",
+    "translation_hi": null,
+    "commentary_en": "Rāhu has smoky, unclear appearance with bluish-grey complexion. Associated with forest/wild places and fearsome appearance. Constitution is Vata (windy) but possesses intelligence.",
+    "effects": "Natives influenced by Rāhu may have dark or unclear complexion, greyish-blue skin tone, Vata constitution, intelligence, but unconventional or fearsome appearance. Connection to forests and isolated places.",
+    "do": [],
+    "avoid": [],
+    "tags": ["graha", "rahu", "physical_traits", "appearance", "constitution"],
+    "keywords": ["smoky_appearance", "blue_physique", "dark_complexion", "forests", "horrible", "fearsome", "windy", "vata", "intelligent"],
+    "notes": {
+      "need_source": false,
+      "warnings": ["Sanskrit verses not provided in source HTML"]
+    }
+  },
+  {
+    "id": "bphs_ch3_ketu_physical",
+    "source": "BPHS",
+    "chapter": "3",
+    "verse_start": 30,
+    "verse_end": 30,
+    "sanskrit": null,
+    "iast": "Ketu",
+    "translation_en": "Ketu is akin to Rāhu.",
+    "translation_hi": null,
+    "commentary_en": "BPHS states Ketu's physical characteristics are similar to Rāhu. This suggests smoky/unclear appearance, dark complexion, and Vata constitution.",
+    "effects": "Based on similarity to Rāhu, Ketu influence may manifest as dark complexion, unclear features, Vata constitution, and association with isolation or mystical appearance.",
+    "do": [],
+    "avoid": [],
+    "tags": ["graha", "ketu", "physical_traits", "appearance", "constitution"],
+    "keywords": ["similar_to_rahu", "smoky", "dark", "vata", "mystical"],
+    "notes": {
+      "need_source": false,
+      "warnings": ["Sanskrit verses not provided in source HTML", "Very limited description - only stated as 'akin to Rahu'"]
+    }
+  }
+]

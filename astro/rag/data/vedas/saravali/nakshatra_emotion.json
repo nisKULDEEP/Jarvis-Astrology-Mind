@@ -1,0 +1,254 @@
+[
+  {
+    "nakshatra": "Ashwini",
+    "gana": "Deva",
+    "guna": "Rajas",
+    "nature": "Fortunate, Virtuous",
+    "emotion_profile": "Extract from Ch 46 (Female Horoscopy): When Venus is in the ascendant in this star, the native will be beautiful, fortunate, virtuous, and devoid of enemies. Ch 35: Mars in this star constitutes a Raja Yoga.",
+    "keywords": ["fortunate", "virtuous", "raja yoga"],
+    "needs_review": false
+  },
+  {
+    "nakshatra": "Bharani",
+    "gana": "Manushya",
+    "guna": "Rajas",
+    "nature": "Data unavailable in source text",
+    "emotion_profile": "No specific behavioral description found in Saravali Vol 2 (Chapters 27-55).",
+    "keywords": [],
+    "needs_review": true
+  },
+  {
+    "nakshatra": "Krittika",
+    "gana": "Rakshasa",
+    "guna": "Rajas",
+    "nature": "Imperial, Fortunate",
+    "emotion_profile": "Extract from Ch 55: If the Moon is in Krittika, an emperor is born. Ch 46 (Female): If Venus is in Ascendant in Krittika, she will be beautiful, fortunate, and virtuous. Part of the Tripushkara Yoga indicating kingship.",
+    "keywords": ["emperor", "fortunate", "beautiful"],
+    "needs_review": false
+  },
+  {
+    "nakshatra": "Rohini",
+    "gana": "Manushya",
+    "guna": "Rajas",
+    "nature": "Data unavailable in source text",
+    "emotion_profile": "No specific behavioral description found in Saravali Vol 2 (Chapters 27-55).",
+    "keywords": [],
+    "needs_review": true
+  },
+  {
+    "nakshatra": "Mrigasira",
+    "gana": "Deva",
+    "guna": "Tamas",
+    "nature": "Data unavailable in source text",
+    "emotion_profile": "No specific behavioral description found in Saravali Vol 2 (Chapters 27-55).",
+    "keywords": [],
+    "needs_review": true
+  },
+  {
+    "nakshatra": "Ardra",
+    "gana": "Manushya",
+    "guna": "Tamas",
+    "nature": "Data unavailable in source text",
+    "emotion_profile": "No specific behavioral description found in Saravali Vol 2 (Chapters 27-55).",
+    "keywords": [],
+    "needs_review": true
+  },
+  {
+    "nakshatra": "Punarvasu",
+    "gana": "Deva",
+    "guna": "Sattva",
+    "nature": "Royal/Imperial",
+    "emotion_profile": "Extract from Ch 55: Listed as a Tripushkara star; birth here coinciding with specific Tithis and weekdays creates an Emperor.",
+    "keywords": ["emperor", "tripushkara"],
+    "needs_review": false
+  },
+  {
+    "nakshatra": "Pushya",
+    "gana": "Deva",
+    "guna": "Tamas",
+    "nature": "Royal, Beautiful",
+    "emotion_profile": "Extract from Ch 55: If the Moon is in Pushyami, an emperor is born. Ch 46 (Female): Venus in Ascendant in Pushyami makes one beautiful, fortunate, and virtuous.",
+    "keywords": ["emperor", "virtuous", "fortunate"],
+    "needs_review": false
+  },
+  {
+    "nakshatra": "Aslesha",
+    "gana": "Rakshasa",
+    "guna": "Sattva",
+    "nature": "Data unavailable in source text",
+    "emotion_profile": "No specific behavioral description found in Saravali Vol 2 (Chapters 27-55).",
+    "keywords": [],
+    "needs_review": true
+  },
+  {
+    "nakshatra": "Magha",
+    "gana": "Rakshasa",
+    "guna": "Tamas",
+    "nature": "Data unavailable in source text",
+    "emotion_profile": "No specific behavioral description found in Saravali Vol 2 (Chapters 27-55).",
+    "keywords": [],
+    "needs_review": true
+  },
+  {
+    "nakshatra": "Poorva Phalguni",
+    "gana": "Manushya",
+    "guna": "Rajas",
+    "nature": "Leader/Head of Country",
+    "emotion_profile": "Extract from Ch 35: The Sun in Poorva Phalguni identical with ascendant will make one the head of a country extending to hundred yojanas.",
+    "keywords": ["leadership", "head of country"],
+    "needs_review": false
+  },
+  {
+    "nakshatra": "Uttara Phalguni",
+    "gana": "Manushya",
+    "guna": "Rajas",
+    "nature": "Royal, Leader",
+    "emotion_profile": "Extract from Ch 35: The Sun in Uttara Phalguni identical with ascendant makes one the head of a country. Ch 55: Listed as a Tripushkara star indicating an Emperor.",
+    "keywords": ["leadership", "emperor"],
+    "needs_review": false
+  },
+  {
+    "nakshatra": "Hasta",
+    "gana": "Deva",
+    "guna": "Rajas",
+    "nature": "Data unavailable in source text",
+    "emotion_profile": "No specific behavioral description found in Saravali Vol 2 (Chapters 27-55).",
+    "keywords": [],
+    "needs_review": true
+  },
+  {
+    "nakshatra": "Chitra",
+    "gana": "Rakshasa",
+    "guna": "Tamas",
+    "nature": "Data unavailable in source text",
+    "emotion_profile": "No specific behavioral description found in Saravali Vol 2 (Chapters 27-55).",
+    "keywords": [],
+    "needs_review": true
+  },
+  {
+    "nakshatra": "Swati",
+    "gana": "Deva",
+    "guna": "Tamas",
+    "nature": "Beautiful, Fortunate",
+    "emotion_profile": "Extract from Ch 46 (Female Horoscopy): If Venus is in the ascendant in Swati, she will be beautiful, fortunate, virtuous, and devoid of enemies.",
+    "keywords": ["beauty", "virtue"],
+    "needs_review": false
+  },
+  {
+    "nakshatra": "Visakha",
+    "gana": "Rakshasa",
+    "guna": "Sattva",
+    "nature": "Royal/Imperial",
+    "emotion_profile": "Extract from Ch 55: Listed as a Tripushkara star; birth here coinciding with specific Tithis and weekdays creates an Emperor.",
+    "keywords": ["emperor", "tripushkara"],
+    "needs_review": false
+  },
+  {
+    "nakshatra": "Anuradha",
+    "gana": "Deva",
+    "guna": "Tamas",
+    "nature": "High Status (Raja Yoga)",
+    "emotion_profile": "Extract from Ch 35: If Mars is in Anuradha (specifically Vargothama Navamsa), a Raja Yoga is formed.",
+    "keywords": ["raja yoga", "status"],
+    "needs_review": false
+  },
+  {
+    "nakshatra": "Jyeshta",
+    "gana": "Rakshasa",
+    "guna": "Sattva",
+    "nature": "Data unavailable in source text",
+    "emotion_profile": "No specific behavioral description found in Saravali Vol 2 (Chapters 27-55).",
+    "keywords": [],
+    "needs_review": true
+  },
+  {
+    "nakshatra": "Moola",
+    "gana": "Rakshasa",
+    "guna": "Tamas",
+    "nature": "Leader/Head of Country",
+    "emotion_profile": "Extract from Ch 35: The Sun in Moola identical with ascendant will make one the head of a country extending to hundred yojanas.",
+    "keywords": ["leadership", "head of country"],
+    "needs_review": false
+  },
+  {
+    "nakshatra": "Poorva Ashadha",
+    "gana": "Manushya",
+    "guna": "Rajas",
+    "nature": "Data unavailable in source text",
+    "emotion_profile": "No specific behavioral description found in Saravali Vol 2 (Chapters 27-55).",
+    "keywords": [],
+    "needs_review": true
+  },
+  {
+    "nakshatra": "Uttara Ashadha",
+    "gana": "Manushya",
+    "guna": "Sattva",
+    "nature": "Royal/Imperial",
+    "emotion_profile": "Extract from Ch 55: Listed as a Tripushkara star; birth here coinciding with specific Tithis and weekdays creates an Emperor.",
+    "keywords": ["emperor", "tripushkara"],
+    "needs_review": false
+  },
+  {
+    "nakshatra": "Abhijit",
+    "gana": "Deva",
+    "guna": "Sattva",
+    "nature": "Valorous, Kingly",
+    "emotion_profile": "Extract from Ch 35, Sloka 86: One born in Abhijit star will become a valorous king even though he may be of base order by birth.",
+    "keywords": ["valour", "king"],
+    "needs_review": false
+  },
+  {
+    "nakshatra": "Sravana",
+    "gana": "Deva",
+    "guna": "Rajas",
+    "nature": "Data unavailable in source text",
+    "emotion_profile": "No specific behavioral description found in Saravali Vol 2 (Chapters 27-55).",
+    "keywords": [],
+    "needs_review": true
+  },
+  {
+    "nakshatra": "Dhanishta",
+    "gana": "Rakshasa",
+    "guna": "Tamas",
+    "nature": "High Status (Raja Yoga)",
+    "emotion_profile": "Extract from Ch 35: If Mars is in Dhanishta (specifically exalted or Vargothama), a Raja Yoga is formed.",
+    "keywords": ["raja yoga"],
+    "needs_review": false
+  },
+  {
+    "nakshatra": "Satabhisha",
+    "gana": "Rakshasa",
+    "guna": "Tamas",
+    "nature": "Data unavailable in source text",
+    "emotion_profile": "No specific behavioral description found in Saravali Vol 2 (Chapters 27-55).",
+    "keywords": [],
+    "needs_review": true
+  },
+  {
+    "nakshatra": "Poorva Bhadra",
+    "gana": "Manushya",
+    "guna": "Sattva",
+    "nature": "Royal/Imperial",
+    "emotion_profile": "Extract from Ch 55: Listed as a Tripushkara star; birth here coinciding with specific Tithis and weekdays creates an Emperor.",
+    "keywords": ["emperor", "tripushkara"],
+    "needs_review": false
+  },
+  {
+    "nakshatra": "Uttara Bhadra",
+    "gana": "Manushya",
+    "guna": "Sattva",
+    "nature": "Data unavailable in source text",
+    "emotion_profile": "No specific behavioral description found in Saravali Vol 2 (Chapters 27-55).",
+    "keywords": [],
+    "needs_review": true
+  },
+  {
+    "nakshatra": "Revati",
+    "gana": "Deva",
+    "guna": "Sattva",
+    "nature": "Leader, Fortunate",
+    "emotion_profile": "Extract from Ch 35: The Sun in Revati identical with ascendant makes one the head of a country. Ch 46 (Female): Venus in Ascendant in Revati makes one beautiful, fortunate, and virtuous.",
+    "keywords": ["leadership", "beauty", "fortune"],
+    "needs_review": false
+  }
+]

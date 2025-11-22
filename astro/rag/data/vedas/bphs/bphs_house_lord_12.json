@@ -1,0 +1,93 @@
+{
+  "id": "bphs_house_lord_12",
+  "house": 12,
+  "house_name": "Vyaya Bhava (Expenditure, Loss, Moksha, Foreign Settlement)",
+  "type": "house_lord_result",
+
+  "sanskrit": "व्ययेशो यदि केंद्रत्रिकोणे शुभयुक्तः स्थितः शुभे ।\nविलाभं दैवतः प्राप्तिं मोक्षमार्गप्रवृत्तिम् ।\nपापभावगतो दुष्टैः पापयुतो निस्सुखो नृणाम् ।\nव्ययं दूषणकर्माणि रोगविपत्ती ददात्यसौ ॥",
+
+  "iast": "vyayeśo yadi kendratrikoṇe śubha-yuktaḥ sthitaḥ śubhe,\nvilābhaṃ daivataḥ prāptiṃ mokṣa-mārga-pravṛttim.\npāpa-bhāvagato duṣṭaiḥ pāpa-yuto nissukho nṛṇām,\nvyayaṃ dūṣaṇa-karmāṇi roga-vipattī dadāty asau.",
+
+  "english": "When the lord of the 12th house is placed in a kendra or trikona and associated with benefics, it grants divine protection, gains through spiritual merit, charitable nature, and inclination toward moksha. The native is detached, compassionate, and may travel or live in foreign lands. When afflicted or placed in malefic houses, it increases expenses, loss of wealth, isolation, sleep problems, imprisonment-like situations, and health troubles. The 12th lord governs expenditure, foreign residence, losses, sleep, ashrams, hospitals, isolation, and moksha tendencies.",
+
+  "hindi": "जब बारहवें भाव का स्वामी केंद्र या त्रिकोण में शुभग्रहों के साथ स्थित हो, तब दैविक कृपा, परोपकार, दान, आध्यात्मिक उन्नति और मोक्ष की प्रवृत्ति देता है। ऐसा जातक विदेश यात्रा या विदेश में बसने की प्रवृत्ति रखता है। यदि पापभाव में हो या पापग्रहों से पीड़ित हो, तो अत्यधिक खर्च, धन-हानि, एकांत, नींद संबंधी समस्याएँ, अस्पताल/कैरावास जैसे योग, और शारीरिक कष्ट का कारण बनता है। यह भाव व्यय, विदेश, हानि, निद्रा और मोक्ष का कारक है।",
+
+  "classical_principles": {
+    "strong_positions": [
+      "Own sign → spiritual inclination and controlled expenditure",
+      "Exaltation → divine protection and low karmic suffering",
+      "Kendra → charity, moksha tendency, peace-of-mind",
+      "Trikona → punya, blessings, foreign gains",
+      "12th lord in 9th or 12th → extremely auspicious for spiritual life"
+    ],
+    "weak_positions": [
+      "Debilitation → uncontrolled expenses, losses",
+      "Afflicted by Rahu or Saturn → isolation & sorrows",
+      "In 6th → hospitalisation or disputes",
+      "In 8th → chronic health issues, secret losses",
+      "In 12th but afflicted → excessive sleep, wasting of energy"
+    ]
+  },
+
+  "positive_effects": [
+    "Spiritual inclination",
+    "Charity and compassion",
+    "Foreign travel and settlement",
+    "Association with ashrams/temples",
+    "Good sleep when unafflicted",
+    "Peace, detachment and withdrawal from conflict",
+    "Divine blessings and low ego",
+    "Success in meditation, yogic practices"
+  ],
+
+  "negative_effects": [
+    "Heavy expenditure",
+    "Financial losses",
+    "Hospitalisation or isolation",
+    "Secret enemies and hidden troubles",
+    "Weak immunity",
+    "Imprisonment or confinement",
+    "Sleep disorders",
+    "Wasteful habits or addictions"
+  ],
+
+  "special_rules": [
+    "12th lord in Lagna → ascetic nature, foreign influence from birth.",
+    "12th lord in 2nd → loss of savings; speech causes problems.",
+    "12th lord in 4th → residence away from homeland; mental isolation.",
+    "12th lord in 5th → detachment from children; spiritual intelligence.",
+    "12th lord in 6th → hospitalisation, debts, expenses on health.",
+    "12th lord in 7th → foreign spouse; losses through relationships.",
+    "12th lord in 9th → great punya and foreign travel.",
+    "12th lord in 10th → expenses due to career; isolated job roles.",
+    "12th lord in 12th → moksha-karaka when strong; wasteful when afflicted."
+  ],
+
+  "recommended_remedies": [
+    "Worship Lord Shiva (Mahadev)",
+    "Chant ‘Om Namah Shivaya’ daily",
+    "Donate shoes, blankets, or oil on Saturdays",
+    "Serve the poor and spiritually oriented individuals",
+    "Practice meditation and deep-breathing for karmic relief"
+  ],
+
+  "source": {
+    "text": "Brihat Parashara Hora Shastra",
+    "chapter": "House Lord Effects — Dvadasha Bhava",
+    "verse_reference": "BPHS: 12th Lord Results"
+  },
+
+  "metadata": {
+    "tags": [
+      "bphs",
+      "house_lords",
+      "loss",
+      "expenditure",
+      "moksha",
+      "foreign",
+      "isolation",
+      "sleep"
+    ],
+    "language": ["sa", "iast", "en", "hi"]
+  }
+}

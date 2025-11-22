@@ -1,0 +1,80 @@
+{
+  "id": "bphs_house_lord_2",
+  "house": 2,
+  "house_name": "Dhana Bhava (House of Wealth, Speech, Family)",
+  "type": "house_lord_result",
+
+  "sanskrit": "द्वितीयेशो यदि केन्द्रत्रिकोणगतो भवति निश्चयेन वित्तवान्।\nवाग्मी कुलपोषकश्च सुखी च भवति नान्यथा॥\nदुष्टभावगतः पापदृष्टो वा यदि भवेत्।\nवित्तनाशो वाक्पीडा कुलद्वेषश्च सम्भवेत्॥",
+  "iast": "dvitīyeśo yadi kendra-trikoṇa-gato bhavati niścayena vittavān,\nvāgmī kula-poṣakaś ca sukhī ca bhavati nānyathā.\nduṣṭa-bhāva-gataḥ pāpa-dṛṣṭo vā yadi bhavet,\nvitta-nāśo vāk-pīḍā kula-dveṣaś ca sambhavet.",
+
+  "english": "If the 2nd lord is placed in a Kendra or Trikona, the native becomes wealthy, well-spoken, supports the family, and lives comfortably. But if the 2nd lord is in dusthana or afflicted by malefics, the native may experience loss of wealth, problems due to speech, and conflicts within the family.",
+  "hindi": "यदि द्वितीयेश केंद्र या त्रिकोण में स्थित हो, तो जातक धनवान, वाक्पटु, कुल का पालन करने वाला और सुखी होता है। परन्तु यदि द्वितीयेश दुष्टभावों में हो या पापदृष्ट हो, तो धन हानि, वाणी के कारण समस्याएँ और पारिवारिक कलह उत्पन्न होते हैं।",
+
+  "classical_principles": {
+    "strong_positions": [
+      "Kendra (1, 4, 7, 10)",
+      "Trikona (1, 5, 9)",
+      "Own sign",
+      "Exaltation"
+    ],
+    "weak_positions": [
+      "6th house",
+      "8th house",
+      "12th house",
+      "Enemy sign",
+      "Debilitation"
+    ]
+  },
+
+  "positive_effects": [
+    "Strong financial status",
+    "Good savings and wealth accumulation",
+    "Pleasant speech and communication abilities",
+    "Supportive family conditions",
+    "Success in business or finance",
+    "Good food habits and material comforts"
+  ],
+
+  "negative_effects": [
+    "Loss of wealth or savings",
+    "Family disputes",
+    "Harm due to harsh speech",
+    "Financial instability",
+    "Debt-related troubles",
+    "Food-related health issues"
+  ],
+
+  "special_rules": [
+    "If the 2nd lord associates with benefics → excellent wealth and speech.",
+    "If in 11th house → very strong wealth-giving result.",
+    "If afflicted by Saturn/Mars/Rahu → harsh speech, strained family.",
+    "If 2nd lord in 2nd house → 'Dhana Yoga' with strong prosperity.",
+    "If 2nd lord in 8th → sudden gains AND sudden losses depending on aspects."
+  ],
+
+  "recommended_remedies": [
+    "Strengthen the 2nd lord through mantra and charity",
+    "Avoid harsh speech on critical days",
+    "Feeding poor or offering grains (अन्नदान)",
+    "Wearing gemstone of the 2nd lord (only after astrological approval)",
+    "Chanting related to family deities"
+  ],
+
+  "source": {
+    "text": "Brihat Parashara Hora Shastra",
+    "chapter": "House Lord Results — Dhana Bhava",
+    "verse_reference": "BPHS: Second Lord Effects"
+  },
+
+  "metadata": {
+    "tags": [
+      "bphs",
+      "house_lords",
+      "dhana",
+      "wealth",
+      "speech",
+      "family"
+    ],
+    "language": ["sa", "iast", "en", "hi"]
+  }
+}

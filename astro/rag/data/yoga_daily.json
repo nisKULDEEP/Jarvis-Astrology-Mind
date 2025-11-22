@@ -1,0 +1,245 @@
+[
+  {
+    "yoga": "Vishkumbha",
+    "number": 1,
+    "effects": "Creates minor obstacles, delays, and heaviness in the mind. Not ideal for initiating new work.",
+    "today_do": ["Focus on routine tasks", "Perform grounding meditation"],
+    "today_avoid": ["Starting legal or financial commitments", "Confrontations"],
+    "tags": ["obstacles", "delays", "stability"],
+    "origin": "Brihat Samhita"
+  },
+  {
+    "yoga": "Preeti",
+    "number": 2,
+    "effects": "Brings harmony, affection, cooperation. Favorable for relationships and communication.",
+    "today_do": ["Good for meetings & collaboration", "Ideal for relationship progress"],
+    "today_avoid": ["Overpromising"],
+    "tags": ["harmony", "relationships", "positivity"],
+    "origin": "Saravali"
+  },
+  {
+    "yoga": "Ayushman",
+    "number": 3,
+    "effects": "Supports health, vitality, and long-term planning.",
+    "today_do": ["Health routines", "Long-term investments"],
+    "today_avoid": ["Skipping meals"],
+    "tags": ["health", "longevity", "planning"],
+    "origin": "Phaladeepika"
+  },
+  {
+    "yoga": "Saubhagya",
+    "number": 4,
+    "effects": "Highly auspicious. Improves fortune, support from seniors, and positive communication.",
+    "today_do": ["Business discussions", "Job applications"],
+    "today_avoid": ["Laziness"],
+    "tags": ["fortune", "career", "success"],
+    "origin": "Brihat Samhita"
+  },
+  {
+    "yoga": "Shobhana",
+    "number": 5,
+    "effects": "Supports artistic, emotional, and relationship stability.",
+    "today_do": ["Creative work", "Romantic conversations"],
+    "today_avoid": ["Arguments"],
+    "tags": ["creativity", "relationships", "beauty"],
+    "origin": "Saravali"
+  },
+  {
+    "yoga": "Atiganda",
+    "number": 6,
+    "effects": "Creates instability and internal tension. Avoid risks.",
+    "today_do": ["Calm meditation", "Avoid travel"],
+    "today_avoid": ["Risky ventures", "Anger-driven decisions"],
+    "tags": ["risk", "instability", "stress"],
+    "origin": "Brihat Parashara Hora Shastra"
+  },
+  {
+    "yoga": "Sukarma",
+    "number": 7,
+    "effects": "Auspicious for wealth generation and productive work.",
+    "today_do": ["Financial decisions", "Career progress work"],
+    "today_avoid": ["Overspending"],
+    "tags": ["wealth", "career", "success"],
+    "origin": "Saravali"
+  },
+  {
+    "yoga": "Dhriti",
+    "number": 8,
+    "effects": "Strengthens mental stability and willpower.",
+    "today_do": ["Difficult tasks", "Long focus work"],
+    "today_avoid": ["Confusion"],
+    "tags": ["discipline", "focus", "stability"],
+    "origin": "Phaladeepika"
+  },
+  {
+    "yoga": "Shoola",
+    "number": 9,
+    "effects": "Increases tension, irritation, health sensitivity.",
+    "today_do": ["Health care", "Light food"],
+    "today_avoid": ["Travel", "Overexertion"],
+    "tags": ["health", "stress", "avoid"],
+    "origin": "Brihat Samhita"
+  },
+  {
+    "yoga": "Ganda",
+    "number": 10,
+    "effects": "Possibility of misunderstandings and minor conflicts.",
+    "today_do": ["Stay patient", "Double-check communication"],
+    "today_avoid": ["Impulsive messaging"],
+    "tags": ["conflicts", "communication"],
+    "origin": "Saravali"
+  },
+  {
+    "yoga": "Vriddhi",
+    "number": 11,
+    "effects": "Supports growth, expansion, investment.",
+    "today_do": ["Business scaling", "Learning new skills"],
+    "today_avoid": ["Overconfidence"],
+    "tags": ["growth", "wealth"],
+    "origin": "Phaladeepika"
+  },
+  {
+    "yoga": "Dhruva",
+    "number": 12,
+    "effects": "Stability, consistency, progress in routines.",
+    "today_do": ["Steady work", "Home-related activities"],
+    "today_avoid": ["Major risks"],
+    "tags": ["stability", "routine"],
+    "origin": "Brihat Parashara Hora Shastra"
+  },
+  {
+    "yoga": "Vyaghata",
+    "number": 13,
+    "effects": "Blocks progress; avoid important work.",
+    "today_do": ["Review old work"],
+    "today_avoid": ["Starting new projects"],
+    "tags": ["obstacles", "avoid"],
+    "origin": "Brihat Samhita"
+  },
+  {
+    "yoga": "Harshana",
+    "number": 14,
+    "effects": "Joy, positivity, confidence. Great for socializing.",
+    "today_do": ["Social meetings", "Celebrations"],
+    "today_avoid": ["Laziness"],
+    "tags": ["joy", "positivity"],
+    "origin": "Saravali"
+  },
+  {
+    "yoga": "Vajra",
+    "number": 15,
+    "effects": "Emotional stubbornness and interpersonal tension.",
+    "today_do": ["Stay flexible"],
+    "today_avoid": ["Arguments"],
+    "tags": ["ego", "conflicts"],
+    "origin": "Phaladeepika"
+  },
+  {
+    "yoga": "Siddhi",
+    "number": 16,
+    "effects": "Major success yoga — excellent for all auspicious work.",
+    "today_do": ["Business deals", "House-warming", "Spiritual practices"],
+    "today_avoid": [],
+    "tags": ["success", "auspicious"],
+    "origin": "Brihat Samhita"
+  },
+  {
+    "yoga": "Vyatipata",
+    "number": 17,
+    "effects": "Creates confusion, instability, unexpected obstacles.",
+    "today_do": ["Avoid major activities"],
+    "today_avoid": ["New ventures", "Travel"],
+    "tags": ["instability", "avoid"],
+    "origin": "Saravali"
+  },
+  {
+    "yoga": "Variyana",
+    "number": 18,
+    "effects": "Comfort, satisfaction, auspicious for finance and relationships.",
+    "today_do": ["Purchases", "Relationship building"],
+    "today_avoid": ["Laziness"],
+    "tags": ["comfort", "finance", "relationships"],
+    "origin": "Phaladeepika"
+  },
+  {
+    "yoga": "Parigha",
+    "number": 19,
+    "effects": "Obstacles, delays, blockages; avoid important work.",
+    "today_do": ["Review tasks", "Meditation"],
+    "today_avoid": ["Risk-taking"],
+    "tags": ["obstacles", "delays"],
+    "origin": "Brihat Samhita"
+  },
+  {
+    "yoga": "Shiva",
+    "number": 20,
+    "effects": "Stable and auspicious. Good for health, peace, and steady progress.",
+    "today_do": ["Family time", "Spiritual work"],
+    "today_avoid": [],
+    "tags": ["peace", "health"],
+    "origin": "Saravali"
+  },
+  {
+    "yoga": "Siddha",
+    "number": 21,
+    "effects": "Success in tasks, clarity, intelligence.",
+    "today_do": ["Solving problems", "Planning"],
+    "today_avoid": [],
+    "tags": ["success", "clarity"],
+    "origin": "Brihat Samhita"
+  },
+  {
+    "yoga": "Sadhya",
+    "number": 22,
+    "effects": "Good for completing long-pending tasks.",
+    "today_do": ["Clear backlog"],
+    "today_avoid": [],
+    "tags": ["completion"],
+    "origin": "Phaladeepika"
+  },
+  {
+    "yoga": "Shubha",
+    "number": 23,
+    "effects": "Improves prosperity, relationships, beauty, and comfort.",
+    "today_do": ["Shopping", "Romance", "Decorating home"],
+    "today_avoid": [],
+    "tags": ["prosperity", "beauty", "relationships"],
+    "origin": "Saravali"
+  },
+  {
+    "yoga": "Shukla",
+    "number": 24,
+    "effects": "Lightness, clarity, purity in work.",
+    "today_do": ["Creative decisions"],
+    "today_avoid": [],
+    "tags": ["clarity", "creativity"],
+    "origin": "Brihat Samhita"
+  },
+  {
+    "yoga": "Brahma",
+    "number": 25,
+    "effects": "Favorable for learning, education, deep thinking.",
+    "today_do": ["Study", "Research", "Meditation"],
+    "today_avoid": [],
+    "tags": ["education", "spirituality"],
+    "origin": "Saravali"
+  },
+  {
+    "yoga": "Indra",
+    "number": 26,
+    "effects": "Mixed day — success possible but requires discipline.",
+    "today_do": ["Discipline", "Avoid distractions"],
+    "today_avoid": ["Impulsive behavior"],
+    "tags": ["mixed", "discipline"],
+    "origin": "Phaladeepika"
+  },
+  {
+    "yoga": "Vaidhriti",
+    "number": 27,
+    "effects": "Creates imbalance; avoid auspicious work.",
+    "today_do": ["Stay calm"],
+    "today_avoid": ["New tasks", "Financial risk"],
+    "tags": ["imbalance", "avoid"],
+    "origin": "Brihat Parashara Hora Shastra"
+  }
+]

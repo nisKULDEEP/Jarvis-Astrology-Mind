@@ -1,0 +1,38 @@
+[
+  {
+    "id": "phaladeepika_dasha_overview",
+    "source": "Phaladeepika",
+    "chapter": "20-25",
+    "verse_start": null,
+    "verse_end": null,
+    "sanskrit": null,
+    "iast": "Daśā",
+    "translation_en": "Phaladeepika Chapters 20-25 cover Mahadasha and Antardasha effects in the Vimshottari system. Chapter 20 details Mahadasha periods and general effects. Chapters 21-25 provide Antardasha combinations and timing principles for planetary sub-periods.",
+    "translation_hi": null,
+    "commentary_en": "Phaladeepika's dasha chapters complement BPHS by providing Mantreswara's perspective on timing. The text emphasizes practical application of Vimshottari  dasha for prediction, with focus on how planetary strength, placement, and associations modify dasha results.",
+    "effects": "Dasha timing activates natal planetary promises. Strong well-placed dasha lords give favorable results during their periods. Weak or afflicted planets create challenges during their dashas. Antardasha lords refine timing within mahadashas.",
+    "do": [],
+    "avoid": [],
+    "tags": [
+      "dasha",
+      "mahadasha",
+      "antardasha",
+      "timing",
+      "phaladeepika"
+    ],
+    "keywords": [
+      "dasha",
+      "vimshottari",
+      "timing",
+      "mahadasha",
+      "antardasha"
+    ],
+    "notes": {
+      "need_source": false,
+      "warnings": [
+        "This is overview - detailed effects require full chapter extraction",
+        "Chapters 20-25 available in PDF for detailed extraction"
+      ]
+    }
+  }
+]

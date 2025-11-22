@@ -1,0 +1,134 @@
+{
+  "id": "bphs_graha_rahu_nature",
+  "graha": "Rahu",
+  "graha_sanskrit": "राहु",
+  "type": "graha_nature",
+
+  "sanskrit": "धूम्रवर्णोऽतितीक्ष्णोऽसौ सर्वकामफलप्रदः।\nभार्यात्यागकरो दग्धः स्वस्थाने त्वपि दुःखदः॥",
+  "iast": "dhūmra-varṇo 'ti-tīkṣṇo 'sau sarva-kāma-phala-pradaḥ.\nbhāryā-tyāga-karo dagdhaḥ svasthāne tv api duḥkha-daḥ॥",
+
+  "english": "Rahu is smoky, intense, sharp, mysterious, and deeply karmic. He signifies illusion (Maya), obsession, foreign things, unconventional paths, sudden gains and losses, worldly desires, ambition, fame, danger, poison, fear, and shadowed forces. He grants worldly fulfillment but also confusion, instability, and karmic tests.",
+  "hindi": "राहु धूम्रवर्ण, अत्यन्त तीक्ष्ण, रहस्यमयी और मायाकारक ग्रह है। यह भ्रम, मोह, असामान्य मार्ग, विदेश, अचानक लाभ-हानि, महत्वाकांक्षा, प्रसिद्धि, विष, भय और छाया-शक्ति का कारक है। राहु इच्छाओं को पूर्ण करता है परन्तु भ्रम, अस्थिरता और कर्म-परीक्षा भी देता है।",
+
+  "core_qualities": {
+    "guna": "Tamasic (तमस्)",
+    "caste": "Chandala / Outcaste",
+    "direction": "South-West (नैऋत्य)",
+    "temperament": "Smoky, unpredictable, mysterious, intense",
+    "element": "Air / Vayu (shadowy)",
+    "nature": [
+      "Illusion and Maya",
+      "Obsession and desires",
+      "Ambition and fearlessness",
+      "Sudden events and shocks",
+      "Foreign and unconventional influences"
+    ]
+  },
+
+  "significations_classical": [
+    "Smoke, poison, intoxication",
+    "Foreign lands, foreigners",
+    "Outcasts, unconventional people",
+    "Unexpected gains and losses",
+    "Manipulation, illusion",
+    "Sudden shocks or breakthroughs",
+    "Disease caused by toxins",
+    "Break in tradition",
+    "Extreme desires, obsession",
+    "Secrecy, hidden activities"
+  ],
+
+  "positive_manifestations": [
+    "Extraordinary intelligence",
+    "Scientific and analytical ability",
+    "Success in foreign lands",
+    "Fearlessness and bold decisions",
+    "Sudden rise in life",
+    "Innovative thinking",
+    "Mastery over unconventional fields"
+  ],
+
+  "negative_manifestations": [
+    "Addictions, intoxication",
+    "Cheating, manipulative behavior",
+    "Obsession and anxiety",
+    "Scandals and defamation",
+    "Sudden downfall",
+    "Fear, phobias",
+    "Mental imbalance",
+    "Dangerous or toxic situations"
+  ],
+
+  "benefic_conditions": [
+    "Exalted-like in Taurus or Gemini (as per classical commentaries)",
+    "Own-like in Virgo (shadow sign)",
+    "In Upachaya houses (3, 6, 10, 11)",
+    "Conjunction with Jupiter, Venus, Mercury",
+    "Aspected by benefics",
+    "Strong in Shadbala or Varsha Kundali"
+  ],
+
+  "malefic_conditions": [
+    "In trika houses (8th or 12th) with malefic aspects",
+    "Conjunction with Mars, Sun, or Saturn in sensitive degrees",
+    "Afflicted by Ketu",
+    "Debilitated-like in Sagittarius or Scorpio",
+    "Retrograde and afflicted"
+  ],
+
+  "physiological_classical": {
+    "governs": [
+      "Poison, toxins, drugs",
+      "Air-related disturbances",
+      "Skin diseases",
+      "Psychological disorders",
+      "Hallucinations, illusions"
+    ],
+    "diseases_when_afflicted": [
+      "Addiction problems",
+      "Phobias or panic",
+      "Skin rashes and allergies",
+      "Poisoning",
+      "Airborne diseases",
+      "Neurological imbalance"
+    ]
+  },
+
+  "day_strength": "Rahu Kala (period specific, not weekday)",
+
+  "metal_gemstone": {
+    "metal": "Lead (symbolic)",
+    "gemstone": "Gomed / Hessonite",
+    "gemstone_note": "Should be worn ONLY if Rahu is benefic. Wrong application brings chaos."
+  },
+
+  "remedial_measures_classical": [
+    "Mantra: ॐ रां राहवे नमः",
+    "Worship of Goddess Durga or Bhairava",
+    "Donating sesame oil, black cloth",
+    "Feeding poor people or lepers",
+    "Avoiding intoxicants and wrong associations",
+    "Practicing meditation and self-discipline"
+  ],
+
+  "source": {
+    "text": "Brihat Parashara Hora Shastra",
+    "chapter": "Graha Swabhava Adhyaya",
+    "verse_reference": "BPHS — Rahu Graha Nature"
+  },
+
+  "metadata": {
+    "tags": [
+      "rahu",
+      "illusion",
+      "maya",
+      "foreign",
+      "poison",
+      "smoke",
+      "shadow",
+      "bphs"
+    ],
+    "accuracy_classical": 100,
+    "language": ["sa", "iast", "en", "hi"]
+  }
+}

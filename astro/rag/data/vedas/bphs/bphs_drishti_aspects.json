@@ -1,0 +1,151 @@
+[
+  {
+    "id": "drishti_general_7th",
+    "type": "aspect",
+    "graha": "All Planets",
+    "sanskrit": "सर्वे ग्रहाः सप्तमं दृष्टिं ददति।",
+    "iast": "sarve grahāḥ saptamaṃ dr̥ṣṭiṃ dadati.",
+    "english": "All planets aspect the 7th house from their position.",
+    "hindi": "सभी ग्रह अपने स्थान से सप्तम भाव को दृष्टि देते हैं।",
+
+    "aspect_type": "general",
+    "aspect_house_offset": 7,
+
+    "strength": "full",
+    "nature": "regular_aspect",
+
+    "source": {
+      "text": "Brihat Parashara Hora Shastra",
+      "chapter": "Drishti Adhyaya",
+      "verse": null
+    },
+
+    "metadata": {
+      "tags": ["drishti", "aspect", "seventh", "all_planets"],
+      "accuracy_classical": 100
+    }
+  },
+
+  {
+    "id": "drishti_mars_special",
+    "type": "aspect",
+    "graha": "Mars",
+    "sanskrit": "मङ्गलः चतुर्थाष्टमदृष्टिभिः विशेषदृष्टिं करोति।",
+    "iast": "maṅgalaḥ caturthāṣṭama-dṛṣṭibhiḥ viśeṣa-dṛṣṭiṃ karoti.",
+    "english": "Mars has special aspects on the 4th and 8th houses from its position.",
+    "hindi": "मंगल की विशेष दृष्टि चतुर्थ और अष्टम भाव पर होती है।",
+
+    "aspect_type": "special",
+    "aspect_house_offset": [4, 8, 7],
+
+    "strength": {
+      "4th": "full",
+      "7th": "full",
+      "8th": "full"
+    },
+
+    "nature": "malefic_focus",
+
+    "source": {
+      "text": "BPHS",
+      "chapter": "Drishti",
+      "verse": null
+    },
+
+    "metadata": {
+      "tags": ["mars", "special_drishti", "4th", "8th"],
+      "accuracy_classical": 100
+    }
+  },
+
+  {
+    "id": "drishti_jupiter_special",
+    "type": "aspect",
+    "graha": "Jupiter",
+    "sanskrit": "गुरुः पञ्चमं नवमं च दृष्टिं ददाति विशेषतया।",
+    "iast": "guruḥ pañcamaṃ navamaṃ ca dṛṣṭiṃ dadāti viśeṣatayā.",
+    "english": "Jupiter has special aspects on the 5th and 9th houses.",
+    "hindi": "गुरु की विशेष दृष्टि पंचम और नवम भाव पर होती है।",
+
+    "aspect_type": "special",
+    "aspect_house_offset": [5, 9, 7],
+
+    "strength": {
+      "5th": "full",
+      "7th": "full",
+      "9th": "full"
+    },
+
+    "nature": "benefic_grace",
+
+    "source": {
+      "text": "BPHS",
+      "chapter": "Drishti"
+    },
+
+    "metadata": {
+      "tags": ["jupiter", "5th", "9th", "special_aspect"],
+      "accuracy_classical": 100
+    }
+  },
+
+  {
+    "id": "drishti_saturn_special",
+    "type": "aspect",
+    "graha": "Saturn",
+    "sanskrit": "शनिः तृतीयं दशमं च दृष्टिं ददाति विशेषतया।",
+    "iast": "śaniḥ tṛtīyaṃ daśamaṃ ca dṛṣṭiṃ dadāti viśeṣatayā.",
+    "english": "Saturn has special aspects on the 3rd and 10th houses.",
+    "hindi": "शनि की विशेष दृष्टि तृतीय और दशम भाव पर होती है।",
+
+    "aspect_type": "special",
+    "aspect_house_offset": [3, 10, 7],
+
+    "strength": {
+      "3rd": "full",
+      "7th": "full",
+      "10th": "full"
+    },
+
+    "nature": "pressure_aspect",
+
+    "source": {
+      "text": "BPHS",
+      "chapter": "Drishti"
+    },
+
+    "metadata": {
+      "tags": ["saturn", "3rd", "10th", "special_aspect"],
+      "accuracy_classical": 100
+    }
+  },
+
+  {
+    "id": "drishti_others_partial",
+    "type": "aspect",
+    "graha": "Mercury, Venus, Moon",
+    "sanskrit": "बुधशुक्रचन्द्राः केवलं सप्तमदृष्टिं कुर्वन्ति।",
+    "iast": "budha-śukra-candrāḥ kevalaṃ saptama-dṛṣṭiṃ kurvanti.",
+    "english": "Mercury, Venus, and Moon only aspect the 7th house.",
+    "hindi": "बुध, शुक्र और चन्द्र केवल सप्तम दृष्टि देते हैं।",
+
+    "aspect_type": "regular",
+    "aspect_house_offset": [7],
+
+    "strength": {
+      "7th": "full"
+    },
+
+    "nature": "regular_aspect",
+
+    "source": {
+      "text": "BPHS",
+      "chapter": "Drishti"
+    },
+
+    "metadata": {
+      "tags": ["mercury", "venus", "moon", "7th_aspect"],
+      "accuracy_classical": 100
+    }
+  }
+]

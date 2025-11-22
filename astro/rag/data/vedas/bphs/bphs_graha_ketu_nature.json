@@ -1,0 +1,129 @@
+{
+  "id": "bphs_graha_ketu_nature",
+  "graha": "Ketu",
+  "graha_sanskrit": "केतु",
+  "type": "graha_nature",
+
+  "sanskrit": "केतुर्भोग्यं च दत्त्वा च बन्धछेदं करिष्यति।\nवैराग्यं ज्ञानयुक्तं च मोक्षदः कीर्तितः सदा॥",
+  "iast": "ketur bhogyaṃ ca dattvā ca bandha-chedam kariṣyati.\nvairāgyaṃ jñāna-yuktaṃ ca mokṣa-daḥ kīrtitaḥ sadā॥",
+
+  "english": "Ketu grants experiences yet cuts attachments. He produces detachment, spiritual insight, intuition, sharp perception, and liberation. He represents past-life karmas, moksha, isolation, austerity, mystical sciences, and sudden separation. When afflicted he causes confusion, loss, instability, fears, and health troubles related to the nervous system and toxins.",
+  "hindi": "केतु अनुभव देता है परन्तु बन्धनों को काटता भी है। यह वैराग्य, आध्यात्मिक ज्ञान, अंतर्ज्ञान, तीक्ष्ण विवेक और मोक्ष का कारक है। यह पूर्वजन्म के कर्म, एकांत, तपस्या, रहस्यविद्या और अचानक अलगाव का प्रतिनिधित्व करता है। पीड़ित होने पर भ्रम, हानि, अस्थिरता, भय और तंत्रिका तंत्र से जुड़े रोग देता है।",
+
+  "core_qualities": {
+    "guna": "Tamasic (तमस्) with high Sattva tendency when strong",
+    "caste": "Muni / Ascetic",
+    "direction": "North-West (वायव्य)",
+    "temperament": "Detached, mystical, sharp, introspective",
+    "element": "Fire (Agni) — subtle, spiritual",
+    "nature": [
+      "Detachment and moksha",
+      "Psychic and intuitive perception",
+      "Past-life karmic unfolding",
+      "Mysticism, occult knowledge",
+      "Sudden separation and renunciation"
+    ]
+  },
+
+  "significations_classical": [
+    "Moksha and liberation",
+    "Renunciation and detachment",
+    "Siddhis, intuition, occult knowledge",
+    "Isolation, spiritual retreat",
+    "Past-life karmic influences",
+    "Diseases of nerves and sudden pains",
+    "Smoke, poisons, wounds, insects",
+    "Breaks, cuts, endings"
+  ],
+
+  "positive_manifestations": [
+    "Deep insight and spiritual intelligence",
+    "Strong intuition and psychic vision",
+    "Mastery in astrology, tantra, occult",
+    "Liberation from material burdens",
+    "Courage to detach from toxicity",
+    "Sharp analytical ability",
+    "Sudden spiritual awakening"
+  ],
+
+  "negative_manifestations": [
+    "Confusion and mental instability",
+    "Sudden losses or separations",
+    "Health issues involving nerves or feet",
+    "Addiction to occult or escapism",
+    "Fear, phobias, anxiety",
+    "Hallucinations or delusion",
+    "Self-isolation or withdrawal"
+  ],
+
+  "benefic_conditions": [
+    "Conjunction with Jupiter or Venus",
+    "Placement in 9th or 12th house",
+    "Strong in Upachaya houses",
+    "In Pisces or Sagittarius",
+    "Aspected by benefics",
+    "Strong in Shadbala"
+  ],
+
+  "malefic_conditions": [
+    "Afflicted by Rahu or Mars",
+    "Placement in 8th with malefic aspects",
+    "Conjunction with Moon (if Moon weak)",
+    "Debilitated-like in Gemini",
+    "Afflicted and retrograde"
+  ],
+
+  "physiological_classical": {
+    "governs": [
+      "Nervous system",
+      "Feet, toes",
+      "Wounds and cuts",
+      "Psychic sensitivity",
+      "Immune disturbances"
+    ],
+    "diseases_when_afflicted": [
+      "Nerve pain, neuralgia",
+      "Skin eruptions, allergies",
+      "Infections, parasites",
+      "Mental confusion or fear",
+      "Autoimmune reactions"
+    ]
+  },
+
+  "day_strength": "No weekday lordship; strongest during Ketu Kalam",
+
+  "metal_gemstone": {
+    "metal": "None (spiritual/detached nature)",
+    "gemstone": "Cat's Eye (Lehsunia)",
+    "gemstone_note": "Should be worn ONLY if Ketu is benefic; wrong usage brings spiritual or mental turmoil."
+  },
+
+  "remedial_measures_classical": [
+    "Mantra: ॐ कें केतवे नमः",
+    "Meditation and spiritual practices",
+    "Feeding stray dogs",
+    "Worship of Lord Ganesha",
+    "Offering durva grass",
+    "Charity to monks or ascetics"
+  ],
+
+  "source": {
+    "text": "Brihat Parashara Hora Shastra",
+    "chapter": "Graha Swabhava Adhyaya",
+    "verse_reference": "BPHS — Ketu Graha Nature"
+  },
+
+  "metadata": {
+    "tags": [
+      "ketu",
+      "moksha",
+      "detachment",
+      "intuition",
+      "occult",
+      "shadow",
+      "bphs"
+    ],
+    "accuracy_classical": 100,
+    "language": ["sa", "iast", "en", "hi"]
+  }
+}

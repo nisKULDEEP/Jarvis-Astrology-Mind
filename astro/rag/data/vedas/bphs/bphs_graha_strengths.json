@@ -1,0 +1,258 @@
+[
+  {
+    "id": "strength_sun",
+    "graha": "Sun",
+    "sanskrit": "सूर्यः मेषे उच्चः, तुलायां नीचः, सिंहः स्वक्षेत्रम्।",
+    "iast": "sūryaḥ meṣe uccaḥ, tulāyāṃ nīcaḥ, siṃhaḥ svakṣetram.",
+    "english": "Sun is exalted in Aries, debilitated in Libra, and owns Leo.",
+    "hindi": "सूर्य मेष में उच्च, तुला में नीच और सिंह का स्वामी है।",
+
+    "exaltation": { "sign": "Aries", "degree": 10 },
+    "debilitation": { "sign": "Libra", "degree": 10 },
+    "moolatrikona": { "sign": "Leo", "start_degree": 0, "end_degree": 20 },
+    "own_signs": ["Leo"],
+
+    "friends": ["Moon", "Mars", "Jupiter"],
+    "enemies": ["Venus", "Saturn"],
+    "neutral": ["Mercury"],
+
+    "nature": "Mild Malefic",
+
+    "source": {
+      "text": "Brihat Parashara Hora Shastra",
+      "chapter": "Graha Dignities",
+      "verse": null
+    },
+    "metadata": {
+      "category": "graha_strength",
+      "tags": ["sun", "leo", "exaltation", "debilitation", "moolatrikona"],
+      "accuracy_classical": 98
+    }
+  },
+  {
+    "id": "strength_moon",
+    "graha": "Moon",
+    "sanskrit": "चन्द्रः वृषभे उच्चः, वृश्चिके नीचः, कर्कटकः स्वक्षेत्रम्।",
+    "iast": "candraḥ vṛṣabhe uccaḥ, vṛścike nīcaḥ, karkatakaḥ svakṣetram.",
+    "english": "Moon is exalted in Taurus, debilitated in Scorpio, owns Cancer.",
+    "hindi": "चन्द्र वृषभ में उच्च, वृश्चिक में नीच और कर्क का स्वामी है।",
+
+    "exaltation": { "sign": "Taurus", "degree": 3 },
+    "debilitation": { "sign": "Scorpio", "degree": 3 },
+    "moolatrikona": { "sign": "Taurus", "start_degree": 0, "end_degree": 3 },
+    "own_signs": ["Cancer"],
+
+    "friends": ["Sun", "Mercury"],
+    "enemies": ["Saturn", "Rahu", "Ketu"],
+    "neutral": ["Mars", "Jupiter", "Venus"],
+
+    "nature": "Benefic",
+
+    "source": {
+      "text": "BPHS",
+      "chapter": "Graha Dignities"
+    },
+    "metadata": {
+      "category": "graha_strength",
+      "tags": ["moon", "cancer", "taurus", "exaltation"],
+      "accuracy_classical": 98
+    }
+  },
+  {
+    "id": "strength_mars",
+    "graha": "Mars",
+    "sanskrit": "मङ्गलः मकरस्थो उच्चो, कर्के नीचो, मेष-वृश्चिकयोः स्वामी।",
+    "iast": "maṅgalaḥ makarastḥo uccco, karke nīco, meṣa-vṛścikayoḥ svāmī.",
+    "english": "Mars is exalted in Capricorn, debilitated in Cancer, owns Aries and Scorpio.",
+    "hindi": "मंगल मकर में उच्च, कर्क में नीच, मेष और वृश्चिक का स्वामी है।",
+
+    "exaltation": { "sign": "Capricorn", "degree": 28 },
+    "debilitation": { "sign": "Cancer", "degree": 28 },
+    "moolatrikona": { "sign": "Aries", "start_degree": 0, "end_degree": 12 },
+    "own_signs": ["Aries", "Scorpio"],
+
+    "friends": ["Sun", "Moon", "Jupiter"],
+    "enemies": ["Mercury"],
+    "neutral": ["Venus", "Saturn"],
+
+    "nature": "Malefic",
+
+    "source": {
+      "text": "BPHS",
+      "chapter": "Graha Dignities"
+    },
+    "metadata": {
+      "category": "graha_strength",
+      "tags": ["mars", "aries", "capricorn", "exaltation"],
+      "accuracy_classical": 98
+    }
+  },
+  {
+    "id": "strength_mercury",
+    "graha": "Mercury",
+    "sanskrit": "बुधः कन्यायाम् उच्चः, मीनस्थो नीचः, मिथुन-कन्ययोः स्वामी।",
+    "iast": "budhaḥ kanyāyām uccaḥ, mīnastho nīcaḥ, mithuna-kanyayoḥ svāmī.",
+    "english": "Mercury is exalted in Virgo, debilitated in Pisces, owns Gemini and Virgo.",
+    "hindi": "बुध कन्या में उच्च, मीन में नीच, मिथुन और कन्या का स्वामी।",
+
+    "exaltation": { "sign": "Virgo", "degree": 15 },
+    "debilitation": { "sign": "Pisces", "degree": 15 },
+    "moolatrikona": { "sign": "Virgo", "start_degree": 15, "end_degree": 20 },
+    "own_signs": ["Gemini", "Virgo"],
+
+    "friends": ["Sun", "Venus"],
+    "enemies": ["Moon"],
+    "neutral": ["Mars", "Jupiter", "Saturn"],
+
+    "nature": "Mixed",
+
+    "source": {
+      "text": "BPHS"
+    },
+    "metadata": {
+      "category": "graha_strength",
+      "tags": ["mercury", "virgo", "gemini", "exaltation"],
+      "accuracy_classical": 98
+    }
+  },
+  {
+    "id": "strength_jupiter",
+    "graha": "Jupiter",
+    "sanskrit": "गुरुः कर्के उच्चः, मकरस्थो नीचः, धनु-मीनयोः स्वामी।",
+    "iast": "guruḥ karke uccaḥ, makarastḥo nīcaḥ, dhanu-mīnayoḥ svāmī.",
+    "english": "Jupiter is exalted in Cancer, debilitated in Capricorn, owns Sagittarius and Pisces.",
+    "hindi": "गुरु कर्क में उच्च, मकर में नीच, धनु और मीन का स्वामी।",
+
+    "exaltation": { "sign": "Cancer", "degree": 5 },
+    "debilitation": { "sign": "Capricorn", "degree": 5 },
+    "moolatrikona": { "sign": "Sagittarius", "start_degree": 0, "end_degree": 10 },
+    "own_signs": ["Sagittarius", "Pisces"],
+
+    "friends": ["Sun", "Moon", "Mars"],
+    "enemies": ["Mercury", "Venus"],
+    "neutral": ["Saturn"],
+
+    "nature": "Great Benefic",
+
+    "source": {
+      "text": "BPHS"
+    },
+    "metadata": {
+      "category": "graha_strength",
+      "tags": ["jupiter", "sagittarius", "pisces", "exaltation"],
+      "accuracy_classical": 98
+    }
+  },
+  {
+    "id": "strength_venus",
+    "graha": "Venus",
+    "sanskrit": "शुक्रः मीनस्थो उच्चः, कन्यायां नीचः, वृषभ-तुलयोः स्वामी।",
+    "iast": "śukraḥ mīnastho uccaḥ, kanyāyāṃ nīcaḥ, vṛṣabha-tulayor svāmī.",
+    "english": "Venus is exalted in Pisces, debilitated in Virgo, owns Taurus and Libra.",
+    "hindi": "शुक्र मीन में उच्च, कन्या में नीच, वृषभ और तुला का स्वामी।",
+
+    "exaltation": { "sign": "Pisces", "degree": 27 },
+    "debilitation": { "sign": "Virgo", "degree": 27 },
+    "moolatrikona": { "sign": "Libra", "start_degree": 0, "end_degree": 15 },
+    "own_signs": ["Taurus", "Libra"],
+
+    "friends": ["Mercury", "Saturn"],
+    "enemies": ["Sun", "Moon"],
+    "neutral": ["Mars", "Jupiter"],
+
+    "nature": "Benefic",
+
+    "source": {
+      "text": "BPHS"
+    },
+    "metadata": {
+      "category": "graha_strength",
+      "tags": ["venus", "taurus", "libra", "exaltation"],
+      "accuracy_classical": 98
+    }
+  },
+  {
+    "id": "strength_saturn",
+    "graha": "Saturn",
+    "sanskrit": "शनैश्चरः तुलायाम् उच्चः, मेषे नीचः, मकर-कुम्भयोः स्वामी।",
+    "iast": "śanaiścaraḥ tulāyām uccaḥ, meṣe nīcaḥ, makara-kumbhayoḥ svāmī.",
+    "english": "Saturn is exalted in Libra, debilitated in Aries, owns Capricorn and Aquarius.",
+    "hindi": "शनि तुला में उच्च, मेष में नीच, मकर और कुम्भ का स्वामी।",
+
+    "exaltation": { "sign": "Libra", "degree": 20 },
+    "debilitation": { "sign": "Aries", "degree": 20 },
+    "moolatrikona": { "sign": "Aquarius", "start_degree": 0, "end_degree": 20 },
+    "own_signs": ["Capricorn", "Aquarius"],
+
+    "friends": ["Mercury", "Venus"],
+    "enemies": ["Sun", "Moon"],
+    "neutral": ["Mars", "Jupiter"],
+
+    "nature": "Malefic",
+
+    "source": {
+      "text": "BPHS"
+    },
+    "metadata": {
+      "category": "graha_strength",
+      "tags": ["saturn", "capricorn", "aquarius", "exaltation"],
+      "accuracy_classical": 98
+    }
+  },
+  {
+    "id": "strength_rahu",
+    "graha": "Rahu",
+    "sanskrit": "राहुः वृषभस्थो उच्चकल्पितः, वृश्चिकस्थो नीचकল্পितः।",
+    "iast": "rāhuḥ vṛṣabhastho uccakalpitah, vṛścikastho nīcakalpitah.",
+    "english": "Rahu is considered exalted in Taurus, debilitated in Scorpio (according to classical commentators).",
+    "hindi": "राहु को वृषभ में उच्च और वृश्चिक में नीच माना जाता है (मतभेद संभव)।",
+
+    "exaltation": { "sign": "Taurus", "degree": null },
+    "debilitation": { "sign": "Scorpio", "degree": null },
+    "moolatrikona": null,
+    "own_signs": [],
+
+    "friends": ["Venus", "Saturn"],
+    "enemies": ["Sun", "Moon"],
+    "neutral": ["Mercury", "Mars", "Jupiter"],
+
+    "nature": "Shadow Malefic",
+
+    "source": {
+      "text": "Classical Nodal Interpretations"
+    },
+    "metadata": {
+      "category": "graha_strength",
+      "tags": ["rahu", "taurus", "scorpio"],
+      "accuracy_classical": 90
+    }
+  },
+  {
+    "id": "strength_ketu",
+    "graha": "Ketu",
+    "sanskrit": "केतुः वृश्चिकस्थो उच्चकल्पितः, वृषभस्थः नीचककल्पितः।",
+    "iast": "ketuḥ vṛścikastho uccakalpitah, vṛṣabhasthaḥ nīcakalpitah.",
+    "english": "Ketu is considered exalted in Scorpio, debilitated in Taurus.",
+    "hindi": "केतु को वृश्चिक में उच्च और वृषभ में नीच माना जाता है।",
+
+    "exaltation": { "sign": "Scorpio", "degree": null },
+    "debilitation": { "sign": "Taurus", "degree": null },
+    "moolatrikona": null,
+    "own_signs": [],
+
+    "friends": ["Mars", "Jupiter"],
+    "enemies": ["Venus"],
+    "neutral": ["Mercury", "Saturn", "Sun", "Moon"],
+
+    "nature": "Shadow Malefic",
+
+    "source": {
+      "text": "Classical Nodal Interpretations"
+    },
+    "metadata": {
+      "category": "graha_strength",
+      "tags": ["ketu", "scorpio", "taurus"],
+      "accuracy_classical": 90
+    }
+  }
+]

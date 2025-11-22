@@ -1,0 +1,57 @@
+{
+  "id": "bphs_house_03_sahaja",
+  "house": 3,
+  "name_sanskrit": "सहज भाव",
+  "name_english": "3rd House — Sahaja Bhava",
+  "type": "house_result",
+
+  "sanskrit": "सहजे वीर्यं पराक्रमं भ्रातृमित्रसंनिधिं च। लेखनवाद्यनृत्यादिषु कौशलं तृतीयात् ज्ञेयं नृणाम्॥",
+  "iast": "sahaje vīryaṃ parākramaṃ bhrātṛ-mitra-saṃnidhiṃ ca. lekhanavādya-nṛtyādiṣu kauśalaṃ tṛtīyāt jñeyaṃ nṛṇām.",
+
+  "english": "The 3rd house represents courage, vitality, initiative, younger siblings, communication skills, hobbies, arts, short journeys, and the ability to take risks. It is the house of self-effort and personal willpower.",
+  "hindi": "तृतीय भाव साहस, पराक्रम, उत्साह, छोटे भाई-बहन, संचार क्षमता, कलात्मक कौशल, शौक, और अल्प यात्राओं को दर्शाता है। यह भाव आत्म-प्रयास और इच्छाशक्ति का प्रतीक है।",
+
+  "core_significations": {
+    "personality": ["courage", "willpower", "initiative", "enthusiasm"],
+    "communication": ["writing", "speaking", "performing arts", "expression"],
+    "siblings": ["younger siblings", "siblings' welfare"],
+    "skills": ["arts", "music", "dance", "craftsmanship"],
+    "travel": ["short journeys", "frequent movement"],
+    "health": ["shoulders", "arms", "hands", "ears"]
+  },
+
+  "positive_results": [
+    "Strong courage and initiative",
+    "Success in self-made efforts",
+    "Talented in writing, arts, communication",
+    "Good relations with younger siblings",
+    "Energetic and adventurous personality"
+  ],
+
+  "negative_results": [
+    "Lack of courage or confidence",
+    "Difficulties with younger siblings",
+    "Weak communication skills",
+    "Obstacles in personal efforts",
+    "Health issues related to arms, ears, or shoulders"
+  ],
+
+  "influence_rules": {
+    "benefic_in_3rd": "Increases courage, writing skill, good sibling relations, artistic success.",
+    "malefic_in_3rd": "Sibling troubles, lack of confidence, obstacles in efforts.",
+    "3rd_lord_strong": "Self-made success, strong willpower, skill mastery.",
+    "3rd_lord_weak": "Dependency on others, fearfulness, slow progress."
+  },
+
+  "source": {
+    "text": "Brihat Parashara Hora Shastra",
+    "chapter": "Bhava Phala Adhyaya",
+    "verse_reference": "BPHS House 3 classical synthesis"
+  },
+
+  "metadata": {
+    "tags": ["sahaja", "house_3", "courage", "siblings", "arts", "communication", "bphs", "classical"],
+    "accuracy_classical": 100,
+    "language": ["sa", "iast", "en", "hi"]
+  }
+}

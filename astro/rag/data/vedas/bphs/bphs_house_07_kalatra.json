@@ -1,0 +1,69 @@
+{
+  "id": "bphs_house_07_kalatra",
+  "house": 7,
+  "name_sanskrit": "सप्तम भाव / कलत्र भाव",
+  "name_english": "7th House — Marriage, Partnerships, Sexual Union, Public Interactions",
+
+  "type": "house_result",
+
+  "sanskrit": "सप्तमे कलत्रसौख्यं मैथुनं यात्रया समम्।\nव्यवसायः परधनं च परलोकस्य दर्शनम्॥",
+  "iast": "saptame kalatra-saukhyaṃ maithunaṃ yātrayā samam.\nvyavasāyaḥ para-dhanaṃ ca para-lokasya darśanam.",
+
+  "english": "The 7th house signifies spouse, marriage, partnerships, unions, sexuality, public interactions, travel, trade, agreements, and long-term commitments. It shows the nature of relationships, cooperation, and ability to maintain harmony with others.",
+  "hindi": "सप्तम भाव जीवनसाथी, विवाह, साझेदारी, व्यापारिक सहयोग, यौन संबंध, जनसंपर्क और समझौतों का द्योतक है। यह बताता है कि व्यक्ति दूसरों के साथ कैसा व्यवहार करता है और जीवन में रिश्तों को कैसे निभाता है।",
+
+  "core_significations": {
+    "relationships": ["marriage", "spouse", "romantic partners", "sexual union"],
+    "business": ["partnerships", "contracts", "trade", "public dealings"],
+    "social": ["public reputation", "interactions", "alliances"],
+    "journeys": ["foreign travel", "distant journeys"]
+  },
+
+  "positive_results": [
+    "Happy marriage and harmonious partnerships",
+    "Successful business alliances",
+    "Ability to influence or negotiate with others",
+    "Strong public image and social respect",
+    "Attractive personality and relationship magnetism",
+    "Good sexual vitality and marital happiness"
+  ],
+
+  "negative_results": [
+    "Marital discord or delayed marriage",
+    "Breaks in partnerships or conflicts with spouse",
+    "Public criticism, scandals, or social issues",
+    "Sexual indulgence or lack of control",
+    "Infidelity, betrayal, or trust issues",
+    "Difficulties in long journeys or collaborations"
+  ],
+
+  "influence_rules": {
+    "benefic_in_7th": "Gives happy marriage, supportive spouse, fruitful alliances, and success in partnerships.",
+    "malefic_in_7th": "Causes marital tension, disputes with spouse, sexual problems, and weak alliances.",
+    "7th_lord_strong": "Brings prosperous marriage, good public dealings, and long-lasting partnerships.",
+    "7th_lord_weak": "Indicates delay in marriage, discord, loss of partner, weak business relations."
+  },
+
+  "source": {
+    "text": "Brihat Parashara Hora Shastra",
+    "chapter": "Bhava Phala Adhyaya",
+    "verse_reference": "BPHS House 7 classical synthesis"
+  },
+
+  "metadata": {
+    "tags": [
+      "kalatra",
+      "marriage",
+      "sexual_union",
+      "partnership",
+      "alliances",
+      "public_interaction",
+      "house_7",
+      "contracts",
+      "bphs",
+      "classical"
+    ],
+    "accuracy_classical": 100,
+    "language": ["sa", "iast", "en", "hi"]
+  }
+}

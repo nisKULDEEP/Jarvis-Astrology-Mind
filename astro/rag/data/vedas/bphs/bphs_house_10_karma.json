@@ -1,0 +1,85 @@
+{
+  "id": "bphs_house_10_karma",
+  "house": 10,
+  "name_sanskrit": "दशम भाव / कर्म भाव / राजभाव",
+  "name_english": "10th House — Karma, Profession, Status, Authority",
+
+  "type": "house_result",
+
+  "sanskrit": "कर्माणि जन्मनो गृह्यं राज्यमान्यं यशः सदा।\nदशमे भाव एतानि पराशरेण प्रकीर्तितम्॥",
+  "iast": "karmāṇi janmano gṛhyaṃ rājyamānyaṃ yaśaḥ sadā.\ndaśame bhāva etāni parāśareṇa prakīrtitam॥",
+
+  "english": "The 10th house signifies karma (actions), profession, career growth, status, authority, leadership, societal contribution, recognition, and reputation. It represents one’s work, achievements, responsibilities, and the honor earned through righteous actions.",
+  "hindi": "दशम भाव कर्म, व्यवसाय, कार्यक्षेत्र, प्रतिष्ठा, अधिकार, सामाजिक सम्मान और नेतृत्व क्षमता का सूचक है। यह कार्य-क्षमता, उपलब्धियाँ, समाज में स्थान और व्यक्ति के कर्मफल को दर्शाता है।",
+
+  "core_significations": {
+    "profession_career": [
+      "profession and livelihood",
+      "public reputation",
+      "leadership and administration",
+      "achievements and authority"
+    ],
+    "karma_and_action": [
+      "duty and responsibility",
+      "public service",
+      "daily work and long-term career",
+      "moral actions and fruits of deeds"
+    ],
+    "status_and_honor": [
+      "fame",
+      "recognition",
+      "social standing",
+      "government connection"
+    ],
+    "parents": ["status of father", "authority figures"],
+    "success": ["ambition", "career direction", "life mission"]
+  },
+
+  "positive_results": [
+    "High accomplishments and public recognition",
+    "Strong leadership qualities and administrative success",
+    "Stable and prosperous profession",
+    "Respect from government and authorities",
+    "Good reputation and social honor",
+    "Ability to influence masses and lead organizations"
+  ],
+
+  "negative_results": [
+    "Career instability or frequent changes",
+    "Loss of status, reputation issues",
+    "Conflicts with authority or government troubles",
+    "Failure to achieve professional goals",
+    "Public criticism or lack of recognition",
+    "Delay in establishing career direction"
+  ],
+
+  "influence_rules": {
+    "benefic_in_10th": "Gives royal success, fame, authority, recognition, and steady professional rise.",
+    "malefic_in_10th": "Creates struggles in profession, public criticism, and conflicts with superiors.",
+    "10th_lord_strong": "Brings success, discipline, national/international recognition, and stable profession.",
+    "10th_lord_weak": "Causes instability, job dissatisfaction, loss of position, and lack of career clarity."
+  },
+
+  "source": {
+    "text": "Brihat Parashara Hora Shastra",
+    "chapter": "Bhava Phala Adhyaya",
+    "verse_reference": "BPHS House 10 classical synthesis"
+  },
+
+  "metadata": {
+    "tags": [
+      "karma",
+      "profession",
+      "career",
+      "status",
+      "authority",
+      "fame",
+      "government",
+      "house_10",
+      "bphs",
+      "classical"
+    ],
+    "accuracy_classical": 100,
+    "language": ["sa", "iast", "en", "hi"]
+  }
+}

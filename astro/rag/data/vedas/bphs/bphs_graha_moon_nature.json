@@ -1,0 +1,120 @@
+{
+  "id": "bphs_graha_moon_nature",
+  "graha": "Moon",
+  "graha_sanskrit": "चन्द्र / सोम",
+  "type": "graha_nature",
+
+  "sanskrit": "चन्द्रः सौम्यः सदा शीतः सत्त्वगुणसमन्वितः।\nमनसः स्वामी स विज्ञेयः सौख्यशीतलवृत्तिकः॥",
+  "iast": "candraḥ saumyaḥ sadā śītaḥ sattvaguṇasamanvitaḥ.\nmanasaḥ svāmī sa vijñeyaḥ saukhya-śītala-vṛttikaḥ॥",
+
+  "english": "The Moon is gentle, cool, and endowed with sattva. He is the lord of the mind, nourisher of emotions, comfort, peace, and mental stability. He governs fertility, growth, nurturing, and emotional perception.",
+  "hindi": "चन्द्रमा सौम्य, शीतल और सत्त्वगुण से युक्त है। यह मन का स्वामी है — भावनाओं, सुख, शांति, पोषण, वृद्धि और मानसिक स्थिरता का कारक।",
+
+  "core_qualities": {
+    "guna": "Sattva (शुद्ध सत्त्व)",
+    "caste": "Vaishya",
+    "direction": "North-West",
+    "temperament": "Soft / Benefic (शीघ्रगामी सौम्य)",
+    "element": "Water",
+    "nature": ["Mind", "Emotions", "Mother", "Fertility", "Growth", "Peace"]
+  },
+
+  "significations_classical": [
+    "Mind & emotional being (मन)",
+    "Mother",
+    "Fertility and nourishment",
+    "Fluids, blood, milk",
+    "Childhood and growth",
+    "Sleep and psychological health",
+    "Travel, comfort, home",
+    "Beauty, nurturing, empathy"
+  ],
+
+  "positive_manifestations": [
+    "Strong emotional stability",
+    "Good intuition and sensitivity",
+    "Calmness, peace, and nurturing nature",
+    "Good memory and imagination",
+    "Popularity and likability",
+    "Gentle communication and creativity"
+  ],
+
+  "negative_manifestations": [
+    "Anxiety, emotional instability",
+    "Over-sensitivity or moodiness",
+    "Lack of confidence",
+    "Indecision and fearfulness",
+    "Disturbed sleep, mental stress",
+    "Dependence and emotional insecurity"
+  ],
+
+  "benefic_conditions": [
+    "When waxing (शुक्ल पक्ष चन्द्र)",
+    "When exalted (Taurus 3°)",
+    "In own sign (Cancer)",
+    "In kendra/trikona",
+    "Conjoined with benefics",
+    "Strong from Shadbala perspective"
+  ],
+
+  "malefic_conditions": [
+    "When waning (कृष्ण पक्ष चन्द्र)",
+    "When debilitated (Scorpio 3°)",
+    "Afflicted by Saturn, Rahu, or Ketu",
+    "In 6th, 8th, 12th houses depending on chart",
+    "Weak in Shadbala"
+  ],
+
+  "physiological_classical": {
+    "governs": [
+      "Fluids in the body",
+      "Blood",
+      "Mind and memory",
+      "Sleep",
+      "Face and left eye"
+    ],
+    "diseases_when_afflicted": [
+      "Cold, cough, chest congestion",
+      "Mental stress, anxiety",
+      "Hormonal imbalance",
+      "Indigestion due to emotions"
+    ]
+  },
+
+  "day_strength": "Strong on Monday",
+  "metal_gemstone": {
+    "metal": "Silver",
+    "gemstone": "Pearl (Moti)",
+    "gemstone_note": "Only recommended when Moon is weak and Lagna permits."
+  },
+
+  "remedial_measures_classical": [
+    "Chandra Mantra: ॐ सोमाय नमः",
+    "Fasting on Mondays",
+    "Meditation and water donation",
+    "Offering white rice, curd, milk",
+    "Worship of Goddess Parvati"
+  ],
+
+  "source": {
+    "text": "Brihat Parashara Hora Shastra",
+    "chapter": "Graha Swabhava Adhyaya",
+    "verse_reference": "BPHS Graha Nature — Chandra"
+  },
+
+  "metadata": {
+    "tags": [
+      "moon",
+      "chandra",
+      "som",
+      "graha_nature",
+      "mind",
+      "emotions",
+      "nurturing",
+      "water",
+      "bphs"
+    ],
+    "accuracy_classical": 100,
+    "language": ["sa", "iast", "en", "hi"]
+  }
+}

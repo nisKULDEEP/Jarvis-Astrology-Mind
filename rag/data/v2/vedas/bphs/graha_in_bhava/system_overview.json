@@ -1,0 +1,44 @@
+[
+  {
+    "id": "bphs_planet_in_house_system",
+    "source": "BPHS",
+    "chapter": "24-25",
+    "verse_start": null,
+    "verse_end": null,
+    "sanskrit": null,
+    "iast": "Graha Bhāva Phala",
+    "translation_en": "The effects of planets in houses are described in BPHS Chapters 24-25. Each of the 9 planets (Sun through Ketu) can occupy any of the 12 houses, creating 108 distinct combinations. The results depend on planetary strength, dignity, aspects, and house lordship.",
+    "translation_hi": null,
+    "commentary_en": "Planet-in-house combinations are fundamental to prediction. Chapter 24 covers 'Effects of the Bhava Lords' (how house lords placed in various houses affect results). Chapter 25 covers non-luminous planets (Mars through Ketu) in houses. The luminaries (Sun and Moon) are also detailed throughout various chapters.",
+    "effects": "Each planet in each house produces specific results related to both the planet's significations and the house's domain. Benefics generally improve house matters, malefics create challenges (except in upachaya houses). Lordship adds another layer of interpretation.",
+    "do": [],
+    "avoid": [],
+    "tags": ["graha", "bhava", "planet_in_house", "placement"],
+    "keywords": ["planet_placement", "house_results", "graha_bhava_phala", "108_combinations"],
+    "notes": {
+      "need_source": false,
+      "warnings": ["Full extraction of all 108 combinations requires extensive parsing - this provides system overview"]
+    }
+  },
+  {
+    "id": "bphs_interpretation_principles",
+    "source": "BPHS",
+    "chapter": "24",
+    "verse_start": null,
+    "verse_end": null,
+    "sanskrit": null,
+    "iast": null,
+    "translation_en": "When interpreting planet-in-house results, consider: (1) Natural benefic/malefic status, (2) Functional benefic/malefic status (house lordship), (3) Planetary strength and dignity, (4) Aspects received, (5) House type (kendra, trikona, dusthana, upachaya), (6) Planets conjunct, and (7) Dasha timing.",
+    "translation_hi": null,
+    "commentary_en": "BPHS emphasizes a multi-layered approach to interpretation. A naturally malefic planet can give good results if it's a yoga karaka or well-placed. Similarly, natural benefics can cause problems if they're functional malefics. Context is everything in Vedic astrology.",
+    "effects": "Accurate prediction requires synthesizing multiple factors. The same planet in the same house can give vastly different results in different charts based on these modifying factors.",
+    "do": ["Consider all factors before prediction", "Analyze strength and dignity", "Check aspects and conjunctions"],
+    "avoid": ["Simplistic planet-house interpretations", "Ignoring functional nature"],
+    "tags": ["interpretation", "principles", "prediction"],
+    "keywords": ["interpretation", "prediction_method", "synthesis", "context"],
+    "notes": {
+      "need_source": false,
+      "warnings": []
+    }
+  }
+]

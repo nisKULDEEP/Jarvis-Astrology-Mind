@@ -1,0 +1,317 @@
+[
+  {
+    "id": "bphs_ch46_vimshottari_system",
+    "source": "BPHS",
+    "chapter": "46",
+    "verse_start": null,
+    "verse_end": null,
+    "sanskrit": null,
+    "iast": "Viṁśottarī",
+    "translation_en": "Vimshottari Dasha is the primary dasha system with a cycle of 120 years divided among 9 planets. The sequence is: Ketu (7 years), Venus/Śukra (20 years), Sun/Sūrya (6 years), Moon/Candra (10 years), Mars/Maṅgala (7 years), Rahu (18 years), Jupiter/Guru (16 years), Saturn/Śani (19 years), Mercury/Budha (17 years).",
+    "translation_hi": null,
+    "commentary_en": "Vimshottari is the most widely used dasha system in Vedic astrology. The dasha order and years are fixed. The starting dasha is determined by the nakshatra of the Moon at birth, and the balance is calculated based on the Moon's position within that nakshatra.",
+    "effects": "Vimshottari Dasha timing system reveals when specific planetary results will manifest in life. The sequence repeats after 120 years. Each mahadasha is subdivided into 9 antardashas following the same planetary sequence.",
+    "do": [],
+    "avoid": [],
+    "tags": ["dasha", "vimshottari", "timing", "mahadasha", "system"],
+    "keywords": ["vimshottari", "120_years", "dasha_sequence", "timing", "nakshatra"],
+    "notes": {
+      "need_source": false,
+      "warnings": ["Verse numbers not specified in source for dasha calculation method"]
+    }
+  },
+  {
+    "id": "bphs_ch47_surya_mahadasha_favorable",
+    "source": "BPHS",
+    "chapter": "47",
+    "verse_start": 7,
+    "verse_end": 11,
+    "sanskrit": null,
+    "iast": "Sūrya Daśā",
+    "translation_en": "During the Dasha of Sūrya there is acquisition of wealth, great felicity and honours from the Government, if at the time of birth Sūrya is in his own Rāśi, in his exaltation Rāśi, in a Kendra, in Labh, be associated with the Lord of Dharm, or the Lord of Karm and strong in his Varga. The native will be blessed with a son (children), if Sūrya is with the Lord of Putr. The native will acquire elephants and other kinds of wealth, if Sūrya is associated with the Lord of Dhan. The native will enjoy comforts of conveyances, if Sūrya is associated with the Lord of Bandhu. He attains a high position, like that of Army Chief, by the beneficence of the king and enjoys all kinds of happiness. Thus during the Dasha of a strong (and favourable) Sūrya there are acquisitions of clothes, agricultural products, wealth, honours, conveyances etc.",
+    "translation_hi": null,
+    "commentary_en": "Favorable Sun Mahadasha occurs when Sun is well-placed (own sign Leo, exaltation Aries, angular houses, 11th house) and associated with benefic house lords. Results include government recognition, wealth, children, property, vehicles, and high positions.",
+    "effects": "Strong Sun Dasha brings authority, recognition, government favors, wealth accumulation, children, property, vehicles, and leadership positions. Effects are most pronounced when Sun is dignified and well-associated.",
+    "do": ["Seek government positions", "Pursue authority roles", "Invest in property", "Focus on dharmic actions"],
+    "avoid": [],
+    "tags": ["dasha", "surya", "sun", "mahadasha", "favorable_results"],
+    "keywords": ["sun_dasha", "government_honors", "wealth", "children", "authority", "vehicles", "property"],
+    "notes": {
+      "need_source": false,
+      "warnings": ["Sanskrit verses not provided in source HTML"]
+    }
+  },
+  {
+    "id": "bphs_ch47_surya_mahadasha_unfavorable",
+    "source": "BPHS",
+    "chapter": "47",
+    "verse_start": 12,
+    "verse_end": 15,
+    "sanskrit": null,
+    "iast": "Sūrya Daśā",
+    "translation_en": "During the Dasha of Sūrya there will be anxieties, loss of wealth, punishment from Government, defamation, opposition by kinsmen, distress to father, (in)auspicious happenings at home, distress to paternal and maternal uncles etc., anxiety and inimical relations with other people for no reason whatsoever, should Sūrya be in his Rāśi of debilitation, be weak in Ari, Randhr, or Vyaya, or be associated with malefic Grahas, or with the Lord of Ari, Randhr, or Vyaya. There will be some favourable effects at times, if in the above situations Sūrya receives a Drishti from benefic Grahas. The effects will always be unfavourable, when malefic Grahas give a Drishti to Sūrya.",
+    "translation_hi": null,
+    "commentary_en": "Unfavorable Sun Mahadasha occurs when Sun is debilitated (Libra), in dusthana houses (6th, 8th, 12th), or associated with malefics. Results include government punishment, wealth loss, family conflicts, father's distress, and unnecessary enmities.",
+    "effects": "Weak Sun Dasha brings anxiety, wealth loss, government troubles, defamation, family opposition, father's suffering, and conflicts. The severity depends on malefic associations and aspects.",
+    "do": [],
+    "avoid": ["Conflicts with authority", "Risky government dealings", "Ego-driven actions", "Neglecting father"],
+    "tags": ["dasha", "surya", "sun", "mahadasha", "unfavorable_results"],
+    "keywords": ["sun_dasha", "government_punishment", "wealth_loss", "father_distress", "defamation", "anxiety"],
+    "notes": {
+      "need_source": false,
+      "warnings": ["Sanskrit verses not provided in source HTML"]
+    }
+  },
+  {
+    "id": "bphs_ch47_chandra_mahadasha_favorable",
+    "source": "BPHS",
+    "chapter": "47",
+    "verse_start": 16,
+    "verse_end": 22,
+    "sanskrit": null,
+    "iast": "Candra Daśā",
+    "translation_en": "During the Dasha of Candra from its commencement to the end there will be opulence and glory, good fortune, gain of wealth, auspicious functions at home, dawn of fortune, attainment of a high position in Government, acquisition of conveyances, clothes, birth of children and acquisition of cattle, should Candra be in her exaltation, in her own Rāśi, in Kendra, in Labh, Dharm, or Putr, be associated with, or receives a Drishti from benefics, be fully powerful and is associated with the Lord of Karm, Dharm, or Bandhu. There will be extraordinary gains of wealth and luxuries, if such a Candra is in Dhan Bhava.",
+    "translation_hi": null,
+    "commentary_en": "Favorable Moon Mahadasha occurs when Moon is exalted (Taurus), in own sign (Cancer), in angular/trine/11th houses, waxing, and well-aspected. Results include prosperity, government position, children, vehicles, and cattle/property.",
+    "effects": "Strong Moon Dasha brings continuous prosperity, fortune, wealth, family celebrations, government positions, vehicles, children, and cattle. Results are extraordinary when Moon is in 2nd house.",
+    "do": ["Seek public positions", "Invest in real estate", "Focus on family welfare", "Engage in charitable activities"],
+    "avoid": [],
+    "tags": ["dasha", "chandra", "moon", "mahadasha", "favorable_results"],
+    "keywords": ["moon_dasha", "prosperity", "fortune", "government_position", "children", "vehicles", "wealth"],
+    "notes": {
+      "need_source": false,
+      "warnings": ["Sanskrit verses not provided in source HTML"]
+    }
+  },
+  {
+    "id": "bphs_ch47_chandra_mahadasha_unfavorable",
+    "source": "BPHS",
+    "chapter": "47",
+    "verse_start": 23,
+    "verse_end": 26,
+    "sanskrit": null,
+    "iast": "Candra Daśā",
+    "translation_en": "Should Candra be waning, or in her debilitation Rāśi, there will be loss of wealth in her Dasha. If Candra is in Sahaj, there will be happiness off and on. If Candra is associated with malefics, there will be idiocy, mental tension, trouble from employees and mother and loss of wealth. If waning Candra is in Ari, Randhr, or Vyaya, or is associated with malefics, there will be inimical relations with Government, loss of wealth, distress to mother and similar evil effects. If a strong Candra is placed in Ari, Randhr, or Vyaya there will be troubles and good times off and on.",
+    "translation_hi": null,
+    "commentary_en": "Unfavorable Moon Mahadasha occurs when Moon is waning, debilitated (Scorpio), in dusthana houses, or afflicted by malefics. Results include mental disturbances, wealth loss, mother's suffering, employee troubles, and government conflicts.",
+    "effects": "Weak Moon Dasha brings mental tension, wealth loss, mother's distress, employee problems, and fluctuating fortunes. The severity increases with waning phase and malefic associations.",
+    "do": [],
+    "avoid": ["Mental stress activities", "Conflicts with mother", "Unstable investments", "Neglecting mental health"],
+    "tags": ["dasha", "chandra", "moon", "mahadasha", "unfavorable_results"],
+    "keywords": ["moon_dasha", "mental_tension", "wealth_loss", "mother_distress", "waning_moon", "idiocy"],
+    "notes": {
+      "need_source": false,
+      "warnings": ["Sanskrit verses not provided in source HTML"]
+    }
+  },
+  {
+    "id": "bphs_ch47_mangala_mahadasha_favorable",
+    "source": "BPHS",
+    "chapter": "47",
+    "verse_start": 27,
+    "verse_end": 32,
+    "sanskrit": null,
+    "iast": "Maṅgala Daśā",
+    "translation_en": "If Maṅgala is in his exaltation, in his Multrikon, in his own Rāśi, in Kendra, in Labh, or Dhan Bhava with strength, in a benefic Aṁśa (Navāṁśa) and is associated with a benefic, there will be during his Dasha acquisition of kingdom (attainment of a high administrative, or political position in Government, gain of wealth and land), recognition by Government, gain of wealth from foreign countries and acquisition of conveyances and ornaments. There will also be happiness and good relations with co-borns. If Maṅgala with strength is placed in a Kendra, or in Sahaj, there will be gain of wealth through valour, victory over enemies, happiness from wife and children. There will, however, be a possibility of some unfavourable effects at the end of the Dasha.",
+    "translation_hi": null,
+    "commentary_en": "Favorable Mars Mahadasha occurs when Mars is exalted (Capricorn), in own signs (Aries, Scorpio), in moolatrikona (first 12° Aries), in angular houses, or 11th/2nd houses with strength. Results include high positions, land, foreign wealth, vehicles, jewelry, and sibling harmony.",
+    "effects": "Strong Mars Dasha brings administrative positions, land ownership, foreign income, vehicles, ornaments, sibling happiness, victory over enemies, and family joy. Some challenges may arise toward the end.",
+    "do": ["Pursue administrative roles", "Invest in land/property", "Engage in competitive fields", "Strengthen sibling bonds"],
+    "avoid": [],
+    "tags": ["dasha", "mangala", "mars", "mahadasha", "favorable_results"],
+    "keywords": ["mars_dasha", "administrative_position", "land_wealth", "foreign_income", "victory", "siblings"],
+    "notes": {
+      "need_source": false,
+      "warnings": ["Sanskrit verses not provided in source HTML"]
+    }
+  },
+  {
+    "id": "bphs_ch47_mangala_mahadasha_unfavorable",
+    "source": "BPHS",
+    "chapter": "47",
+    "verse_start": 33,
+    "verse_end": 33,
+    "sanskrit": null,
+    "iast": "Maṅgala Daśā",
+    "translation_en": "If Maṅgala is in his debilitation Rāśi, weak, in an inauspicious Bhava, or is associated with, or receives a Drishti from malefics, there will be in his Dasha loss of wealth, distress and similar unfavourable effects.",
+    "translation_hi": null,
+    "commentary_en": "Unfavorable Mars Mahadasha occurs when Mars is debilitated (Cancer), weak, in dusthana houses (6th, 8th, 12th), or afflicted by malefics. Results include wealth loss and general distress.",
+    "effects": "Weak Mars Dasha brings wealth loss, distress, conflicts, accidents, and health issues related to blood, injuries, or surgeries.",
+    "do": [],
+    "avoid": ["Aggressive actions", "Risky investments", "Physical confrontations", "Impulsive decisions"],
+    "tags": ["dasha", "mangala", "mars", "mahadasha", "unfavorable_results"],
+    "keywords": ["mars_dasha", "wealth_loss", "distress", "debilitated_mars", "affliction"],
+    "notes": {
+      "need_source": false,
+      "warnings": ["Sanskrit verses not provided in source HTML", "Brief description in source"]
+    }
+  },
+  {
+    "id": "bphs_ch47_rahu_mahadasha_favorable",
+    "source": "BPHS",
+    "chapter": "47",
+    "verse_start": 34,
+    "verse_end": 39,
+    "sanskrit": null,
+    "iast": "Rāhu Daśā",
+    "translation_en": "The exaltation Rāśi of Rāhu is Vrishabh (Taurus). The Multrikonas of Rāhu is Mithun (Gemini). The own Rāśis of Rāhu are Kumbh (Aquarius). Some sages have expressed the view, that Kanya (Virgo) is the own Rāśi of Rāhu. Should Rāhu be in his exaltation Rāśi etc., there will be during the Dasha of Rāhu great happiness from acquisition of wealth, agricultural products etc., acquisition of conveyances with the help of friends and Government, construction of a new house, birth of sons (children), religious inclinations, recognition from Government of foreign countries and gain of wealth, clothes etc. If Rāhu be associated with, or receives a Drishti from benefics, be in a benefic Rāśi and be in Tanu, Bandhu, Yuvati, Karm, Labh, or Sahaj, there will be during his Dasha all kinds of comforts by the beneficence of the Government, acquisition of wealth through a foreign Government, or sovereign and felicity at home.",
+    "translation_hi": null,
+    "commentary_en": "Favorable Rahu Mahadasha occurs when Rahu is in favorable positions (exalted in Taurus, own signs Aquarius/Gemini/possibly Virgo) and well-placed in houses 1, 3, 4, 7, 10, 11 with benefic aspects. Results include wealth, agriculture success, vehicles, house construction, children, foreign recognition, and government favors.",
+    "effects": "Strong Rahu Dasha brings wealth, agricultural prosperity, vehicles through government/friends support, new house, children, spiritual inclinations, foreign government recognition, and material comforts.",
+    "do": ["Pursue foreign connections", "Seek government support", "Invest in property", "Engage in spiritual practices"],
+    "avoid": [],
+    "tags": ["dasha", "rahu", "north_node", "mahadasha", "favorable_results"],
+    "keywords": ["rahu_dasha", "foreign_recognition", "wealth", "house_construction", "children", "government_favors"],
+    "notes": {
+      "need_source": false,
+      "warnings": ["Sanskrit verses not provided in source HTML"]
+    }
+  },
+  {
+    "id": "bphs_ch47_rahu_mahadasha_unfavorable",
+    "source": "BPHS",
+    "chapter": "47",
+    "verse_start": 40,
+    "verse_end": 43,
+    "sanskrit": null,
+    "iast": "Rāhu Daśā",
+    "translation_en": "If Rāhu is in Randhr, or Vyaya Bhava, there will be during his Dasha all kinds of troubles and distress. If Rāhu is associated with a malefic, or a Marak Grah, or is in his debilitation Rāśi, there will be loss of position, destruction of his residential house, mental agony, trouble to wife and children and misfortune of getting bad food. There will be loss of wealth at the commencement of the Dasha, some relief and gain of wealth in his own country and distress and anxieties during the last portion of the Dasha.",
+    "translation_hi": null,
+    "commentary_en": "Unfavorable Rahu Mahadasha occurs when Rahu is in 8th or 12th house, associated with malefics or maraka planets, or debilitated (Scorpio). Results include position loss, house destruction, mental agony, family troubles, poor food/health. The dasha has difficult beginning and end with some middle relief.",
+    "effects": "Weak Rahu Dasha brings position loss, property damage, mental suffering, family distress, health issues, wealth loss at beginning and end with temporary middle-period relief.",
+    "do": [],
+    "avoid": ["Foreign ventures during weak periods", "Major property transactions", "Conflicts with spouse/children", "Unhealthy lifestyle"],
+    "tags": ["dasha", "rahu", "north_node", "mahadasha", "unfavorable_results"],
+    "keywords": ["rahu_dasha", "position_loss", "mental_agony", "property_destruction", "family_troubles", "wealth_loss"],
+    "notes": {
+      "need_source": false,
+      "warnings": ["Sanskrit verses not provided in source HTML"]
+    }
+  },
+  {
+    "id": "bphs_ch47_guru_mahadasha_favorable",
+    "source": "BPHS",
+    "chapter": "47",
+    "verse_start": 45,
+    "verse_end": 48,
+    "sanskrit": null,
+    "iast": "Guru Daśā",
+    "translation_en": "If Guru is in his exaltation, his own Rāśi, his Multrikon, in Karm, Putr, or Dharm Bhava, in his own Navāṁśa, or in his exalted Navāṁśa, there will be during his Dasha: acquisition of kingdom, great felicity, recognition by Government, acquisition of conveyances and clothes, devotion to deities and Brahmins, happiness in respect of his wife and children and success in the performance of religious sacrifices (oblations).",
+    "translation_hi": null,
+    "commentary_en": "Favorable Jupiter Mahadasha occurs when Jupiter is exalted (Cancer), in own signs (Sagittarius, Pisces), in moolatrikona (first 10° Sagittarius), in houses 5, 9, or 10, and well-placed in navamsha. Results include high positions, government recognition, vehicles, spiritual devotion, family happiness, and success in religious activities.",
+    "effects": "Strong Jupiter Dasha brings kingdom/high authority, felicity, government recognition, vehicles, clothes/material comforts, spiritual devotion, brahmin blessings, wife-children happiness, and success in religious ceremonies.",
+    "do": ["Pursue leadership roles", "Engage in spiritual practices", "Support brahmins/teachers", "Perform religious ceremonies", "Focus on family welfare"],
+    "avoid": [],
+    "tags": ["dasha", "guru", "jupiter", "mahadasha", "favorable_results"],
+    "keywords": ["jupiter_dasha", "kingdom", "government_recognition", "spiritual_devotion", "family_happiness", "religious_success"],
+    "notes": {
+      "need_source": false,
+      "warnings": ["Sanskrit verses not provided in source HTML"]
+    }
+  },
+  {
+    "id": "bphs_ch47_guru_mahadasha_unfavorable",
+    "source": "BPHS",
+    "chapter": "47",
+    "verse_start": 49,
+    "verse_end": 51,
+    "sanskrit": null,
+    "iast": "Guru Daśā",
+    "translation_en": "If Guru is in his debilitation Rāśi, combust, associated with malefics, or in Ari, or Randhr, there will be during his Dasha loss of residential premises, anxiety, distress to children, loss of cattle and pilgrimage. The Dasha will give some unfavourable effects at its commencement only. During the later part of the Dasha there will be good effects, like gain of wealth, awards from and recognition by Government.",
+    "translation_hi": null,
+    "commentary_en": "Unfavorable Jupiter Mahadasha occurs when Jupiter is debilitated (Capricorn), combust (close to Sun), afflicted by malefics, or in 6th/8th houses. Results initially include property loss, anxiety, children's troubles, cattle loss, and forced pilgrimage. However, the latter part of dasha brings improvement with wealth gains and government recognition.",
+    "effects": "Weak Jupiter Dasha starts with property loss, anxiety, children's distress, and cattle/wealth loss, but improves significantly in later period with wealth gains and government awards.",
+    "do": ["Maintain patience through initial period", "Strengthen Jupiter through remedies", "Avoid major decisions early in dasha"],
+    "avoid": ["Property transactions in early dasha", "Neglecting children", "Excessive optimism initially"],
+    "tags": ["dasha", "guru", "jupiter", "mahadasha", "unfavorable_results", "improvement"],
+    "keywords": ["jupiter_dasha", "property_loss", "children_distress", "initial_trouble", "later_improvement", "government_awards"],
+    "notes": {
+      "need_source": false,
+      "warnings": ["Sanskrit verses not provided in source HTML"]
+    }
+  },
+  {
+    "id": "bphs_ch47_shani_mahadasha_favorable",
+    "source": "BPHS",
+    "chapter": "47",
+    "verse_start": 53,
+    "verse_end": 56,
+    "sanskrit": null,
+    "iast": "Śani Daśā",
+    "translation_en": "If Śani is in his exaltation, in his own Rāśi, or in Multrikon, or friendly Rāśi, in his own, or exalted Navāṁśa and in Sahaj, or Labh, there will be during his Dasha recognition by Government, opulence and glory, name and fame, success in the educational sphere, acquisition of conveyances and ornaments etc., gain of wealth, favours from Government, attainment of a high position, like Commander of an Army, acquisition of a kingdom, benevolence of goddess Lakshmi, gain of property and birth of children.",
+    "translation_hi": null,
+    "commentary_en": "Favorable Saturn Mahadasha occurs when Saturn is exalted (Libra), in own signs (Capricorn, Aquarius), in moolatrikona (first 20° Aquarius), in friendly signs, well-placed in navamsha, and located in 3rd or 11th houses. Results include government recognition, fame, education success, vehicles, ornaments, wealth, high military/administrative positions, and children.",
+    "effects": "Strong Saturn Dasha brings government recognition, fame, education achievements, vehicles, jewelry, wealth, high positions including army command, kingdom/authority, Lakshmi's blessings, property, and children.",
+    "do": ["Pursue long-term goals", "Seek government positions", "Invest in property", "Focus on discipline and hard work", "Support subordinates"],
+    "avoid": [],
+    "tags": ["dasha", "shani", "saturn", "mahadasha", "favorable_results"],
+    "keywords": ["saturn_dasha", "government_recognition", "fame", "education_success", "army_command", "property", "children"],
+    "notes": {
+      "need_source": false,
+      "warnings": ["Sanskrit verses not provided in source HTML"]
+    }
+  },
+  {
+    "id": "bphs_ch47_shani_mahadasha_unfavorable",
+    "source": "BPHS",
+    "chapter": "47",
+    "verse_start": 57,
+    "verse_end": 60,
+    "sanskrit": null,
+    "iast": "Śani Daśā",
+    "translation_en": "If Śani is in Ari, Randhr, or Vyaya, in his debilitation Rāśi, or combust, there will be during his Dasha ill effects from poison, injury from weapons, separation from father, distress to wife and children, disaster, as a result of displeasure of Government, imprisonment etc. If Śani receives a Drishti from, or is associated with a benefic, is placed in a Kendra, or in a Trikon, in Dhanu, or in Meen, there will be acquisition of a kingdom, conveyances and clothes.",
+    "translation_hi": null,
+    "commentary_en": "Unfavorable Saturn Mahadasha occurs when Saturn is in dusthana houses (6th, 8th, 12th), debilitated (Aries), or combust. Results include poisoning, weapon injuries, father separation, family distress, government displeasure, and imprisonment. However, benefic aspects or placement in angular/trine houses, especially Sagittarius or Pisces, can still bring kingdom, vehicles, and clothes.",
+    "effects": "Weak Saturn Dasha brings poison/health dangers, injuries, father separation, wife-children distress, government troubles, and imprisonment. Benefic aspects can mitigate and bring positive results.",
+    "do": [],
+    "avoid": ["Conflicts with government", "Risky activities", "Neglecting safety", "Father-related conflicts", "Criminal activities"],
+    "tags": ["dasha", "shani", "saturn", "mahadasha", "unfavorable_results"],
+    "keywords": ["saturn_dasha", "poison", "weapon_injury", "father_separation", "imprisonment", "government_displeasure"],
+    "notes": {
+      "need_source": false,
+      "warnings": ["Sanskrit verses not provided in source HTML"]
+    }
+  },
+  {
+    "id": "bphs_ch47_budha_mahadasha_favorable",
+    "source": "BPHS",
+    "chapter": "47",
+    "verse_start": 62,
+    "verse_end": 65,
+    "sanskrit": null,
+    "iast": "Budha Daśā",
+    "translation_en": "If Budha is in his exaltation, in his own, in a friendly Rāśi, or in Labh, Putr, or Dharm, there will be during his Dasha acquisition of wealth, gain of reputation, improvement in knowledge, benevolence of Government, auspicious functions, happiness from wife and children, good health, availability of sweetish preparations, profits in business etc. If Budha receives a Drishti from a benefic, is in Dharm, or is the Lord of Karm, the aforesaid beneficial results will be experienced in full and there will be great felicity all-round.",
+    "translation_hi": null,
+    "commentary_en": "Favorable Mercury Mahadasha occurs when Mercury is exalted (Virgo), in own signs (Gemini, Virgo), in friendly signs, or in 5th, 9th, or 11th houses. Results include wealth, reputation, knowledge, government support, celebrations, family happiness, health, sweets, and business profits. Results are enhanced if Mercury receives benefic aspects, is in 9th house, or rules the 10th house.",
+    "effects": "Strong Mercury Dasha brings wealth, reputation, knowledge advancement, government benevolence, family celebrations, wife-children happiness, good health, sweet foods, business profits, and all-round felicity.",
+    "do": ["Pursue education", "Engage in business/commerce", "Develop communication skills", "Network and socialize", "Focus on health"],
+    "avoid": [],
+    "tags": ["dasha", "budha", "mercury", "mahadasha", "favorable_results"],
+    "keywords": ["mercury_dasha", "wealth", "reputation", "knowledge", "business_profits", "family_happiness", "government_support"],
+    "notes": {
+      "need_source": false,
+      "warnings": ["Sanskrit verses not provided in source HTML"]
+    }
+  },
+  {
+    "id": "bphs_ch47_budha_mahadasha_unfavorable",
+    "source": "BPHS",
+    "chapter": "47",
+    "verse_start": 66,
+    "verse_end": 70,
+    "sanskrit": null,
+    "iast": "Budha Daśā",
+    "translation_en": "If Budha is associated with a malefic, there will be during his Dasha punishment by Government, inimical relations with kinsmen, journey to a foreign country, dependence on others and the possibility of urinary troubles. If Budha is in Ari, Randhr, or Vyaya, there will be loss of wealth, due to indulgence in lascivious activities, possibility of suffering from rheumatism and jaundice, danger of thefts and malevolence of Government, loss of land and cattle etc. At the commencement of the Dasha of Budha, there will be gains of wealth, betterment in the educational sphere, birth of children and happiness. In the middle of the Dasha, there will be recognition from Government.",
+    "translation_hi": null,
+    "commentary_en": "Unfavorable Mercury Mahadasha occurs when Mercury is associated with malefics or placed in dusthana houses (6th, 8th, 12th). Results include government punishment, family conflicts, foreign travel (forced), dependence, urinary troubles, wealth loss from sensual indulgence, rheumatism, jaundice, thefts, and land/cattle loss. Interestingly, the beginning and middle period still show some positive results (wealth, education, children, government recognition).",
+    "effects": "Afflicted Mercury Dasha brings government punishment, kinsmen conflicts, forced foreign travel, dependence, urinary issues, wealth loss from lust, rheumatism, jaundice, theft dangers, and property loss. However, early dasha shows some positive results.",
+    "do": [],
+    "avoid": ["Lascivious activities", "Conflicts with relatives", "Trusting strangers", "Neglecting health", "Government confrontations"],
+    "tags": ["dasha", "budha", "mercury", "mahadasha", "unfavorable_results"],
+    "keywords": ["mercury_dasha", "government_punishment", "kinsmen_conflicts", "urinary_troubles", "rheumatism", "theft", "wealth_loss"],
+    "notes": {
+      "need_source": false,
+      "warnings": ["Sanskrit verses not provided in source HTML", "Source indicates some mixed results even in afflicted dasha"]
+    }
+  }
+]

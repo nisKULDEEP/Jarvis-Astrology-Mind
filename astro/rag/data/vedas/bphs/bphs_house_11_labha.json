@@ -1,0 +1,86 @@
+{
+  "id": "bphs_house_11_labha",
+  "house": 11,
+  "name_sanskrit": "लाभ भाव",
+  "name_english": "11th House — Gains, Desires, Income, Networks",
+
+  "type": "house_result",
+
+  "sanskrit": "आयलाभव्यये दृष्ट्वा लाभो मित्रसमागमः।\nकामसिद्धिश्च विख्यातो लाभभावो द्विजोत्तमैः॥",
+  "iast": "āyalābhavyaye dṛṣṭvā lābho mitrasamāgamaḥ.\nkāmasiddhiśca vikhyāto lābhabhāvo dvijottamaiḥ॥",
+
+  "english": "The 11th house signifies gains, fulfillment of desires, prosperity, income, expansion, networks, friendships, and all forms of material increase. It represents the rewards of one’s actions and the ability to manifest aspirations.",
+  "hindi": "एकादश भाव लाभ, आय, इच्छाओं की पूर्ति, मित्र मंडली, नेटवर्क, उन्नति और सभी प्रकार की वृद्धि का द्योतक है। यह व्यक्ति के कर्मों से मिलने वाले फल, उपलब्धियाँ और भौतिक समृद्धि को दर्शाता है।",
+
+  "core_significations": {
+    "income_and_gains": [
+      "steady income",
+      "profit and financial growth",
+      "business gains",
+      "financial opportunities"
+    ],
+    "desires_and_aspirations": [
+      "fulfillment of wishes",
+      "long-term goals achievement",
+      "ambition and expansion"
+    ],
+    "social_circle": [
+      "friends",
+      "networks",
+      "support groups",
+      "professional associations"
+    ],
+    "success_and_opportunities": [
+      "opportunities for growth",
+      "recognition through network",
+      "support from influential people"
+    ],
+    "others": ["elder siblings", "left ear", "incoming resources"]
+  },
+
+  "positive_results": [
+    "Increase in income and material prosperity",
+    "Fulfillment of desires and long-term goals",
+    "Strong support through networks and friends",
+    "Success in business, trading, and social activities",
+    "Recognition and opportunities through associations",
+    "Growth-oriented mindset and rising fortune"
+  ],
+
+  "negative_results": [
+    "Delay or obstruction in profits",
+    "Financial instability or unpredictable gains",
+    "Conflict with friends or elder siblings",
+    "Failure to materialize desires",
+    "Over-dependence on external help"
+  ],
+
+  "influence_rules": {
+    "benefic_in_11th": "Brings exceptional gains, opportunities, allies, and fulfillment of desires.",
+    "malefic_in_11th": "Causes fluctuating income and unreliable friends or networks.",
+    "11th_lord_strong": "Ensures prosperity, large gains, and achievement of ambitions.",
+    "11th_lord_weak": "Creates struggles in earning and unfulfilled desires."
+  },
+
+  "source": {
+    "text": "Brihat Parashara Hora Shastra",
+    "chapter": "Bhava Phala Adhyaya",
+    "verse_reference": "BPHS House 11 classical synthesis"
+  },
+
+  "metadata": {
+    "tags": [
+      "labha",
+      "income",
+      "gains",
+      "networks",
+      "desires",
+      "ambition",
+      "house_11",
+      "bphs",
+      "classical"
+    ],
+    "accuracy_classical": 100,
+    "language": ["sa", "iast", "en", "hi"]
+  }
+}

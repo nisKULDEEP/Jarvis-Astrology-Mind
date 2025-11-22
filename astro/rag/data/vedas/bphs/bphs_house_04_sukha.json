@@ -1,0 +1,56 @@
+{
+  "id": "bphs_house_04_sukha",
+  "house": 4,
+  "name_sanskrit": "सुख भाव / मातृ भाव",
+  "name_english": "4th House — Sukha / Matri Bhava",
+  "type": "house_result",
+
+  "sanskrit": "सुखं मातुर्गृहारम्भं वाहनान्युपजीवनम्। विद्यानिवेशभूमीं च चतुर्थात् फलमिच्छेत्॥",
+  "iast": "sukhaṃ mātur-gṛhārambhaṃ vāhanāny-upajīvanam. vidyā-niveśa-bhūmīṃ ca caturthāt phalam icchet.",
+
+  "english": "The 4th house signifies mother, home, emotional security, comforts, property, vehicles, basic education, inner peace, happiness, and homeland. It is also the house of mental stability and nourishment.",
+  "hindi": "चतुर्थ भाव माता, घर, सुख-सुविधा, वाहन, भूमि, संपत्ति, शिक्षा, और मानसिक शांति का प्रतिनिधित्व करता है। यह भाव व्यक्ति की भावनात्मक स्थिरता और आंतरिक सुख का कारक माना जाता है।",
+
+  "core_significations": {
+    "family": ["mother", "maternal care", "homeland", "ancestral property"],
+    "mind_emotions": ["peace", "comfort", "emotional security", "mental stability"],
+    "property": ["home", "land", "real estate", "vehicles"],
+    "education": ["basic education", "foundational learning"],
+    "wealth": ["assets", "home investments"]
+  },
+
+  "positive_results": [
+    "Support from mother and maternal side",
+    "Strong emotional grounding and happiness",
+    "Comfortable home and property gains",
+    "Peaceful mind and good mental health",
+    "Success in acquiring vehicles and real estate"
+  ],
+
+  "negative_results": [
+    "Stress related to home or mother",
+    "Loss or instability in property matters",
+    "Emotional imbalance or anxiety",
+    "Problems with vehicles or conveyances",
+    "Disturbed peace and insecurity"
+  ],
+
+  "influence_rules": {
+    "benefic_in_4th": "Gives comfort, property, peace, mother’s blessings, and success in education.",
+    "malefic_in_4th": "Home disturbance, emotional stress, property loss, issues with vehicles.",
+    "4th_lord_strong": "Strong home foundation, comfort, property gains, mother’s support.",
+    "4th_lord_weak": "Mental unrest, property issues, weak emotional stability."
+  },
+
+  "source": {
+    "text": "Brihat Parashara Hora Shastra",
+    "chapter": "Bhava Phala Adhyaya",
+    "verse_reference": "BPHS House 4 classical synthesis"
+  },
+
+  "metadata": {
+    "tags": ["sukha", "matri", "house_4", "mother", "property", "peace", "education", "bphs", "classical"],
+    "accuracy_classical": 100,
+    "language": ["sa", "iast", "en", "hi"]
+  }
+}

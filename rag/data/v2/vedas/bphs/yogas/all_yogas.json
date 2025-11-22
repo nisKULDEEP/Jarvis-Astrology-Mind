@@ -1,0 +1,191 @@
+[
+  {
+    "id": "bphs_ch34_yoga_karaka_concept",
+    "source": "BPHS",
+    "chapter": "34",
+    "verse_start": null,
+    "verse_end": null,
+    "sanskrit": null,
+    "iast": "Yoga Kāraka",
+    "translation_en": "Yoga Karaka planets are those that simultaneously own a Kendra (angular house) and a Trikona (trine house). Such planets become highly auspicious and powerful, capable of conferring Raja Yoga (royal combinations).",
+    "translation_hi": null,
+    "commentary_en": "BPHS Chapter 34 describes Yoga Karakas for each ascendant. The concept is that planets owning both an angle (1st, 4th, 7th, 10th) and a trine (1st, 5th, 9th) become extremely benefic regardless of their natural status. They can grant wealth, power, and status.",
+    "effects": "Yoga Karaka planets in strong positions create powerful Raja Yogas bringing authority, wealth, intelligence, and overall success. Their dashas are highly favorable.",
+    "do": ["Strengthen yoga karaka planets", "Activate yoga karaka results through remedies"],
+    "avoid": ["Afflicting yoga karaka planets"],
+    "tags": ["yoga", "yoga_karaka", "raja_yoga", "benefic"],
+    "keywords": ["yoga_karaka", "kendra", "trikona", "raja_yoga", "benefic_planet"],
+    "notes": {
+      "need_source": false,
+      "warnings": []
+    }
+  },
+  {
+    "id": "bphs_ch35_nabhasa_yogas",
+    "source": "BPHS",
+    "chapter": "35",
+    "verse_start": null,
+    "verse_end": null,
+    "sanskrit": null,
+    "iast": "Nābhasa Yoga",
+    "translation_en": "Nabhasa Yogas are 32 special planetary configurations based on the distribution of 7 planets (excluding Rahu-Ketu) in signs and houses. They are classified into Akriti (20), Sankhya (7), Asraya (3), and Dala (2) yogas.",
+    "translation_hi": null,
+    "commentary_en": "Nabhasa Yogas describe overall life patterns based on planetary spread. Examples include Rajju (all planets in movable signs), Musala (all in fixed signs), Nala (all in dual signs), and various patterns like Yuga, Gola, Sringhataka, Hala, etc. Each yoga gives distinct results.",
+    "effects": "Nabhasa Yogas determine general life trajectory, wealth patterns, character traits, and overall fortune. They are always present in every chart - one or more will apply.",
+    "do": [],
+    "avoid": [],
+    "tags": ["yoga", "nabhasa", "planetary_patterns"],
+    "keywords": ["nabhasa_yoga", "akriti", "sankhya", "asraya", "dala", "planetary_distribution"],
+    "notes": {
+      "need_source": false,
+      "warnings": ["32 distinct yogas - detailed extraction requires extensive parsing"]
+    }
+  },
+  {
+    "id": "bphs_ch36_general_yogas",
+    "source": "BPHS",
+    "chapter": "36",
+    "verse_start": null,
+    "verse_end": null,
+    "sanskrit": null,
+    "iast": null,
+    "translation_en": "Chapter 36 describes many other important yogas including Amala Yoga, Parvata Yoga, Kahala Yoga, Chamara Yoga, Sankha Yoga, Kalpa Drum Yoga, Trimurthi Yogas (Hari, Hara, Brahma), and Lagn Adhi Yoga.",
+    "translation_hi": null,
+    "commentary_en": "These yogas are formed by specific planetary placements relative to important houses and lords. For example: Amala Yoga (benefic in 10th from Moon/Lagna), Parvata/Kahala (exchange between ascendant lord and 7th lord or specific angular placements), Chamara (exalted planet in angle with Moon in kendra), Sankha (5th and 6th lords in mutual kendras), Kalpa Drum (complex chain of dispositors in angles/trines).",
+    "effects": "These yogas confer various benefits like wealth, fame, learning, vehicles, royal honors, and general prosperity. Strength varies based on planetary dignity and aspects.",
+    "do": [],
+    "avoid": [],
+    "tags": ["yoga", "wealth", "prosperity", "raja_yoga"],
+    "keywords": ["amala", "parvata", "kahala", "chamara", "sankha", "kalpa_drum", "adhi_yoga"],
+    "notes": {
+      "need_source": false,
+      "warnings": []
+    }
+  },
+  {
+    "id": "bphs_ch37_chandra_yogas",
+    "source": "BPHS",
+    "chapter": "37",
+    "verse_start": null,
+    "verse_end": null,
+    "sanskrit": null,
+    "iast": "Candra Yoga",
+    "translation_en": "Moon-based yogas include Sunapha (planet in 2nd from Moon), Anapha (planet in 12th from Moon), Duradhar (planets in both 2nd and 12th from Moon), Kema Drum (no planets in 2nd, 12th, or kendras from Moon), and Adhi Yoga from Moon (benefics in 6th, 7th, 8th from Moon).",
+    "translation_hi": null,
+    "commentary_en": "Moon yogas are highly important as the Moon represents mind and emotions. Sunapha, Anapha, and Duradhar yogas (excluding Sun) indicate wealth, fame, and royal connections. Kema Drum is highly inauspicious causing poverty and mental distress. Adhi Yoga from Moon creates ministers and leaders.",
+    "effects": "Sunapha: King-like status, intelligence, self-earned wealth. Anapha: Virtuous, famous, healthy, happy. Duradhar: Pleasures, charity, wealth, vehicles. Kema Drum: Poverty, mental agony, lack of success. Adhi Yoga: Leadership positions.",
+    "do": [],
+    "avoid": [],
+    "tags": ["yoga", "moon", "chandra", "wealth", "mental_peace"],
+    "keywords": ["sunapha", "anapha", "duradhar", "kema_drum", "adhi_yoga", "moon_yoga"],
+    "notes": {
+      "need_source": false,
+      "warnings": []
+    }
+  },
+  {
+    "id": "bphs_ch38_surya_yogas",
+    "source": "BPHS",
+    "chapter": "38",
+    "verse_start": null,
+    "verse_end": null,
+    "sanskrit": null,
+    "iast": "Sūrya Yoga",
+    "translation_en": "Sun-based yogas include Vesi (planet other than Moon in 2nd from Sun), Vosi (planet in 12th from Sun), and Ubhayachari (planets in both 2nd and 12th from Sun).",
+    "translation_hi": null,
+    "commentary_en": "Similar to Moon yogas but based on Sun. These yogas indicate character traits and general fortune. Benefic planets in these positions enhance positive effects, while malefics reduce or reverse them.",
+    "effects": "Vesi: Even-sighted, truthful, long body, indolent, happy, negligible wealth. Vosi: Skillful, charitable, famous, learned, strong. Ubhayachari: King or king-like status, happiness.",
+    "do": [],
+    "avoid": [],
+    "tags": ["yoga", "sun", "surya", "character"],
+    "keywords": ["vesi", "vosi", "ubhayachari", "sun_yoga"],
+    "notes": {
+      "need_source": false,
+      "warnings": []
+    }
+  },
+  {
+    "id": "bphs_ch39_raja_yoga",
+    "source": "BPHS",
+    "chapter": "39",
+    "verse_start": 1,
+    "verse_end": 20,
+    "sanskrit": null,
+    "iast": "Rāja Yoga",
+    "translation_en": "Raja Yogas are formed by various combinations of ascendant lord, 5th lord, Atma Karaka, Putra Karaka, and benefic aspects. Key Raja Yogas include: exchange between Lagna lord and 5th lord, Atma Karaka and Putra Karaka in angles/trines/own signs, benefics in 2nd-4th-5th from Lagna lord or Atma Karaka, malefics in 3rd-6th from them, exalted planets aspecting Lagna/Hora Lagna/Ghatika Lagna, and many other combinations.",
+    "translation_hi": null,
+    "commentary_en": "Raja Yogas indicate royal status, political power, wealth, and authority. BPHS provides numerous combinations that create leadership potential. The strength of Raja Yoga depends on planetary strength, aspects, and dignity. Maha Raja Yoga (great royal combination) arises from particularly powerful combinations.",
+    "effects": "Raja Yogas confer kingship or equivalent status in modern times (high government positions, CEO roles, political power, immense wealth, fame, and authority). Results vary from moderate to extraordinary based on yoga strength.",
+    "do": ["Identify Raja Yogas in chart", "Strengthen Raja Yoga planets"],
+    "avoid": ["Afflicting Raja Yoga karaka planets"],
+    "tags": ["yoga", "raja_yoga", "power", "authority", "wealth"],
+    "keywords": ["raja_yoga", "kingship", "power", "authority", "atma_karaka", "putra_karaka", "political_success"],
+    "notes": {
+      "need_source": false,
+      "warnings": []
+    }
+  },
+  {
+    "id": "bphs_ch40_royal_association",
+    "source": "BPHS",
+    "chapter": "40",
+    "verse_start": null,
+    "verse_end": null,
+    "sanskrit": null,
+    "iast": null,
+    "translation_en": "Chapter 40 describes yogas for association with royalty and government, including combinations that make one a minister, advisor, or close associate of kings/rulers.",
+    "translation_hi": null,
+    "commentary_en": "These yogas indicate positions of influence near power centers rather than direct rulership. Examples include strong Jupiter-Venus combinations, specific 10th house configurations, and planetary yogas that create diplomatic, advisory, or ministerial roles.",
+    "effects": "Yogas for royal association bring proximity to power, advisory roles, ministerial positions, diplomatic assignments, and benefits through government connections without necessarily being the supreme authority.",
+    "do": [],
+    "avoid": [],
+    "tags": ["yoga", "government", "ministry", "advisor"],
+    "keywords": ["minister", "advisor", "royal_association", "government_position"],
+    "notes": {
+      "need_source": false,
+      "warnings": []
+    }
+  },
+  {
+    "id": "bphs_ch41_dhana_yoga",
+    "source": "BPHS",
+    "chapter": "41",
+    "verse_start": null,
+    "verse_end": null,
+    "sanskrit": null,
+    "iast": "Dhana Yoga",
+    "translation_en": "Dhana Yogas (wealth combinations) are formed by connections between lords of wealth houses (2nd, 5th, 9th, 11th) and ascendant lord, or by benefics in these houses. Strong 2nd and 11th houses with benefic influence create substantial wealth.",
+    "translation_hi": null,
+    "commentary_en": "BPHS describes various combinations that create wealth. Key factors include: connections between 1st-2nd-5th-9th-11th lords, Jupiter-Venus strength and placement, 2nd house from Moon, and absence of malefic influence on wealth houses.",
+    "effects": "Dhana Yogas bring material prosperity, accumulated assets, financial stability, and wealth from various sources. Strength determines whether wealth is moderate, substantial, or extraordinary.",
+    "do": ["Strengthen 2nd and 11th lords", "Enhance Jupiter-Venus"],
+    "avoid": ["Afflicting wealth houses and lords"],
+    "tags": ["yoga", "wealth", "dhana", "prosperity"],
+    "keywords": ["dhana_yoga", "wealth", "prosperity", "financial_success", "assets"],
+    "notes": {
+      "need_source": false,
+      "warnings": []
+    }
+  },
+  {
+    "id": "bphs_ch42_daridra_yoga",
+    "source": "BPHS",
+    "chapter": "42",
+    "verse_start": null,
+    "verse_end": null,
+    "sanskrit": null,
+    "iast": "Daridra Yoga",
+    "translation_en": "Daridra Yogas (poverty combinations) are formed by afflictions to wealth houses and lords, connections between dusthana lords (6th-8th-12th), weak or combustdignity of wealth significators, and specific malefic combinations that destroy prosperity.",
+    "translation_hi": null,
+    "commentary_en": "These inauspicious yogas create financial struggles, poverty, debt, and loss of wealth. Key factors: lords of 2nd and 11th in dusthanas, combustion or debilitation of wealth lords, connection between ascendant lord and dusthana lords, and afflicted Jupiter/Venus.",
+    "effects": "Daridra Yogas cause poverty, financial instability, debts, inability to accumulate wealth, and recurring financial losses. Severity depends on the number and strength of afflictions.",
+    "do": [],
+    "avoid": ["Triggering Daridra Yogas through inappropriate actions"],
+    "tags": ["yoga", "poverty", "daridra", "financial_loss"],
+    "keywords": ["daridra_yoga", "poverty", "financial_loss", "debt", "affliction"],
+    "notes": {
+      "need_source": false,
+      "warnings": []
+    }
+  }
+]

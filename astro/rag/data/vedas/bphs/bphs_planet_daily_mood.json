@@ -1,0 +1,183 @@
+{
+  "planets": {
+    "Sun": {
+      "id": "bphs_mood_sun",
+      "source": "Brihat Parashara Hora Shastra",
+      "sanskrit": "रविर्गौरवतेजस्वी क्रूरो राजसिको मनःकर्षी।",
+      "summary": "Sun influences confidence, authority, ego, vitality and clarity.",
+      "positive": [
+        "Strong confidence and clarity",
+        "Sense of purpose and leadership",
+        "Good for visibility and authority",
+        "Improved decision-making"
+      ],
+      "negative": [
+        "Irritability or ego flare-ups",
+        "Over-exertion or fatigue",
+        "Feeling judged or pressured",
+        "Conflicts with seniors"
+      ],
+      "keywords": ["ego", "confidence", "leadership", "clarity"]
+    },
+
+    "Moon": {
+      "id": "bphs_mood_moon",
+      "source": "Brihat Parashara Hora Shastra",
+      "sanskrit": "चन्द्रो मनसो कारकः सौम्यः स्निग्धः शीतलः।",
+      "summary": "Moon governs emotions, sensitivity, mood swings, nourishment & comfort.",
+      "positive": [
+        "Emotional softness and compassion",
+        "Intuition increases",
+        "Good for family bonding",
+        "Clarity in internal feelings"
+      ],
+      "negative": [
+        "Mood swings possible",
+        "Over-sensitivity",
+        "Confusion or hesitation",
+        "Nostalgia or emotional heaviness"
+      ],
+      "keywords": ["mind", "emotion", "comfort", "sensitivity"]
+    },
+
+    "Mars": {
+      "id": "bphs_mood_mars",
+      "source": "Brihat Parashara Hora Shastra",
+      "sanskrit": "मङ्गलः क्रूर उग्रश्च क्षिप्रकोपी पराक्रमी।",
+      "summary": "Mars affects energy, aggression, drive, discipline, passion & conflict.",
+      "positive": [
+        "High energy and motivation",
+        "Courage to take bold steps",
+        "Good for physical activity",
+        "Initiative and sharp focus"
+      ],
+      "negative": [
+        "Anger and impatience",
+        "Accidents or carelessness",
+        "Arguments and ego clashes",
+        "Stress or inflammation"
+      ],
+      "keywords": ["energy", "anger", "courage", "action"]
+    },
+
+    "Mercury": {
+      "id": "bphs_mood_mercury",
+      "source": "Brihat Parashara Hora Shastra",
+      "sanskrit": "बुधो बुद्धिप्रदः सौम्यः वाग्मी कौशलकरकः।",
+      "summary": "Mercury influences speech, intellect, communication & learning.",
+      "positive": [
+        "Clear communication",
+        "Good for planning and writing",
+        "Sharp intellect and analysis",
+        "Humor and social interaction"
+      ],
+      "negative": [
+        "Overthinking or restlessness",
+        "Miscommunication",
+        "Errors in calculations",
+        "Indecisiveness"
+      ],
+      "keywords": ["speech", "communication", "intellect", "analysis"]
+    },
+
+    "Jupiter": {
+      "id": "bphs_mood_jupiter",
+      "source": "Brihat Parashara Hora Shastra",
+      "sanskrit": "बृहस्पतिः शुभः गुरुर्बुद्धिदाता प्रहर्षकः।",
+      "summary": "Jupiter affects wisdom, optimism, faith, blessings, and judgment.",
+      "positive": [
+        "Optimism and broad vision",
+        "Good judgment and maturity",
+        "Support from teachers or elders",
+        "Faith and generosity"
+      ],
+      "negative": [
+        "Over-confidence",
+        "Procrastination",
+        "Over-spending",
+        "Too idealistic or passive"
+      ],
+      "keywords": ["wisdom", "faith", "optimism", "guidance"]
+    },
+
+    "Venus": {
+      "id": "bphs_mood_venus",
+      "source": "Brihat Parashara Hora Shastra",
+      "sanskrit": "शुक्रः सौख्यकरो रम्यः कला सौन्दर्यकारकः।",
+      "summary": "Venus influences love, comfort, beauty, pleasure & harmony.",
+      "positive": [
+        "Romantic and affectionate mood",
+        "Harmony in relationships",
+        "Creative inspiration",
+        "Desire for comfort and beauty"
+      ],
+      "negative": [
+        "Over-indulgence",
+        "Laziness or distraction",
+        "Emotional dependency",
+        "Over-spending on comforts"
+      ],
+      "keywords": ["love", "comfort", "pleasure", "creativity"]
+    },
+
+    "Saturn": {
+      "id": "bphs_mood_saturn",
+      "source": "Brihat Parashara Hora Shastra",
+      "sanskrit": "शनिर्मन्दः क्रूरो धीमान् कर्मफलदः संयमी च।",
+      "summary": "Saturn influences discipline, delays, seriousness, pressure & long-term work.",
+      "positive": [
+        "Focus on responsibilities",
+        "Patience and endurance",
+        "Good for long-term planning",
+        "Realistic thinking"
+      ],
+      "negative": [
+        "Heaviness or sadness",
+        "Pressure and delays",
+        "Fear or insecurity",
+        "Low physical energy"
+      ],
+      "keywords": ["discipline", "pressure", "patience", "responsibility"]
+    },
+
+    "Rahu": {
+      "id": "bphs_mood_rahu",
+      "source": "BPHS classical commentaries",
+      "sanskrit": "राहुः तमोगुणः मायावी भ्रमकारकः।",
+      "summary": "Rahu affects confusion, obsession, desires, illusions & foreign elements.",
+      "positive": [
+        "Innovation and unconventional ideas",
+        "High ambition and drive",
+        "Good for technology and research",
+        "Risk-taking mindset"
+      ],
+      "negative": [
+        "Confusion or illusion",
+        "Over-obsession",
+        "Anxiety and restlessness",
+        "Hidden fears"
+      ],
+      "keywords": ["illusion", "obsession", "technology", "fear"]
+    },
+
+    "Ketu": {
+      "id": "bphs_mood_ketu",
+      "source": "BPHS classical commentaries",
+      "sanskrit": "केतुः वैराग्यकरः तीक्ष्णो ज्ञानवृद्धिकरः।",
+      "summary": "Ketu influences detachment, intuition, spirituality & sudden insights.",
+      "positive": [
+        "Strong intuition",
+        "Detachment from negativity",
+        "Good for meditation",
+        "Quick insight into problems"
+      ],
+      "negative": [
+        "Confusion about direction",
+        "Lack of motivation",
+        "Detachment from people",
+        "Sudden mood dips"
+      ],
+      "keywords": ["detachment", "intuition", "spirituality", "isolation"]
+    }
+  }
+}
